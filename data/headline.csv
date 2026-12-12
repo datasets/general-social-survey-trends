@@ -1,0 +1,695 @@
+question,label,answer,year,percent,respondents
+happy,General happiness,very happy,1972,30.3,1606
+happy,General happiness,very happy,1973,36.1,1500
+happy,General happiness,very happy,1974,36.4,1480
+happy,General happiness,very happy,1975,32.5,1485
+happy,General happiness,very happy,1976,34.4,1499
+happy,General happiness,very happy,1977,35.5,1527
+happy,General happiness,very happy,1978,33.6,1517
+happy,General happiness,very happy,1980,34.1,1462
+happy,General happiness,very happy,1982,33.9,1855
+happy,General happiness,very happy,1983,31.4,1573
+happy,General happiness,very happy,1984,35.2,1445
+happy,General happiness,very happy,1985,29.1,1530
+happy,General happiness,very happy,1986,32.8,1449
+happy,General happiness,very happy,1987,33.6,1780
+happy,General happiness,very happy,1988,36.1,1466
+happy,General happiness,very happy,1989,34.2,1526
+happy,General happiness,very happy,1990,35.1,1361
+happy,General happiness,very happy,1991,31.7,1504
+happy,General happiness,very happy,1993,31.4,1601
+happy,General happiness,very happy,1994,30.0,2977
+happy,General happiness,very happy,1996,32.2,2885
+happy,General happiness,very happy,1998,33.4,2806
+happy,General happiness,very happy,2000,34.7,2777
+happy,General happiness,very happy,2002,32.6,1369
+happy,General happiness,very happy,2004,32.2,1337
+happy,General happiness,very happy,2006,32.2,2986
+happy,General happiness,very happy,2008,30.9,2015
+happy,General happiness,very happy,2010,28.0,2039
+happy,General happiness,very happy,2012,31.7,1964
+happy,General happiness,very happy,2014,31.9,2530
+happy,General happiness,very happy,2016,30.4,2859
+happy,General happiness,very happy,2018,31.5,2344
+happy,General happiness,very happy,2021,19.4,4014
+happy,General happiness,very happy,2022,24.8,3520
+happy,General happiness,very happy,2024,23.4,3281
+trust,Can people be trusted,most people can be trusted,1972,46.6,1597
+trust,Can people be trusted,most people can be trusted,1973,47.2,1499
+trust,Can people be trusted,most people can be trusted,1975,40.0,1478
+trust,Can people be trusted,most people can be trusted,1976,43.0,1495
+trust,Can people be trusted,most people can be trusted,1978,38.4,1528
+trust,Can people be trusted,most people can be trusted,1980,42.7,1461
+trust,Can people be trusted,most people can be trusted,1983,34.9,800
+trust,Can people be trusted,most people can be trusted,1984,49.2,1461
+trust,Can people be trusted,most people can be trusted,1986,37.4,1466
+trust,Can people be trusted,most people can be trusted,1987,43.1,1808
+trust,Can people be trusted,most people can be trusted,1988,39.5,990
+trust,Can people be trusted,most people can be trusted,1989,40.1,1030
+trust,Can people be trusted,most people can be trusted,1990,37.6,898
+trust,Can people be trusted,most people can be trusted,1991,38.1,1013
+trust,Can people be trusted,most people can be trusted,1993,33.6,1052
+trust,Can people be trusted,most people can be trusted,1994,33.5,1995
+trust,Can people be trusted,most people can be trusted,1996,32.9,1915
+trust,Can people be trusted,most people can be trusted,1998,36.7,2346
+trust,Can people be trusted,most people can be trusted,2000,35.1,1879
+trust,Can people be trusted,most people can be trusted,2002,33.8,910
+trust,Can people be trusted,most people can be trusted,2004,33.9,875
+trust,Can people be trusted,most people can be trusted,2006,32.5,2509
+trust,Can people be trusted,most people can be trusted,2008,32.2,1365
+trust,Can people be trusted,most people can be trusted,2010,32.1,1372
+trust,Can people be trusted,most people can be trusted,2012,31.8,1331
+trust,Can people be trusted,most people can be trusted,2014,29.6,1683
+trust,Can people be trusted,most people can be trusted,2016,31.9,1946
+trust,Can people be trusted,most people can be trusted,2018,33.8,1556
+fair,People fair or take advantage,people would try to be fair,1972,60.3,1592
+fair,People fair or take advantage,people would try to be fair,1973,57.9,1495
+fair,People fair or take advantage,people would try to be fair,1975,62.2,1476
+fair,People fair or take advantage,people would try to be fair,1976,58.0,1491
+fair,People fair or take advantage,people would try to be fair,1978,62.5,1515
+fair,People fair or take advantage,people would try to be fair,1980,60.3,1450
+fair,People fair or take advantage,people would try to be fair,1983,59.0,1585
+fair,People fair or take advantage,people would try to be fair,1984,62.6,1467
+fair,People fair or take advantage,people would try to be fair,1986,62.9,1456
+fair,People fair or take advantage,people would try to be fair,1987,57.9,1792
+fair,People fair or take advantage,people would try to be fair,1988,60.1,984
+fair,People fair or take advantage,people would try to be fair,1989,58.2,1029
+fair,People fair or take advantage,people would try to be fair,1990,56.5,893
+fair,People fair or take advantage,people would try to be fair,1991,56.5,1004
+fair,People fair or take advantage,people would try to be fair,1993,54.3,1047
+fair,People fair or take advantage,people would try to be fair,1994,52.3,1986
+fair,People fair or take advantage,people would try to be fair,1996,49.5,1890
+fair,People fair or take advantage,people would try to be fair,1998,52.3,1889
+fair,People fair or take advantage,people would try to be fair,2000,52.5,1863
+fair,People fair or take advantage,people would try to be fair,2002,48.9,909
+fair,People fair or take advantage,people would try to be fair,2004,49.2,871
+fair,People fair or take advantage,people would try to be fair,2006,49.0,1979
+fair,People fair or take advantage,people would try to be fair,2008,50.0,1359
+fair,People fair or take advantage,people would try to be fair,2010,53.2,1365
+fair,People fair or take advantage,people would try to be fair,2012,49.8,1326
+fair,People fair or take advantage,people would try to be fair,2014,50.7,1681
+fair,People fair or take advantage,people would try to be fair,2016,53.4,1939
+fair,People fair or take advantage,people would try to be fair,2018,52.4,1550
+helpful,People helpful or looking out for themselves,people try to be helpful,1972,46.8,1589
+helpful,People helpful or looking out for themselves,people try to be helpful,1973,47.3,1497
+helpful,People helpful or looking out for themselves,people try to be helpful,1975,56.9,1480
+helpful,People helpful or looking out for themselves,people try to be helpful,1976,42.2,1493
+helpful,People helpful or looking out for themselves,people try to be helpful,1978,57.8,1523
+helpful,People helpful or looking out for themselves,people try to be helpful,1980,47.9,1456
+helpful,People helpful or looking out for themselves,people try to be helpful,1983,57.7,1588
+helpful,People helpful or looking out for themselves,people try to be helpful,1984,52.5,1467
+helpful,People helpful or looking out for themselves,people try to be helpful,1986,56.1,1458
+helpful,People helpful or looking out for themselves,people try to be helpful,1987,46.7,1803
+helpful,People helpful or looking out for themselves,people try to be helpful,1988,49.1,988
+helpful,People helpful or looking out for themselves,people try to be helpful,1989,50.0,1029
+helpful,People helpful or looking out for themselves,people try to be helpful,1990,50.6,891
+helpful,People helpful or looking out for themselves,people try to be helpful,1991,48.8,1004
+helpful,People helpful or looking out for themselves,people try to be helpful,1993,50.6,1042
+helpful,People helpful or looking out for themselves,people try to be helpful,1994,45.6,1995
+helpful,People helpful or looking out for themselves,people try to be helpful,1996,43.0,1911
+helpful,People helpful or looking out for themselves,people try to be helpful,1998,46.8,1902
+helpful,People helpful or looking out for themselves,people try to be helpful,2000,46.0,1883
+helpful,People helpful or looking out for themselves,people try to be helpful,2002,47.4,910
+helpful,People helpful or looking out for themselves,people try to be helpful,2004,49.1,873
+helpful,People helpful or looking out for themselves,people try to be helpful,2006,42.9,1985
+helpful,People helpful or looking out for themselves,people try to be helpful,2008,45.3,1363
+helpful,People helpful or looking out for themselves,people try to be helpful,2010,46.4,1370
+helpful,People helpful or looking out for themselves,people try to be helpful,2012,46.2,1328
+helpful,People helpful or looking out for themselves,people try to be helpful,2014,46.6,1682
+helpful,People helpful or looking out for themselves,people try to be helpful,2016,46.8,1946
+helpful,People helpful or looking out for themselves,people try to be helpful,2018,47.9,1553
+conpress,Confidence in the press,a great deal,1973,23.2,1477
+conpress,Confidence in the press,a great deal,1974,26.1,1463
+conpress,Confidence in the press,a great deal,1975,25.2,1442
+conpress,Confidence in the press,a great deal,1976,28.8,1463
+conpress,Confidence in the press,a great deal,1977,25.3,1493
+conpress,Confidence in the press,a great deal,1978,21.1,1501
+conpress,Confidence in the press,a great deal,1980,23.6,1424
+conpress,Confidence in the press,a great deal,1982,18.7,1805
+conpress,Confidence in the press,a great deal,1983,13.8,1564
+conpress,Confidence in the press,a great deal,1984,18.8,959
+conpress,Confidence in the press,a great deal,1986,19.4,1438
+conpress,Confidence in the press,a great deal,1987,18.3,1769
+conpress,Confidence in the press,a great deal,1988,19.7,961
+conpress,Confidence in the press,a great deal,1989,17.9,1002
+conpress,Confidence in the press,a great deal,1990,15.7,867
+conpress,Confidence in the press,a great deal,1991,17.1,993
+conpress,Confidence in the press,a great deal,1993,11.1,1032
+conpress,Confidence in the press,a great deal,1994,10.8,1970
+conpress,Confidence in the press,a great deal,1996,11.3,1867
+conpress,Confidence in the press,a great deal,1998,9.4,1862
+conpress,Confidence in the press,a great deal,2000,10.5,1837
+conpress,Confidence in the press,a great deal,2002,10.6,899
+conpress,Confidence in the press,a great deal,2004,9.6,873
+conpress,Confidence in the press,a great deal,2006,10.4,1965
+conpress,Confidence in the press,a great deal,2008,8.9,1348
+conpress,Confidence in the press,a great deal,2010,11.1,1355
+conpress,Confidence in the press,a great deal,2012,9.4,1310
+conpress,Confidence in the press,a great deal,2014,7.8,1663
+conpress,Confidence in the press,a great deal,2016,8.0,1937
+conpress,Confidence in the press,a great deal,2018,13.4,1548
+conpress,Confidence in the press,a great deal,2021,10.3,2654
+conpress,Confidence in the press,a great deal,2022,7.1,2342
+conpress,Confidence in the press,a great deal,2024,7.5,2142
+consci,Confidence in the scientific community,a great deal,1973,41.1,1353
+consci,Confidence in the scientific community,a great deal,1974,50.6,1324
+consci,Confidence in the scientific community,a great deal,1975,42.0,1328
+consci,Confidence in the scientific community,a great deal,1976,47.9,1314
+consci,Confidence in the scientific community,a great deal,1977,44.2,1403
+consci,Confidence in the scientific community,a great deal,1978,40.8,1401
+consci,Confidence in the scientific community,a great deal,1980,44.4,1322
+consci,Confidence in the scientific community,a great deal,1982,43.3,1664
+consci,Confidence in the scientific community,a great deal,1983,44.9,1492
+consci,Confidence in the scientific community,a great deal,1984,49.9,920
+consci,Confidence in the scientific community,a great deal,1986,42.9,1379
+consci,Confidence in the scientific community,a great deal,1987,47.8,1677
+consci,Confidence in the scientific community,a great deal,1988,43.2,914
+consci,Confidence in the scientific community,a great deal,1989,45.2,937
+consci,Confidence in the scientific community,a great deal,1990,42.2,819
+consci,Confidence in the scientific community,a great deal,1991,43.8,941
+consci,Confidence in the scientific community,a great deal,1993,40.4,962
+consci,Confidence in the scientific community,a great deal,1994,41.1,1896
+consci,Confidence in the scientific community,a great deal,1996,43.3,1763
+consci,Confidence in the scientific community,a great deal,1998,43.9,1760
+consci,Confidence in the scientific community,a great deal,2000,45.3,1739
+consci,Confidence in the scientific community,a great deal,2002,40.5,857
+consci,Confidence in the scientific community,a great deal,2004,42.6,845
+consci,Confidence in the scientific community,a great deal,2006,44.1,1890
+consci,Confidence in the scientific community,a great deal,2008,40.2,1301
+consci,Confidence in the scientific community,a great deal,2010,42.9,1306
+consci,Confidence in the scientific community,a great deal,2012,42.3,1264
+consci,Confidence in the scientific community,a great deal,2014,43.0,1623
+consci,Confidence in the scientific community,a great deal,2016,43.6,1884
+consci,Confidence in the scientific community,a great deal,2018,47.6,1506
+consci,Confidence in the scientific community,a great deal,2021,47.9,2654
+consci,Confidence in the scientific community,a great deal,2022,39.0,2314
+consci,Confidence in the scientific community,a great deal,2024,36.3,2121
+conmedic,Confidence in medicine,a great deal,1973,54.9,1482
+conmedic,Confidence in medicine,a great deal,1974,62.4,1460
+conmedic,Confidence in medicine,a great deal,1975,52.4,1465
+conmedic,Confidence in medicine,a great deal,1976,54.9,1472
+conmedic,Confidence in medicine,a great deal,1977,53.9,1509
+conmedic,Confidence in medicine,a great deal,1978,47.3,1515
+conmedic,Confidence in medicine,a great deal,1980,54.1,1445
+conmedic,Confidence in medicine,a great deal,1982,45.9,1831
+conmedic,Confidence in medicine,a great deal,1983,52.7,1574
+conmedic,Confidence in medicine,a great deal,1984,51.0,968
+conmedic,Confidence in medicine,a great deal,1986,48.5,1447
+conmedic,Confidence in medicine,a great deal,1987,53.1,1792
+conmedic,Confidence in medicine,a great deal,1988,53.5,984
+conmedic,Confidence in medicine,a great deal,1989,48.2,1015
+conmedic,Confidence in medicine,a great deal,1990,45.6,889
+conmedic,Confidence in medicine,a great deal,1991,49.1,1000
+conmedic,Confidence in medicine,a great deal,1993,40.9,1039
+conmedic,Confidence in medicine,a great deal,1994,43.2,1989
+conmedic,Confidence in medicine,a great deal,1996,45.9,1899
+conmedic,Confidence in medicine,a great deal,1998,46.3,1875
+conmedic,Confidence in medicine,a great deal,2000,45.5,1860
+conmedic,Confidence in medicine,a great deal,2002,38.6,907
+conmedic,Confidence in medicine,a great deal,2004,37.4,873
+conmedic,Confidence in medicine,a great deal,2006,40.8,1973
+conmedic,Confidence in medicine,a great deal,2008,39.4,1359
+conmedic,Confidence in medicine,a great deal,2010,42.5,1363
+conmedic,Confidence in medicine,a great deal,2012,40.2,1327
+conmedic,Confidence in medicine,a great deal,2014,39.1,1676
+conmedic,Confidence in medicine,a great deal,2016,36.7,1942
+conmedic,Confidence in medicine,a great deal,2018,38.8,1554
+conmedic,Confidence in medicine,a great deal,2021,37.7,2662
+conmedic,Confidence in medicine,a great deal,2022,33.5,2355
+conmedic,Confidence in medicine,a great deal,2024,26.3,2159
+conjudge,Confidence in the Supreme Court,a great deal,1973,32.0,1447
+conjudge,Confidence in the Supreme Court,a great deal,1974,34.4,1415
+conjudge,Confidence in the Supreme Court,a great deal,1975,32.5,1421
+conjudge,Confidence in the Supreme Court,a great deal,1976,36.3,1407
+conjudge,Confidence in the Supreme Court,a great deal,1977,36.8,1460
+conjudge,Confidence in the Supreme Court,a great deal,1978,30.8,1458
+conjudge,Confidence in the Supreme Court,a great deal,1980,26.4,1381
+conjudge,Confidence in the Supreme Court,a great deal,1982,32.2,1783
+conjudge,Confidence in the Supreme Court,a great deal,1983,29.4,1534
+conjudge,Confidence in the Supreme Court,a great deal,1984,37.5,943
+conjudge,Confidence in the Supreme Court,a great deal,1986,32.7,1405
+conjudge,Confidence in the Supreme Court,a great deal,1987,39.7,1736
+conjudge,Confidence in the Supreme Court,a great deal,1988,37.4,948
+conjudge,Confidence in the Supreme Court,a great deal,1989,37.1,984
+conjudge,Confidence in the Supreme Court,a great deal,1990,36.7,860
+conjudge,Confidence in the Supreme Court,a great deal,1991,40.0,967
+conjudge,Confidence in the Supreme Court,a great deal,1993,31.6,1009
+conjudge,Confidence in the Supreme Court,a great deal,1994,32.0,1935
+conjudge,Confidence in the Supreme Court,a great deal,1996,30.2,1820
+conjudge,Confidence in the Supreme Court,a great deal,1998,33.6,1809
+conjudge,Confidence in the Supreme Court,a great deal,2000,35.2,1772
+conjudge,Confidence in the Supreme Court,a great deal,2002,39.1,879
+conjudge,Confidence in the Supreme Court,a great deal,2004,32.1,858
+conjudge,Confidence in the Supreme Court,a great deal,2006,34.5,1916
+conjudge,Confidence in the Supreme Court,a great deal,2008,31.3,1325
+conjudge,Confidence in the Supreme Court,a great deal,2010,31.6,1335
+conjudge,Confidence in the Supreme Court,a great deal,2012,30.1,1295
+conjudge,Confidence in the Supreme Court,a great deal,2014,24.2,1641
+conjudge,Confidence in the Supreme Court,a great deal,2016,27.4,1915
+conjudge,Confidence in the Supreme Court,a great deal,2018,33.3,1519
+conjudge,Confidence in the Supreme Court,a great deal,2021,25.8,2662
+conjudge,Confidence in the Supreme Court,a great deal,2022,17.7,2327
+conjudge,Confidence in the Supreme Court,a great deal,2024,18.6,2145
+conlegis,Confidence in Congress,a great deal,1973,24.1,1458
+conlegis,Confidence in Congress,a great deal,1974,17.5,1436
+conlegis,Confidence in Congress,a great deal,1975,13.9,1444
+conlegis,Confidence in Congress,a great deal,1976,13.7,1455
+conlegis,Confidence in Congress,a great deal,1977,19.1,1479
+conlegis,Confidence in Congress,a great deal,1978,13.3,1479
+conlegis,Confidence in Congress,a great deal,1980,9.6,1408
+conlegis,Confidence in Congress,a great deal,1982,14.0,1808
+conlegis,Confidence in Congress,a great deal,1983,11.4,1545
+conlegis,Confidence in Congress,a great deal,1984,14.3,957
+conlegis,Confidence in Congress,a great deal,1986,17.7,1428
+conlegis,Confidence in Congress,a great deal,1987,17.4,1751
+conlegis,Confidence in Congress,a great deal,1988,16.8,962
+conlegis,Confidence in Congress,a great deal,1989,18.1,999
+conlegis,Confidence in Congress,a great deal,1990,16.6,869
+conlegis,Confidence in Congress,a great deal,1991,18.9,981
+conlegis,Confidence in Congress,a great deal,1993,6.9,1029
+conlegis,Confidence in Congress,a great deal,1994,9.0,1949
+conlegis,Confidence in Congress,a great deal,1996,7.8,1859
+conlegis,Confidence in Congress,a great deal,1998,11.6,1842
+conlegis,Confidence in Congress,a great deal,2000,14.0,1803
+conlegis,Confidence in Congress,a great deal,2002,15.2,892
+conlegis,Confidence in Congress,a great deal,2004,16.2,863
+conlegis,Confidence in Congress,a great deal,2006,12.0,1938
+conlegis,Confidence in Congress,a great deal,2008,10.4,1338
+conlegis,Confidence in Congress,a great deal,2010,11.0,1347
+conlegis,Confidence in Congress,a great deal,2012,7.4,1295
+conlegis,Confidence in Congress,a great deal,2014,5.9,1644
+conlegis,Confidence in Congress,a great deal,2016,5.9,1925
+conlegis,Confidence in Congress,a great deal,2018,6.2,1523
+conlegis,Confidence in Congress,a great deal,2021,7.0,2661
+conlegis,Confidence in Congress,a great deal,2022,5.7,2331
+conlegis,Confidence in Congress,a great deal,2024,5.6,2148
+conbus,Confidence in major companies,a great deal,1973,30.7,1400
+conbus,Confidence in major companies,a great deal,1974,32.3,1430
+conbus,Confidence in major companies,a great deal,1975,21.0,1401
+conbus,Confidence in major companies,a great deal,1976,21.7,1416
+conbus,Confidence in major companies,a great deal,1977,27.2,1465
+conbus,Confidence in major companies,a great deal,1978,21.6,1461
+conbus,Confidence in major companies,a great deal,1980,28.2,1386
+conbus,Confidence in major companies,a great deal,1982,24.0,1756
+conbus,Confidence in major companies,a great deal,1983,24.8,1529
+conbus,Confidence in major companies,a great deal,1984,33.0,947
+conbus,Confidence in major companies,a great deal,1986,26.6,1411
+conbus,Confidence in major companies,a great deal,1987,31.6,1730
+conbus,Confidence in major companies,a great deal,1988,26.0,948
+conbus,Confidence in major companies,a great deal,1989,25.9,973
+conbus,Confidence in major companies,a great deal,1990,27.0,864
+conbus,Confidence in major companies,a great deal,1991,20.6,966
+conbus,Confidence in major companies,a great deal,1993,21.6,1012
+conbus,Confidence in major companies,a great deal,1994,26.6,1941
+conbus,Confidence in major companies,a great deal,1996,24.6,1844
+conbus,Confidence in major companies,a great deal,1998,28.3,1821
+conbus,Confidence in major companies,a great deal,2000,29.6,1812
+conbus,Confidence in major companies,a great deal,2002,18.1,893
+conbus,Confidence in major companies,a great deal,2004,18.1,858
+conbus,Confidence in major companies,a great deal,2006,18.6,1936
+conbus,Confidence in major companies,a great deal,2008,16.1,1333
+conbus,Confidence in major companies,a great deal,2010,13.6,1339
+conbus,Confidence in major companies,a great deal,2012,18.7,1303
+conbus,Confidence in major companies,a great deal,2014,19.3,1655
+conbus,Confidence in major companies,a great deal,2016,18.7,1926
+conbus,Confidence in major companies,a great deal,2018,20.6,1528
+conbus,Confidence in major companies,a great deal,2021,16.7,2656
+conbus,Confidence in major companies,a great deal,2022,15.0,2318
+conbus,Confidence in major companies,a great deal,2024,15.0,2139
+confed,Confidence in the federal executive,a great deal,1973,29.6,1469
+confed,Confidence in the federal executive,a great deal,1974,13.9,1450
+confed,Confidence in the federal executive,a great deal,1975,13.7,1450
+confed,Confidence in the federal executive,a great deal,1976,13.3,1449
+confed,Confidence in the federal executive,a great deal,1977,27.8,1477
+confed,Confidence in the federal executive,a great deal,1978,12.4,1479
+confed,Confidence in the federal executive,a great deal,1980,13.5,1416
+confed,Confidence in the federal executive,a great deal,1982,21.2,1802
+confed,Confidence in the federal executive,a great deal,1983,14.0,1545
+confed,Confidence in the federal executive,a great deal,1984,19.8,954
+confed,Confidence in the federal executive,a great deal,1986,22.7,1427
+confed,Confidence in the federal executive,a great deal,1987,19.6,1750
+confed,Confidence in the federal executive,a great deal,1988,18.1,960
+confed,Confidence in the federal executive,a great deal,1989,22.3,984
+confed,Confidence in the federal executive,a great deal,1990,25.2,869
+confed,Confidence in the federal executive,a great deal,1991,28.1,990
+confed,Confidence in the federal executive,a great deal,1993,11.9,1020
+confed,Confidence in the federal executive,a great deal,1994,11.8,1961
+confed,Confidence in the federal executive,a great deal,1996,10.7,1856
+confed,Confidence in the federal executive,a great deal,1998,14.3,1845
+confed,Confidence in the federal executive,a great deal,2000,14.8,1805
+confed,Confidence in the federal executive,a great deal,2002,28.4,891
+confed,Confidence in the federal executive,a great deal,2004,21.2,862
+confed,Confidence in the federal executive,a great deal,2006,16.3,1941
+confed,Confidence in the federal executive,a great deal,2008,10.6,1332
+confed,Confidence in the federal executive,a great deal,2010,17.6,1346
+confed,Confidence in the federal executive,a great deal,2012,13.6,1307
+confed,Confidence in the federal executive,a great deal,2014,11.1,1653
+confed,Confidence in the federal executive,a great deal,2016,13.0,1916
+confed,Confidence in the federal executive,a great deal,2018,13.7,1533
+confed,Confidence in the federal executive,a great deal,2021,13.2,2658
+confed,Confidence in the federal executive,a great deal,2022,9.9,2330
+confed,Confidence in the federal executive,a great deal,2024,12.1,2145
+relig,Religious preference,no religion,1972,5.5,1608
+relig,Religious preference,no religion,1973,7.4,1500
+relig,Religious preference,no religion,1974,7.3,1483
+relig,Religious preference,no religion,1975,8.2,1488
+relig,Religious preference,no religion,1976,7.7,1497
+relig,Religious preference,no religion,1977,6.6,1523
+relig,Religious preference,no religion,1978,9.3,1528
+relig,Religious preference,no religion,1980,7.0,1465
+relig,Religious preference,no religion,1982,8.2,1848
+relig,Religious preference,no religion,1983,8.0,1595
+relig,Religious preference,no religion,1984,7.5,1461
+relig,Religious preference,no religion,1985,7.5,1529
+relig,Religious preference,no religion,1986,7.3,1467
+relig,Religious preference,no religion,1987,7.6,1812
+relig,Religious preference,no religion,1988,8.0,1480
+relig,Religious preference,no religion,1989,8.1,1533
+relig,Religious preference,no religion,1990,8.8,1367
+relig,Religious preference,no religion,1991,6.7,1515
+relig,Religious preference,no religion,1993,9.2,1597
+relig,Religious preference,no religion,1994,9.5,2981
+relig,Religious preference,no religion,1996,11.7,2899
+relig,Religious preference,no religion,1998,14.0,2797
+relig,Religious preference,no religion,2000,13.9,2813
+relig,Religious preference,no religion,2002,13.6,2746
+relig,Religious preference,no religion,2004,14.3,2800
+relig,Religious preference,no religion,2006,16.6,4484
+relig,Religious preference,no religion,2008,17.3,2014
+relig,Religious preference,no religion,2010,18.1,2031
+relig,Religious preference,no religion,2012,19.6,1967
+relig,Religious preference,no religion,2014,21.0,2518
+relig,Religious preference,no religion,2016,22.4,2846
+relig,Religious preference,no religion,2018,23.2,2327
+relig,Religious preference,no religion,2021,29.3,3951
+relig,Religious preference,no religion,2022,27.5,3483
+relig,Religious preference,no religion,2024,25.7,3269
+grass,Legalise marijuana,should be legal,1973,20.3,1471
+grass,Legalise marijuana,should be legal,1975,23.4,1414
+grass,Legalise marijuana,should be legal,1976,29.6,1447
+grass,Legalise marijuana,should be legal,1978,31.3,1464
+grass,Legalise marijuana,should be legal,1980,27.1,1420
+grass,Legalise marijuana,should be legal,1983,20.6,1546
+grass,Legalise marijuana,should be legal,1984,23.0,1406
+grass,Legalise marijuana,should be legal,1986,18.3,1437
+grass,Legalise marijuana,should be legal,1987,17.4,1761
+grass,Legalise marijuana,should be legal,1988,17.7,955
+grass,Legalise marijuana,should be legal,1989,17.4,998
+grass,Legalise marijuana,should be legal,1990,17.7,867
+grass,Legalise marijuana,should be legal,1991,18.3,972
+grass,Legalise marijuana,should be legal,1993,23.9,1004
+grass,Legalise marijuana,should be legal,1994,23.5,1907
+grass,Legalise marijuana,should be legal,1996,26.3,1824
+grass,Legalise marijuana,should be legal,1998,28.8,1788
+grass,Legalise marijuana,should be legal,2000,32.0,1780
+grass,Legalise marijuana,should be legal,2002,34.6,851
+grass,Legalise marijuana,should be legal,2004,34.3,802
+grass,Legalise marijuana,should be legal,2006,35.8,1828
+grass,Legalise marijuana,should be legal,2008,38.5,1247
+grass,Legalise marijuana,should be legal,2010,48.5,1259
+grass,Legalise marijuana,should be legal,2012,46.5,1234
+grass,Legalise marijuana,should be legal,2014,55.3,1574
+grass,Legalise marijuana,should be legal,2016,60.1,1843
+grass,Legalise marijuana,should be legal,2018,63.4,1447
+homosex,Same-sex relations,not wrong at all,1973,11.8,1448
+homosex,Same-sex relations,not wrong at all,1974,12.9,1412
+homosex,Same-sex relations,not wrong at all,1976,16.0,1426
+homosex,Same-sex relations,not wrong at all,1977,14.3,1453
+homosex,Same-sex relations,not wrong at all,1980,14.5,1397
+homosex,Same-sex relations,not wrong at all,1982,14.8,1771
+homosex,Same-sex relations,not wrong at all,1984,13.3,1412
+homosex,Same-sex relations,not wrong at all,1985,15.0,1484
+homosex,Same-sex relations,not wrong at all,1987,12.2,1750
+homosex,Same-sex relations,not wrong at all,1988,13.1,937
+homosex,Same-sex relations,not wrong at all,1989,15.6,980
+homosex,Same-sex relations,not wrong at all,1990,13.1,872
+homosex,Same-sex relations,not wrong at all,1991,14.2,926
+homosex,Same-sex relations,not wrong at all,1993,22.0,1012
+homosex,Same-sex relations,not wrong at all,1994,22.9,1884
+homosex,Same-sex relations,not wrong at all,1996,26.8,1784
+homosex,Same-sex relations,not wrong at all,1998,27.3,1753
+homosex,Same-sex relations,not wrong at all,2000,27.7,1697
+homosex,Same-sex relations,not wrong at all,2002,30.5,884
+homosex,Same-sex relations,not wrong at all,2004,29.1,868
+homosex,Same-sex relations,not wrong at all,2006,32.8,1908
+homosex,Same-sex relations,not wrong at all,2008,37.7,1269
+homosex,Same-sex relations,not wrong at all,2010,42.6,1223
+homosex,Same-sex relations,not wrong at all,2012,43.4,1239
+homosex,Same-sex relations,not wrong at all,2014,49.6,1651
+homosex,Same-sex relations,not wrong at all,2016,53.0,1806
+homosex,Same-sex relations,not wrong at all,2018,56.6,1495
+homosex,Same-sex relations,not wrong at all,2021,61.2,2611
+homosex,Same-sex relations,not wrong at all,2022,62.6,2249
+homosex,Same-sex relations,not wrong at all,2024,55.7,2125
+premarsx,Sex before marriage,not wrong at all,1972,26.0,1537
+premarsx,Sex before marriage,not wrong at all,1974,30.3,1429
+premarsx,Sex before marriage,not wrong at all,1975,33.3,1427
+premarsx,Sex before marriage,not wrong at all,1977,37.9,1481
+premarsx,Sex before marriage,not wrong at all,1978,41.4,1494
+premarsx,Sex before marriage,not wrong at all,1982,41.3,1794
+premarsx,Sex before marriage,not wrong at all,1983,36.9,1561
+premarsx,Sex before marriage,not wrong at all,1985,45.5,1482
+premarsx,Sex before marriage,not wrong at all,1986,40.6,1425
+premarsx,Sex before marriage,not wrong at all,1988,41.8,955
+premarsx,Sex before marriage,not wrong at all,1989,41.1,971
+premarsx,Sex before marriage,not wrong at all,1990,40.9,893
+premarsx,Sex before marriage,not wrong at all,1991,43.0,993
+premarsx,Sex before marriage,not wrong at all,1993,42.1,1050
+premarsx,Sex before marriage,not wrong at all,1994,43.7,1907
+premarsx,Sex before marriage,not wrong at all,1996,43.0,1896
+premarsx,Sex before marriage,not wrong at all,1998,42.7,1804
+premarsx,Sex before marriage,not wrong at all,2000,41.4,1792
+premarsx,Sex before marriage,not wrong at all,2002,42.5,885
+premarsx,Sex before marriage,not wrong at all,2004,43.8,883
+premarsx,Sex before marriage,not wrong at all,2006,46.5,1937
+premarsx,Sex before marriage,not wrong at all,2008,54.7,1293
+premarsx,Sex before marriage,not wrong at all,2010,52.5,1404
+premarsx,Sex before marriage,not wrong at all,2012,56.6,1255
+premarsx,Sex before marriage,not wrong at all,2014,57.8,1648
+premarsx,Sex before marriage,not wrong at all,2016,59.5,1853
+premarsx,Sex before marriage,not wrong at all,2018,62.6,1529
+premarsx,Sex before marriage,not wrong at all,2021,65.4,2680
+premarsx,Sex before marriage,not wrong at all,2022,68.8,2324
+premarsx,Sex before marriage,not wrong at all,2024,64.9,2115
+fefam,"Man works, woman tends the home",agree or strongly agree,1977,64.6,1503
+fefam,"Man works, woman tends the home",agree or strongly agree,1985,45.8,1502
+fefam,"Man works, woman tends the home",agree or strongly agree,1986,46.7,1444
+fefam,"Man works, woman tends the home",agree or strongly agree,1988,41.5,964
+fefam,"Man works, woman tends the home",agree or strongly agree,1989,40.4,977
+fefam,"Man works, woman tends the home",agree or strongly agree,1990,40.1,901
+fefam,"Man works, woman tends the home",agree or strongly agree,1991,42.9,996
+fefam,"Man works, woman tends the home",agree or strongly agree,1993,35.6,1054
+fefam,"Man works, woman tends the home",agree or strongly agree,1994,35.2,1916
+fefam,"Man works, woman tends the home",agree or strongly agree,1996,40.3,2353
+fefam,"Man works, woman tends the home",agree or strongly agree,1998,35.7,1818
+fefam,"Man works, woman tends the home",agree or strongly agree,2000,41.8,1804
+fefam,"Man works, woman tends the home",agree or strongly agree,2002,41.1,898
+fefam,"Man works, woman tends the home",agree or strongly agree,2004,38.2,894
+fefam,"Man works, woman tends the home",agree or strongly agree,2006,35.5,1968
+fefam,"Man works, woman tends the home",agree or strongly agree,2008,36.3,1308
+fefam,"Man works, woman tends the home",agree or strongly agree,2010,36.0,1418
+fefam,"Man works, woman tends the home",agree or strongly agree,2012,32.0,1285
+fefam,"Man works, woman tends the home",agree or strongly agree,2014,32.2,1655
+fefam,"Man works, woman tends the home",agree or strongly agree,2016,27.1,1872
+fefam,"Man works, woman tends the home",agree or strongly agree,2018,25.2,1545
+fefam,"Man works, woman tends the home",agree or strongly agree,2021,22.3,2708
+fefam,"Man works, woman tends the home",agree or strongly agree,2022,25.1,2348
+fefam,"Man works, woman tends the home",agree or strongly agree,2024,31.8,2162
+spkath,Free speech for an anti-religionist,should be allowed to speak,1972,68.1,1576
+spkath,Free speech for an anti-religionist,should be allowed to speak,1973,66.9,1493
+spkath,Free speech for an anti-religionist,should be allowed to speak,1974,63.4,1462
+spkath,Free speech for an anti-religionist,should be allowed to speak,1976,66.4,1483
+spkath,Free speech for an anti-religionist,should be allowed to speak,1977,64.8,1518
+spkath,Free speech for an anti-religionist,should be allowed to speak,1980,66.4,1456
+spkath,Free speech for an anti-religionist,should be allowed to speak,1982,66.0,1824
+spkath,Free speech for an anti-religionist,should be allowed to speak,1984,69.0,1461
+spkath,Free speech for an anti-religionist,should be allowed to speak,1985,67.2,1510
+spkath,Free speech for an anti-religionist,should be allowed to speak,1987,70.8,1800
+spkath,Free speech for an anti-religionist,should be allowed to speak,1988,71.5,961
+spkath,Free speech for an anti-religionist,should be allowed to speak,1989,72.8,1020
+spkath,Free speech for an anti-religionist,should be allowed to speak,1990,74.5,899
+spkath,Free speech for an anti-religionist,should be allowed to speak,1991,72.7,979
+spkath,Free speech for an anti-religionist,should be allowed to speak,1993,72.4,1054
+spkath,Free speech for an anti-religionist,should be allowed to speak,1994,73.4,1971
+spkath,Free speech for an anti-religionist,should be allowed to speak,1996,73.4,1892
+spkath,Free speech for an anti-religionist,should be allowed to speak,1998,75.4,1850
+spkath,Free speech for an anti-religionist,should be allowed to speak,2000,75.5,1831
+spkath,Free speech for an anti-religionist,should be allowed to speak,2002,75.4,916
+spkath,Free speech for an anti-religionist,should be allowed to speak,2004,75.0,889
+spkath,Free speech for an anti-religionist,should be allowed to speak,2006,78.4,1991
+spkath,Free speech for an anti-religionist,should be allowed to speak,2008,76.1,1336
+spkath,Free speech for an anti-religionist,should be allowed to speak,2010,75.8,1268
+spkath,Free speech for an anti-religionist,should be allowed to speak,2012,77.3,1292
+spkath,Free speech for an anti-religionist,should be allowed to speak,2014,79.5,1696
+spkath,Free speech for an anti-religionist,should be allowed to speak,2016,79.3,1871
+spkath,Free speech for an anti-religionist,should be allowed to speak,2018,80.2,1562
+spkath,Free speech for an anti-religionist,should be allowed to speak,2021,79.0,1312
+spkath,Free speech for an anti-religionist,should be allowed to speak,2022,78.3,1147
+spkath,Free speech for an anti-religionist,should be allowed to speak,2024,79.6,1133
+cappun,Death penalty for murder,favor,1974,65.9,1404
+cappun,Death penalty for murder,favor,1975,64.5,1383
+cappun,Death penalty for murder,favor,1976,69.1,1426
+cappun,Death penalty for murder,favor,1977,72.3,1423
+cappun,Death penalty for murder,favor,1978,71.0,1443
+cappun,Death penalty for murder,favor,1980,70.4,1372
+cappun,Death penalty for murder,favor,1982,78.3,1737
+cappun,Death penalty for murder,favor,1983,78.1,1523
+cappun,Death penalty for murder,favor,1984,76.3,1376
+cappun,Death penalty for murder,favor,1985,78.7,1451
+cappun,Death penalty for murder,favor,1986,76.5,1390
+cappun,Death penalty for murder,favor,1987,73.5,1685
+cappun,Death penalty for murder,favor,1988,76.9,1373
+cappun,Death penalty for murder,favor,1989,77.9,1447
+cappun,Death penalty for murder,favor,1990,79.4,1282
+cappun,Death penalty for murder,favor,1991,76.6,1414
+cappun,Death penalty for murder,favor,1993,78.2,1488
+cappun,Death penalty for murder,favor,1994,80.2,2795
+cappun,Death penalty for murder,favor,1996,78.0,2680
+cappun,Death penalty for murder,favor,1998,74.1,2599
+cappun,Death penalty for murder,favor,2000,70.7,2565
+cappun,Death penalty for murder,favor,2002,70.2,1308
+cappun,Death penalty for murder,favor,2004,67.8,1257
+cappun,Death penalty for murder,favor,2006,69.2,2815
+cappun,Death penalty for murder,favor,2008,67.2,1902
+cappun,Death penalty for murder,favor,2010,68.0,1921
+cappun,Death penalty for murder,favor,2012,66.6,1824
+cappun,Death penalty for murder,favor,2014,65.7,2379
+cappun,Death penalty for murder,favor,2016,61.4,2695
+cappun,Death penalty for murder,favor,2018,64.2,2193
+cappun,Death penalty for murder,favor,2021,56.7,3957
+cappun,Death penalty for murder,favor,2022,61.5,3340
+cappun,Death penalty for murder,favor,2024,62.1,2067
+gunlaw,Police permit to buy a gun,favor,1972,74.2,1562
+gunlaw,Police permit to buy a gun,favor,1973,74.9,1470
+gunlaw,Police permit to buy a gun,favor,1974,76.2,1459
+gunlaw,Police permit to buy a gun,favor,1975,74.8,1450
+gunlaw,Police permit to buy a gun,favor,1976,72.8,1472
+gunlaw,Police permit to buy a gun,favor,1977,72.4,1499
+gunlaw,Police permit to buy a gun,favor,1980,70.4,1439
+gunlaw,Police permit to buy a gun,favor,1982,72.7,1814
+gunlaw,Police permit to buy a gun,favor,1984,70.8,1430
+gunlaw,Police permit to buy a gun,favor,1985,74.7,1511
+gunlaw,Police permit to buy a gun,favor,1987,70.9,1780
+gunlaw,Police permit to buy a gun,favor,1988,75.9,947
+gunlaw,Police permit to buy a gun,favor,1989,79.6,1015
+gunlaw,Police permit to buy a gun,favor,1990,80.9,898
+gunlaw,Police permit to buy a gun,favor,1991,80.8,976
+gunlaw,Police permit to buy a gun,favor,1993,81.3,1055
+gunlaw,Police permit to buy a gun,favor,1994,79.0,1957
+gunlaw,Police permit to buy a gun,favor,1996,81.4,1882
+gunlaw,Police permit to buy a gun,favor,1998,83.2,1837
+gunlaw,Police permit to buy a gun,favor,2000,80.7,1811
+gunlaw,Police permit to buy a gun,favor,2002,81.4,916
+gunlaw,Police permit to buy a gun,favor,2004,80.5,891
+gunlaw,Police permit to buy a gun,favor,2006,79.9,1963
+gunlaw,Police permit to buy a gun,favor,2008,78.7,1333
+gunlaw,Police permit to buy a gun,favor,2010,74.9,1271
+gunlaw,Police permit to buy a gun,favor,2012,73.3,1283
+gunlaw,Police permit to buy a gun,favor,2014,71.9,1693
+gunlaw,Police permit to buy a gun,favor,2016,70.7,1858
+gunlaw,Police permit to buy a gun,favor,2018,72.2,1541
+gunlaw,Police permit to buy a gun,favor,2021,65.5,3992
+gunlaw,Police permit to buy a gun,favor,2022,69.7,2302
+gunlaw,Police permit to buy a gun,favor,2024,68.5,2191
+natenvir,Spending on the environment,too little,1973,65.0,1413
+natenvir,Spending on the environment,too little,1974,64.4,1378
+natenvir,Spending on the environment,too little,1975,58.5,1398
+natenvir,Spending on the environment,too little,1976,59.0,1425
+natenvir,Spending on the environment,too little,1977,52.9,1414
+natenvir,Spending on the environment,too little,1978,56.1,1448
+natenvir,Spending on the environment,too little,1980,53.3,1382
+natenvir,Spending on the environment,too little,1982,55.0,1732
+natenvir,Spending on the environment,too little,1983,58.8,1494
+natenvir,Spending on the environment,too little,1984,63.1,466
+natenvir,Spending on the environment,too little,1985,61.5,717
+natenvir,Spending on the environment,too little,1986,65.2,682
+natenvir,Spending on the environment,too little,1987,69.3,569
+natenvir,Spending on the environment,too little,1988,67.2,685
+natenvir,Spending on the environment,too little,1989,75.7,731
+natenvir,Spending on the environment,too little,1990,76.5,634
+natenvir,Spending on the environment,too little,1991,70.5,728
+natenvir,Spending on the environment,too little,1993,59.1,758
+natenvir,Spending on the environment,too little,1994,61.2,1455
+natenvir,Spending on the environment,too little,1996,60.4,1379
+natenvir,Spending on the environment,too little,1998,63.2,1318
+natenvir,Spending on the environment,too little,2000,62.0,1355
+natenvir,Spending on the environment,too little,2002,58.0,1322
+natenvir,Spending on the environment,too little,2004,63.8,1362
+natenvir,Spending on the environment,too little,2006,68.6,1446
+natenvir,Spending on the environment,too little,2008,66.9,976
+natenvir,Spending on the environment,too little,2010,57.5,976
+natenvir,Spending on the environment,too little,2012,57.5,971
+natenvir,Spending on the environment,too little,2014,58.2,1244
+natenvir,Spending on the environment,too little,2016,62.1,1401
+natenvir,Spending on the environment,too little,2018,65.6,1157
+natenvir,Spending on the environment,too little,2021,69.2,1979
+natenvir,Spending on the environment,too little,2022,66.6,1752
+natenvir,Spending on the environment,too little,2024,65.7,1643
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1974,29.3,1410
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1975,30.1,1397
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1976,31.5,1401
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1977,30.9,1453
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1978,32.8,1435
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1980,33.3,1429
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1982,32.8,1739
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1983,34.2,770
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1984,37.1,1410
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1985,34.2,1462
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1986,36.0,1401
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1987,32.2,1679
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1988,36.9,1416
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1989,32.5,1442
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1990,36.1,1315
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1991,31.9,1459
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1993,35.6,1548
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1994,36.7,2879
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1996,37.5,2743
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",1998,35.4,2691
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2000,34.6,2644
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2002,35.4,1331
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2004,36.9,1309
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2006,34.7,4333
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2008,35.5,1933
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2010,33.1,1973
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2012,35.5,1874
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2014,33.9,2449
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2016,34.7,2756
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2018,32.9,2247
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2021,31.8,3964
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2022,35.1,3426
+polviews,Liberal or conservative,"conservative (slightly, conservative or extremely)",2024,35.1,3160
+finrela,Family income compared with others,above or far above average,1972,17.9,1599
+finrela,Family income compared with others,above or far above average,1973,19.0,1492
+finrela,Family income compared with others,above or far above average,1974,19.2,1473
+finrela,Family income compared with others,above or far above average,1975,20.5,1478
+finrela,Family income compared with others,above or far above average,1976,16.3,1484
+finrela,Family income compared with others,above or far above average,1977,21.0,1516
+finrela,Family income compared with others,above or far above average,1978,21.7,1523
+finrela,Family income compared with others,above or far above average,1980,19.3,1454
+finrela,Family income compared with others,above or far above average,1982,18.3,1834
+finrela,Family income compared with others,above or far above average,1983,20.7,1575
+finrela,Family income compared with others,above or far above average,1984,21.9,1461
+finrela,Family income compared with others,above or far above average,1985,19.3,1522
+finrela,Family income compared with others,above or far above average,1986,21.2,1459
+finrela,Family income compared with others,above or far above average,1987,22.3,1798
+finrela,Family income compared with others,above or far above average,1988,22.0,1469
+finrela,Family income compared with others,above or far above average,1989,22.9,1525
+finrela,Family income compared with others,above or far above average,1990,21.7,1364
+finrela,Family income compared with others,above or far above average,1991,21.1,1497
+finrela,Family income compared with others,above or far above average,1993,20.8,1587
+finrela,Family income compared with others,above or far above average,1994,21.9,2948
+finrela,Family income compared with others,above or far above average,1996,21.0,2868
+finrela,Family income compared with others,above or far above average,1998,23.8,2788
+finrela,Family income compared with others,above or far above average,2000,24.8,2783
+finrela,Family income compared with others,above or far above average,2002,21.5,1363
+finrela,Family income compared with others,above or far above average,2004,22.8,1323
+finrela,Family income compared with others,above or far above average,2006,21.2,2961
+finrela,Family income compared with others,above or far above average,2008,21.2,2000
+finrela,Family income compared with others,above or far above average,2010,20.2,2019
+finrela,Family income compared with others,above or far above average,2012,21.4,1952
+finrela,Family income compared with others,above or far above average,2014,22.5,2511
+finrela,Family income compared with others,above or far above average,2016,24.2,2839
+finrela,Family income compared with others,above or far above average,2018,23.6,2321
+finrela,Family income compared with others,above or far above average,2021,25.1,4020
+finrela,Family income compared with others,above or far above average,2022,24.5,3500
+finrela,Family income compared with others,above or far above average,2024,26.9,3274

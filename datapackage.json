@@ -1,0 +1,432 @@
+{
+  "name": "general-social-survey-trends",
+  "title": "US Public Opinion Trends from the General Social Survey, 1972-2024",
+  "status": "structured",
+  "description": "Confidence in American institutions has collapsed: 8% of Americans had a great deal of confidence in the press and 6% in Congress in 2024, against about a quarter in 1973. Trust in other people fell from 47% in 1972 to 34% in 2018, while the share with no religion rose from 5% to 26% and the share calling same-sex relations 'not wrong at all' from 12% to 56%. Yearly weighted answers to 22 long-running questions of the General Social Survey (GSS), 1972 to 2024.",
+  "version": "2024.3a",
+  "keywords": [
+    "General Social Survey",
+    "GSS trends",
+    "US public opinion over time",
+    "Americans trust in other people",
+    "social trust United States",
+    "confidence in institutions",
+    "confidence in the press",
+    "Americans happiness trend",
+    "no religion nones United States",
+    "marijuana legalization support",
+    "same-sex relations attitudes",
+    "death penalty support",
+    "NORC"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0 for the yearly percentages computed here (statistical facts, not the GSS microdata, which are not redistributed). NORC asks users to cite the GSS. Question wording in questions.csv is from the GSS 2024 Codebook, Copyright 2021-2026 NORC, used under the codebook's permission notice (reproduced in the README), not under CC BY 4.0.",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NORC at the University of Chicago, General Social Survey 1972-2024 cumulative data file, Release 3a (Stata)",
+      "path": "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip"
+    },
+    {
+      "title": "GSS: Get the data",
+      "path": "https://gss.norc.org/us/en/gss/get-the-data.html"
+    },
+    {
+      "title": "GSS 2024 Codebook, Release 3a",
+      "path": "https://gss.norc.org/content/dam/gss/get-documentation/pdf/codebook/GSS%202024%20Codebook%20R3a.pdf"
+    },
+    {
+      "title": "GSS terms and conditions",
+      "path": "https://gss.norc.org/us/en/gss/terms-and-conditions.html"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "headline",
+      "path": "data/headline.csv",
+      "title": "One headline share per question and year (for example, percent saying most people can be trusted)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "question",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "question",
+            "type": "string",
+            "description": "GSS variable name of the question, in lower case (for example trust). The questions resource gives the wording."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Short name of the question."
+          },
+          {
+            "name": "answer",
+            "type": "string",
+            "description": "The answer (or answers) the percentage counts, for example 'most people can be trusted' or 'a great deal'."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "GSS survey year. The GSS ran most years to 1994 and every other year since; there was no 2020 cross-section (2021 instead). The trust, fair, helpful and marijuana series stop in 2018 (see README)."
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Weighted percentage of respondents giving that answer, among those who gave any of the question's answers (don't know, no answer and refusals left out). Weight: WTSSPS."
+          },
+          {
+            "name": "respondents",
+            "type": "integer",
+            "description": "Unweighted number of respondents who answered the question that year."
+          }
+        ]
+      }
+    },
+    {
+      "name": "answers",
+      "path": "data/answers.csv",
+      "title": "Full answer distribution per question and year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "question",
+          "year",
+          "answer_code"
+        ],
+        "fields": [
+          {
+            "name": "question",
+            "type": "string",
+            "description": "GSS variable name of the question, in lower case (for example trust). The questions resource gives the wording."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "GSS survey year."
+          },
+          {
+            "name": "answer_code",
+            "type": "integer",
+            "description": "GSS answer code."
+          },
+          {
+            "name": "answer",
+            "type": "string",
+            "description": "GSS answer label, as in the codebook."
+          },
+          {
+            "name": "percent",
+            "type": "number",
+            "description": "Weighted percentage giving this answer, among respondents who gave any listed answer; the answers to one question in one year add to 100 (to rounding). Weight: WTSSPS."
+          },
+          {
+            "name": "respondents_answer",
+            "type": "integer",
+            "description": "Unweighted number of respondents giving this answer."
+          },
+          {
+            "name": "respondents_question",
+            "type": "integer",
+            "description": "Unweighted number of respondents who answered the question that year."
+          }
+        ]
+      }
+    },
+    {
+      "name": "questions",
+      "path": "data/questions.csv",
+      "title": "The 22 questions: wording, answers and years asked",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "primaryKey": [
+          "question"
+        ],
+        "fields": [
+          {
+            "name": "question",
+            "type": "string",
+            "description": "GSS variable name of the question, in lower case (for example trust). The questions resource gives the wording."
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "Group: wellbeing, trust, confidence, religion, social attitudes, policy or politics."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Short name of the question."
+          },
+          {
+            "name": "wording",
+            "type": "string",
+            "description": "Question wording from the GSS 2024 Codebook, Release 3a, lightly abridged. Copyright 2021-2026 NORC; used under the codebook's permission notice (see README), not under CC BY 4.0."
+          },
+          {
+            "name": "answers",
+            "type": "string",
+            "description": "Answer codes and labels."
+          },
+          {
+            "name": "headline_answer",
+            "type": "string",
+            "description": "The answer the headline table counts."
+          },
+          {
+            "name": "first_year",
+            "type": "year",
+            "description": "First GSS year with answers."
+          },
+          {
+            "name": "last_year",
+            "type": "year",
+            "description": "Last GSS year with answers."
+          },
+          {
+            "name": "years_asked",
+            "type": "integer",
+            "description": "Number of GSS years with answers."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "trust",
+      "title": "Fewer Americans trust each other: 47% said most people can be trusted in 1972, 34% in 2018",
+      "description": "Percent saying most people can be trusted (rather than 'you can't be too careful' or 'depends'), weighted, General Social Survey 1972-2018. Later years are left out: from 2021 the web version of the question was an experiment that NORC says should not be combined with the standard weights.",
+      "resources": [
+        "headline"
+      ],
+      "specType": "plot",
+      "spec": {
+        "height": 340,
+        "marginLeft": 48,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "label": "Most people can be trusted (%)",
+          "grid": true,
+          "domain": [
+            0,
+            60
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "data": {
+              "resource": "headline"
+            },
+            "filter": [
+              {
+                "field": "question",
+                "eq": "trust"
+              }
+            ],
+            "x": "year",
+            "y": "percent",
+            "stroke": "#1d4ed8",
+            "tip": true
+          },
+          {
+            "type": "dot",
+            "data": {
+              "resource": "headline"
+            },
+            "filter": [
+              {
+                "field": "question",
+                "eq": "trust"
+              }
+            ],
+            "x": "year",
+            "y": "percent",
+            "fill": "#1d4ed8",
+            "r": 2.5
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 1972,
+                "y": 46.6,
+                "t": "47% in 1972"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "dy": -12,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 2018,
+                "y": 33.8,
+                "t": "34% in 2018"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "dy": -12,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "name": "confidence",
+      "title": "8% of Americans have a great deal of confidence in the press and 6% in Congress, down from about a quarter in 1973",
+      "description": "Percent with 'a great deal' of confidence in the people running each institution (the other answers are 'only some' and 'hardly any'), weighted, General Social Survey 1973-2024. The survey was mostly online in 2021 and mixed-mode in 2022 and 2024; NORC warns that part of any change since 2018 may come from that.",
+      "resources": [
+        "headline"
+      ],
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 48,
+        "x": {
+          "label": null,
+          "tickFormat": "d",
+          "domain": [
+            1972,
+            2030
+          ]
+        },
+        "y": {
+          "label": "A great deal of confidence (%)",
+          "grid": true,
+          "domain": [
+            0,
+            60
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "data": {
+              "resource": "headline"
+            },
+            "filter": [
+              {
+                "field": "question",
+                "eq": "consci"
+              }
+            ],
+            "x": "year",
+            "y": "percent",
+            "stroke": "#8b929d",
+            "tip": true
+          },
+          {
+            "type": "line",
+            "data": {
+              "resource": "headline"
+            },
+            "filter": [
+              {
+                "field": "question",
+                "eq": "conpress"
+              }
+            ],
+            "x": "year",
+            "y": "percent",
+            "stroke": "#1d4ed8",
+            "tip": true
+          },
+          {
+            "type": "line",
+            "data": {
+              "resource": "headline"
+            },
+            "filter": [
+              {
+                "field": "question",
+                "eq": "conlegis"
+              }
+            ],
+            "x": "year",
+            "y": "percent",
+            "stroke": "#111827",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 2024,
+                "y": 36.3,
+                "t": "Science 36%"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "dx": 4,
+            "textAnchor": "start",
+            "stroke": "#6b7280"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 2024,
+                "y": 9.5,
+                "t": "Press 8%"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "dx": 4,
+            "textAnchor": "start",
+            "stroke": "#1d4ed8"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "x": 2024,
+                "y": 4,
+                "t": "Congress 6%"
+              }
+            ],
+            "x": "x",
+            "y": "y",
+            "text": "t",
+            "dx": 4,
+            "textAnchor": "start",
+            "stroke": "#111827"
+          }
+        ]
+      }
+    }
+  ]
+}

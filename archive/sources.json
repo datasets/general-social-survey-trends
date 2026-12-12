@@ -1,0 +1,16 @@
+[
+  {
+    "file": "(not stored) GSS_stata.zip",
+    "url": "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/GSS_stata.zip",
+    "retrieved": "2026-12-12",
+    "bytes": 47562980,
+    "sha256": "d4fd4e5057d53d6023e55d5114685430321c3ab00ef2bc11099c2358efc65dfe",
+    "last_modified": "Tue, 14 Jul 2026 15:09:11 GMT",
+    "contains": "gss7224_r3a.dta (597,893,254 bytes), codebook, release notes"
+  },
+  {
+    "file": "(not stored) GSS 2024 Codebook R3a",
+    "url": "https://gss.norc.org/content/dam/gss/get-documentation/pdf/codebook/GSS%202024%20Codebook%20R3a.pdf",
+    "retrieved": "2026-12-12"
+  }
+]

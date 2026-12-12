@@ -1,0 +1,2656 @@
+question,year,answer_code,answer,percent,respondents_answer,respondents_question
+cappun,1974,1,favor,65.9,933,1404
+cappun,1974,2,oppose,34.1,471,1404
+cappun,1975,1,favor,64.5,891,1383
+cappun,1975,2,oppose,35.5,492,1383
+cappun,1976,1,favor,69.1,980,1426
+cappun,1976,2,oppose,30.9,446,1426
+cappun,1977,1,favor,72.3,1022,1423
+cappun,1977,2,oppose,27.7,401,1423
+cappun,1978,1,favor,71.0,1016,1443
+cappun,1978,2,oppose,29.0,427,1443
+cappun,1980,1,favor,70.4,982,1372
+cappun,1980,2,oppose,29.6,390,1372
+cappun,1982,1,favor,78.3,1263,1737
+cappun,1982,2,oppose,21.7,474,1737
+cappun,1983,1,favor,78.1,1169,1523
+cappun,1983,2,oppose,21.9,354,1523
+cappun,1984,1,favor,76.3,1029,1376
+cappun,1984,2,oppose,23.7,347,1376
+cappun,1985,1,favor,78.7,1154,1451
+cappun,1985,2,oppose,21.3,297,1451
+cappun,1986,1,favor,76.5,1046,1390
+cappun,1986,2,oppose,23.5,344,1390
+cappun,1987,1,favor,73.5,1166,1685
+cappun,1987,2,oppose,26.5,519,1685
+cappun,1988,1,favor,76.9,1045,1373
+cappun,1988,2,oppose,23.1,328,1373
+cappun,1989,1,favor,77.9,1133,1447
+cappun,1989,2,oppose,22.1,314,1447
+cappun,1990,1,favor,79.4,1018,1282
+cappun,1990,2,oppose,20.6,264,1282
+cappun,1991,1,favor,76.6,1078,1414
+cappun,1991,2,oppose,23.4,336,1414
+cappun,1993,1,favor,78.2,1151,1488
+cappun,1993,2,oppose,21.8,337,1488
+cappun,1994,1,favor,80.2,2215,2795
+cappun,1994,2,oppose,19.8,580,2795
+cappun,1996,1,favor,78.0,2059,2680
+cappun,1996,2,oppose,22.0,621,2680
+cappun,1998,1,favor,74.1,1906,2599
+cappun,1998,2,oppose,25.9,693,2599
+cappun,2000,1,favor,70.7,1764,2565
+cappun,2000,2,oppose,29.3,801,2565
+cappun,2002,1,favor,70.2,899,1308
+cappun,2002,2,oppose,29.8,409,1308
+cappun,2004,1,favor,67.8,855,1257
+cappun,2004,2,oppose,32.2,402,1257
+cappun,2006,1,favor,69.2,1885,2815
+cappun,2006,2,oppose,30.8,930,2815
+cappun,2008,1,favor,67.2,1263,1902
+cappun,2008,2,oppose,32.8,639,1902
+cappun,2010,1,favor,68.0,1297,1921
+cappun,2010,2,oppose,32.0,624,1921
+cappun,2012,1,favor,66.6,1183,1824
+cappun,2012,2,oppose,33.4,641,1824
+cappun,2014,1,favor,65.7,1530,2379
+cappun,2014,2,oppose,34.3,849,2379
+cappun,2016,1,favor,61.4,1629,2695
+cappun,2016,2,oppose,38.6,1066,2695
+cappun,2018,1,favor,64.2,1385,2193
+cappun,2018,2,oppose,35.8,808,2193
+cappun,2021,1,favor,56.7,2222,3957
+cappun,2021,2,oppose,43.3,1735,3957
+cappun,2022,1,favor,61.5,2013,3340
+cappun,2022,2,oppose,38.5,1327,3340
+cappun,2024,1,favor,62.1,1243,2067
+cappun,2024,2,oppose,37.9,824,2067
+conbus,1973,1,a great deal,30.7,439,1400
+conbus,1973,2,only some,57.2,799,1400
+conbus,1973,3,hardly any,12.1,162,1400
+conbus,1974,1,a great deal,32.3,465,1430
+conbus,1974,2,only some,52.5,750,1430
+conbus,1974,3,hardly any,15.2,215,1430
+conbus,1975,1,a great deal,21.0,286,1401
+conbus,1975,2,only some,56.2,801,1401
+conbus,1975,3,hardly any,22.8,314,1401
+conbus,1976,1,a great deal,21.7,328,1416
+conbus,1976,2,only some,55.5,764,1416
+conbus,1976,3,hardly any,22.8,324,1416
+conbus,1977,1,a great deal,27.2,415,1465
+conbus,1977,2,only some,59.9,862,1465
+conbus,1977,3,hardly any,12.9,188,1465
+conbus,1978,1,a great deal,21.6,331,1461
+conbus,1978,2,only some,61.7,885,1461
+conbus,1978,3,hardly any,16.7,245,1461
+conbus,1980,1,a great deal,28.2,399,1386
+conbus,1980,2,only some,56.7,779,1386
+conbus,1980,3,hardly any,15.1,208,1386
+conbus,1982,1,a great deal,24.0,393,1756
+conbus,1982,2,only some,61.7,1085,1756
+conbus,1982,3,hardly any,14.3,278,1756
+conbus,1983,1,a great deal,24.8,379,1529
+conbus,1983,2,only some,60.4,937,1529
+conbus,1983,3,hardly any,14.8,213,1529
+conbus,1984,1,a great deal,33.0,301,947
+conbus,1984,2,only some,58.8,561,947
+conbus,1984,3,hardly any,8.2,85,947
+conbus,1986,1,a great deal,26.6,353,1411
+conbus,1986,2,only some,63.7,908,1411
+conbus,1986,3,hardly any,9.7,150,1411
+conbus,1987,1,a great deal,31.6,502,1730
+conbus,1987,2,only some,58.8,1052,1730
+conbus,1987,3,hardly any,9.6,176,1730
+conbus,1988,1,a great deal,26.0,245,948
+conbus,1988,2,only some,62.3,598,948
+conbus,1988,3,hardly any,11.7,105,948
+conbus,1989,1,a great deal,25.9,244,973
+conbus,1989,2,only some,63.5,623,973
+conbus,1989,3,hardly any,10.5,106,973
+conbus,1990,1,a great deal,27.0,223,864
+conbus,1990,2,only some,61.2,544,864
+conbus,1990,3,hardly any,11.8,97,864
+conbus,1991,1,a great deal,20.6,205,966
+conbus,1991,2,only some,65.7,629,966
+conbus,1991,3,hardly any,13.7,132,966
+conbus,1993,1,a great deal,21.6,221,1012
+conbus,1993,2,only some,65.0,661,1012
+conbus,1993,3,hardly any,13.4,130,1012
+conbus,1994,1,a great deal,26.6,510,1941
+conbus,1994,2,only some,63.8,1232,1941
+conbus,1994,3,hardly any,9.6,199,1941
+conbus,1996,1,a great deal,24.6,447,1844
+conbus,1996,2,only some,61.8,1137,1844
+conbus,1996,3,hardly any,13.6,260,1844
+conbus,1998,1,a great deal,28.3,500,1821
+conbus,1998,2,only some,58.4,1078,1821
+conbus,1998,3,hardly any,13.4,243,1821
+conbus,2000,1,a great deal,29.6,528,1812
+conbus,2000,2,only some,59.8,1077,1812
+conbus,2000,3,hardly any,10.6,207,1812
+conbus,2002,1,a great deal,18.1,158,893
+conbus,2002,2,only some,65.3,572,893
+conbus,2002,3,hardly any,16.5,163,893
+conbus,2004,1,a great deal,18.1,146,858
+conbus,2004,2,only some,63.6,545,858
+conbus,2004,3,hardly any,18.3,167,858
+conbus,2006,1,a great deal,18.6,335,1936
+conbus,2006,2,only some,63.2,1205,1936
+conbus,2006,3,hardly any,18.2,396,1936
+conbus,2008,1,a great deal,16.1,207,1333
+conbus,2008,2,only some,67.1,882,1333
+conbus,2008,3,hardly any,16.8,244,1333
+conbus,2010,1,a great deal,13.6,174,1339
+conbus,2010,2,only some,62.3,848,1339
+conbus,2010,3,hardly any,24.1,317,1339
+conbus,2012,1,a great deal,18.7,216,1303
+conbus,2012,2,only some,62.0,814,1303
+conbus,2012,3,hardly any,19.3,273,1303
+conbus,2014,1,a great deal,19.3,312,1655
+conbus,2014,2,only some,62.8,1030,1655
+conbus,2014,3,hardly any,17.9,313,1655
+conbus,2016,1,a great deal,18.7,340,1926
+conbus,2016,2,only some,64.1,1246,1926
+conbus,2016,3,hardly any,17.2,340,1926
+conbus,2018,1,a great deal,20.6,294,1528
+conbus,2018,2,only some,65.1,1012,1528
+conbus,2018,3,hardly any,14.3,222,1528
+conbus,2021,1,a great deal,16.7,450,2656
+conbus,2021,2,only some,60.2,1628,2656
+conbus,2021,3,hardly any,23.1,578,2656
+conbus,2022,1,a great deal,15.0,326,2318
+conbus,2022,2,only some,63.8,1463,2318
+conbus,2022,3,hardly any,21.2,529,2318
+conbus,2024,1,a great deal,15.0,303,2139
+conbus,2024,2,only some,60.7,1265,2139
+conbus,2024,3,hardly any,24.3,571,2139
+confed,1973,1,a great deal,29.6,439,1469
+confed,1973,2,only some,51.7,755,1469
+confed,1973,3,hardly any,18.7,275,1469
+confed,1974,1,a great deal,13.9,202,1450
+confed,1974,2,only some,43.4,630,1450
+confed,1974,3,hardly any,42.7,618,1450
+confed,1975,1,a great deal,13.7,198,1450
+confed,1975,2,only some,55.9,813,1450
+confed,1975,3,hardly any,30.4,439,1450
+confed,1976,1,a great deal,13.3,201,1449
+confed,1976,2,only some,61.0,874,1449
+confed,1976,3,hardly any,25.6,374,1449
+confed,1977,1,a great deal,27.8,426,1477
+confed,1977,2,only some,57.9,830,1477
+confed,1977,3,hardly any,14.3,221,1477
+confed,1978,1,a great deal,12.4,191,1479
+confed,1978,2,only some,61.1,908,1479
+confed,1978,3,hardly any,26.4,380,1479
+confed,1980,1,a great deal,13.5,177,1416
+confed,1980,2,only some,50.5,737,1416
+confed,1980,3,hardly any,36.0,502,1416
+confed,1982,1,a great deal,21.2,323,1802
+confed,1982,2,only some,54.2,984,1802
+confed,1982,3,hardly any,24.6,495,1802
+confed,1983,1,a great deal,14.0,206,1545
+confed,1983,2,only some,57.3,868,1545
+confed,1983,3,hardly any,28.8,471,1545
+confed,1984,1,a great deal,19.8,181,954
+confed,1984,2,only some,52.3,493,954
+confed,1984,3,hardly any,27.8,280,954
+confed,1986,1,a great deal,22.7,302,1427
+confed,1986,2,only some,54.7,779,1427
+confed,1986,3,hardly any,22.6,346,1427
+confed,1987,1,a great deal,19.6,316,1750
+confed,1987,2,only some,52.8,904,1750
+confed,1987,3,hardly any,27.6,530,1750
+confed,1988,1,a great deal,18.1,164,960
+confed,1988,2,only some,54.2,530,960
+confed,1988,3,hardly any,27.7,266,960
+confed,1989,1,a great deal,22.3,202,984
+confed,1989,2,only some,56.2,557,984
+confed,1989,3,hardly any,21.5,225,984
+confed,1990,1,a great deal,25.2,210,869
+confed,1990,2,only some,51.4,451,869
+confed,1990,3,hardly any,23.4,208,869
+confed,1991,1,a great deal,28.1,263,990
+confed,1991,2,only some,50.5,515,990
+confed,1991,3,hardly any,21.4,212,990
+confed,1993,1,a great deal,11.9,124,1020
+confed,1993,2,only some,53.2,556,1020
+confed,1993,3,hardly any,34.9,340,1020
+confed,1994,1,a great deal,11.8,226,1961
+confed,1994,2,only some,52.5,1034,1961
+confed,1994,3,hardly any,35.7,701,1961
+confed,1996,1,a great deal,10.7,194,1856
+confed,1996,2,only some,45.5,862,1856
+confed,1996,3,hardly any,43.7,800,1856
+confed,1998,1,a great deal,14.3,265,1845
+confed,1998,2,only some,49.1,909,1845
+confed,1998,3,hardly any,36.6,671,1845
+confed,2000,1,a great deal,14.8,249,1805
+confed,2000,2,only some,50.3,924,1805
+confed,2000,3,hardly any,34.9,632,1805
+confed,2002,1,a great deal,28.4,243,891
+confed,2002,2,only some,51.3,455,891
+confed,2002,3,hardly any,20.3,193,891
+confed,2004,1,a great deal,21.2,179,862
+confed,2004,2,only some,47.8,412,862
+confed,2004,3,hardly any,31.0,271,862
+confed,2006,1,a great deal,16.3,282,1941
+confed,2006,2,only some,45.8,870,1941
+confed,2006,3,hardly any,37.9,789,1941
+confed,2008,1,a great deal,10.6,133,1332
+confed,2008,2,only some,50.5,647,1332
+confed,2008,3,hardly any,39.0,552,1332
+confed,2010,1,a great deal,17.6,227,1346
+confed,2010,2,only some,46.0,620,1346
+confed,2010,3,hardly any,36.3,499,1346
+confed,2012,1,a great deal,13.6,196,1307
+confed,2012,2,only some,49.7,618,1307
+confed,2012,3,hardly any,36.7,493,1307
+confed,2014,1,a great deal,11.1,199,1653
+confed,2014,2,only some,44.3,723,1653
+confed,2014,3,hardly any,44.6,731,1653
+confed,2016,1,a great deal,13.0,238,1916
+confed,2016,2,only some,44.4,851,1916
+confed,2016,3,hardly any,42.5,827,1916
+confed,2018,1,a great deal,13.7,182,1533
+confed,2018,2,only some,43.2,659,1533
+confed,2018,3,hardly any,43.1,692,1533
+confed,2021,1,a great deal,13.2,336,2658
+confed,2021,2,only some,43.3,1140,2658
+confed,2021,3,hardly any,43.5,1182,2658
+confed,2022,1,a great deal,9.9,243,2330
+confed,2022,2,only some,42.5,962,2330
+confed,2022,3,hardly any,47.6,1125,2330
+confed,2024,1,a great deal,12.1,266,2145
+confed,2024,2,only some,41.6,876,2145
+confed,2024,3,hardly any,46.4,1003,2145
+conjudge,1973,1,a great deal,32.0,471,1447
+conjudge,1973,2,only some,52.7,745,1447
+conjudge,1973,3,hardly any,15.3,231,1447
+conjudge,1974,1,a great deal,34.4,492,1415
+conjudge,1974,2,only some,50.2,710,1415
+conjudge,1974,3,hardly any,15.3,213,1415
+conjudge,1975,1,a great deal,32.5,457,1421
+conjudge,1975,2,only some,48.6,688,1421
+conjudge,1975,3,hardly any,18.9,276,1421
+conjudge,1976,1,a great deal,36.3,528,1407
+conjudge,1976,2,only some,47.6,650,1407
+conjudge,1976,3,hardly any,16.1,229,1407
+conjudge,1977,1,a great deal,36.8,543,1460
+conjudge,1977,2,only some,52.1,752,1460
+conjudge,1977,3,hardly any,11.1,165,1460
+conjudge,1978,1,a great deal,30.8,429,1458
+conjudge,1978,2,only some,54.3,806,1458
+conjudge,1978,3,hardly any,14.9,223,1458
+conjudge,1980,1,a great deal,26.4,361,1381
+conjudge,1980,2,only some,52.8,734,1381
+conjudge,1980,3,hardly any,20.8,286,1381
+conjudge,1982,1,a great deal,32.2,543,1783
+conjudge,1982,2,only some,55.6,1003,1783
+conjudge,1982,3,hardly any,12.2,237,1783
+conjudge,1983,1,a great deal,29.4,434,1534
+conjudge,1983,2,only some,56.9,875,1534
+conjudge,1983,3,hardly any,13.7,225,1534
+conjudge,1984,1,a great deal,37.5,325,943
+conjudge,1984,2,only some,50.2,497,943
+conjudge,1984,3,hardly any,12.3,121,943
+conjudge,1986,1,a great deal,32.7,434,1405
+conjudge,1986,2,only some,53.2,765,1405
+conjudge,1986,3,hardly any,14.1,206,1405
+conjudge,1987,1,a great deal,39.7,622,1736
+conjudge,1987,2,only some,49.6,924,1736
+conjudge,1987,3,hardly any,10.6,190,1736
+conjudge,1988,1,a great deal,37.4,344,948
+conjudge,1988,2,only some,52.3,499,948
+conjudge,1988,3,hardly any,10.3,105,948
+conjudge,1989,1,a great deal,37.1,356,984
+conjudge,1989,2,only some,52.6,517,984
+conjudge,1989,3,hardly any,10.3,111,984
+conjudge,1990,1,a great deal,36.7,315,860
+conjudge,1990,2,only some,49.7,431,860
+conjudge,1990,3,hardly any,13.5,114,860
+conjudge,1991,1,a great deal,40.0,373,967
+conjudge,1991,2,only some,47.0,470,967
+conjudge,1991,3,hardly any,13.0,124,967
+conjudge,1993,1,a great deal,31.6,322,1009
+conjudge,1993,2,only some,53.8,546,1009
+conjudge,1993,3,hardly any,14.6,141,1009
+conjudge,1994,1,a great deal,32.0,604,1935
+conjudge,1994,2,only some,51.7,1003,1935
+conjudge,1994,3,hardly any,16.3,328,1935
+conjudge,1996,1,a great deal,30.2,543,1820
+conjudge,1996,2,only some,51.0,959,1820
+conjudge,1996,3,hardly any,18.8,318,1820
+conjudge,1998,1,a great deal,33.6,592,1809
+conjudge,1998,2,only some,51.6,950,1809
+conjudge,1998,3,hardly any,14.8,267,1809
+conjudge,2000,1,a great deal,35.2,601,1772
+conjudge,2000,2,only some,51.5,932,1772
+conjudge,2000,3,hardly any,13.3,239,1772
+conjudge,2002,1,a great deal,39.1,321,879
+conjudge,2002,2,only some,50.5,454,879
+conjudge,2002,3,hardly any,10.4,104,879
+conjudge,2004,1,a great deal,32.1,266,858
+conjudge,2004,2,only some,52.6,451,858
+conjudge,2004,3,hardly any,15.3,141,858
+conjudge,2006,1,a great deal,34.5,632,1916
+conjudge,2006,2,only some,50.5,977,1916
+conjudge,2006,3,hardly any,15.0,307,1916
+conjudge,2008,1,a great deal,31.3,405,1325
+conjudge,2008,2,only some,54.5,716,1325
+conjudge,2008,3,hardly any,14.2,204,1325
+conjudge,2010,1,a great deal,31.6,400,1335
+conjudge,2010,2,only some,51.9,706,1335
+conjudge,2010,3,hardly any,16.5,229,1335
+conjudge,2012,1,a great deal,30.1,378,1295
+conjudge,2012,2,only some,54.5,700,1295
+conjudge,2012,3,hardly any,15.4,217,1295
+conjudge,2014,1,a great deal,24.2,395,1641
+conjudge,2014,2,only some,55.5,912,1641
+conjudge,2014,3,hardly any,20.3,334,1641
+conjudge,2016,1,a great deal,27.4,488,1915
+conjudge,2016,2,only some,53.6,1038,1915
+conjudge,2016,3,hardly any,19.0,389,1915
+conjudge,2018,1,a great deal,33.3,462,1519
+conjudge,2018,2,only some,52.4,828,1519
+conjudge,2018,3,hardly any,14.3,229,1519
+conjudge,2021,1,a great deal,25.8,689,2662
+conjudge,2021,2,only some,52.8,1437,2662
+conjudge,2021,3,hardly any,21.5,536,2662
+conjudge,2022,1,a great deal,17.7,373,2327
+conjudge,2022,2,only some,46.5,1060,2327
+conjudge,2022,3,hardly any,35.9,894,2327
+conjudge,2024,1,a great deal,18.6,360,2145
+conjudge,2024,2,only some,44.8,935,2145
+conjudge,2024,3,hardly any,36.7,850,2145
+conlegis,1973,1,a great deal,24.1,352,1458
+conlegis,1973,2,only some,60.6,883,1458
+conlegis,1973,3,hardly any,15.2,223,1458
+conlegis,1974,1,a great deal,17.5,253,1436
+conlegis,1974,2,only some,61.5,874,1436
+conlegis,1974,3,hardly any,21.0,309,1436
+conlegis,1975,1,a great deal,13.9,198,1444
+conlegis,1975,2,only some,60.3,872,1444
+conlegis,1975,3,hardly any,25.8,374,1444
+conlegis,1976,1,a great deal,13.7,205,1455
+conlegis,1976,2,only some,59.8,869,1455
+conlegis,1976,3,hardly any,26.5,381,1455
+conlegis,1977,1,a great deal,19.1,291,1479
+conlegis,1977,2,only some,63.4,927,1479
+conlegis,1977,3,hardly any,17.5,261,1479
+conlegis,1978,1,a great deal,13.3,197,1479
+conlegis,1978,2,only some,65.6,963,1479
+conlegis,1978,3,hardly any,21.1,319,1479
+conlegis,1980,1,a great deal,9.6,136,1408
+conlegis,1980,2,only some,56.2,779,1408
+conlegis,1980,3,hardly any,34.2,493,1408
+conlegis,1982,1,a great deal,14.0,241,1808
+conlegis,1982,2,only some,63.5,1131,1808
+conlegis,1982,3,hardly any,22.5,436,1808
+conlegis,1983,1,a great deal,11.4,158,1545
+conlegis,1983,2,only some,65.3,1016,1545
+conlegis,1983,3,hardly any,23.3,371,1545
+conlegis,1984,1,a great deal,14.3,123,957
+conlegis,1984,2,only some,64.5,622,957
+conlegis,1984,3,hardly any,21.2,212,957
+conlegis,1986,1,a great deal,17.7,238,1428
+conlegis,1986,2,only some,62.1,892,1428
+conlegis,1986,3,hardly any,20.3,298,1428
+conlegis,1987,1,a great deal,17.4,284,1751
+conlegis,1987,2,only some,63.4,1134,1751
+conlegis,1987,3,hardly any,19.1,333,1751
+conlegis,1988,1,a great deal,16.8,153,962
+conlegis,1988,2,only some,63.1,616,962
+conlegis,1988,3,hardly any,20.2,193,962
+conlegis,1989,1,a great deal,18.1,174,999
+conlegis,1989,2,only some,60.5,600,999
+conlegis,1989,3,hardly any,21.4,225,999
+conlegis,1990,1,a great deal,16.6,137,869
+conlegis,1990,2,only some,60.8,528,869
+conlegis,1990,3,hardly any,22.6,204,869
+conlegis,1991,1,a great deal,18.9,180,981
+conlegis,1991,2,only some,55.1,542,981
+conlegis,1991,3,hardly any,26.0,259,981
+conlegis,1993,1,a great deal,6.9,73,1029
+conlegis,1993,2,only some,49.5,528,1029
+conlegis,1993,3,hardly any,43.5,428,1029
+conlegis,1994,1,a great deal,9.0,154,1949
+conlegis,1994,2,only some,51.0,1006,1949
+conlegis,1994,3,hardly any,40.0,789,1949
+conlegis,1996,1,a great deal,7.8,146,1859
+conlegis,1996,2,only some,48.3,893,1859
+conlegis,1996,3,hardly any,43.9,820,1859
+conlegis,1998,1,a great deal,11.6,200,1842
+conlegis,1998,2,only some,56.9,1071,1842
+conlegis,1998,3,hardly any,31.6,571,1842
+conlegis,2000,1,a great deal,14.0,227,1803
+conlegis,2000,2,only some,56.9,1044,1803
+conlegis,2000,3,hardly any,29.1,532,1803
+conlegis,2002,1,a great deal,15.2,117,892
+conlegis,2002,2,only some,58.9,553,892
+conlegis,2002,3,hardly any,25.9,222,892
+conlegis,2004,1,a great deal,16.2,115,863
+conlegis,2004,2,only some,58.7,497,863
+conlegis,2004,3,hardly any,25.1,251,863
+conlegis,2006,1,a great deal,12.0,209,1938
+conlegis,2006,2,only some,53.9,1026,1938
+conlegis,2006,3,hardly any,34.0,703,1938
+conlegis,2008,1,a great deal,10.4,126,1338
+conlegis,2008,2,only some,52.0,686,1338
+conlegis,2008,3,hardly any,37.6,526,1338
+conlegis,2010,1,a great deal,11.0,125,1347
+conlegis,2010,2,only some,47.9,635,1347
+conlegis,2010,3,hardly any,41.1,587,1347
+conlegis,2012,1,a great deal,7.4,87,1295
+conlegis,2012,2,only some,45.8,569,1295
+conlegis,2012,3,hardly any,46.8,639,1295
+conlegis,2014,1,a great deal,5.9,93,1644
+conlegis,2014,2,only some,41.5,651,1644
+conlegis,2014,3,hardly any,52.6,900,1644
+conlegis,2016,1,a great deal,5.9,112,1925
+conlegis,2016,2,only some,41.7,777,1925
+conlegis,2016,3,hardly any,52.4,1036,1925
+conlegis,2018,1,a great deal,6.2,81,1523
+conlegis,2018,2,only some,47.6,697,1523
+conlegis,2018,3,hardly any,46.2,745,1523
+conlegis,2021,1,a great deal,7.0,141,2661
+conlegis,2021,2,only some,41.4,1089,2661
+conlegis,2021,3,hardly any,51.6,1431,2661
+conlegis,2022,1,a great deal,5.7,112,2331
+conlegis,2022,2,only some,41.1,904,2331
+conlegis,2022,3,hardly any,53.2,1315,2331
+conlegis,2024,1,a great deal,5.6,113,2148
+conlegis,2024,2,only some,42.5,852,2148
+conlegis,2024,3,hardly any,51.9,1183,2148
+conmedic,1973,1,a great deal,54.9,809,1482
+conmedic,1973,2,only some,39.2,587,1482
+conmedic,1973,3,hardly any,5.9,86,1482
+conmedic,1974,1,a great deal,62.4,895,1460
+conmedic,1974,2,only some,33.1,499,1460
+conmedic,1974,3,hardly any,4.4,66,1460
+conmedic,1975,1,a great deal,52.4,751,1465
+conmedic,1975,2,only some,39.9,597,1465
+conmedic,1975,3,hardly any,7.7,117,1465
+conmedic,1976,1,a great deal,54.9,807,1472
+conmedic,1976,2,only some,35.7,527,1472
+conmedic,1976,3,hardly any,9.4,138,1472
+conmedic,1977,1,a great deal,53.9,786,1509
+conmedic,1977,2,only some,40.3,629,1509
+conmedic,1977,3,hardly any,5.8,94,1509
+conmedic,1978,1,a great deal,47.3,703,1515
+conmedic,1978,2,only some,43.0,672,1515
+conmedic,1978,3,hardly any,9.7,140,1515
+conmedic,1980,1,a great deal,54.1,768,1445
+conmedic,1980,2,only some,38.1,568,1445
+conmedic,1980,3,hardly any,7.8,109,1445
+conmedic,1982,1,a great deal,45.9,828,1831
+conmedic,1982,2,only some,47.0,870,1831
+conmedic,1982,3,hardly any,7.1,133,1831
+conmedic,1983,1,a great deal,52.7,823,1574
+conmedic,1983,2,only some,40.6,655,1574
+conmedic,1983,3,hardly any,6.7,96,1574
+conmedic,1984,1,a great deal,51.0,499,968
+conmedic,1984,2,only some,43.5,407,968
+conmedic,1984,3,hardly any,5.4,62,968
+conmedic,1986,1,a great deal,48.5,673,1447
+conmedic,1986,2,only some,44.3,664,1447
+conmedic,1986,3,hardly any,7.3,110,1447
+conmedic,1987,1,a great deal,53.1,929,1792
+conmedic,1987,2,only some,41.3,762,1792
+conmedic,1987,3,hardly any,5.6,101,1792
+conmedic,1988,1,a great deal,53.5,509,984
+conmedic,1988,2,only some,40.7,416,984
+conmedic,1988,3,hardly any,5.8,59,984
+conmedic,1989,1,a great deal,48.2,477,1015
+conmedic,1989,2,only some,44.4,468,1015
+conmedic,1989,3,hardly any,7.4,70,1015
+conmedic,1990,1,a great deal,45.6,410,889
+conmedic,1990,2,only some,47.3,418,889
+conmedic,1990,3,hardly any,7.1,61,889
+conmedic,1991,1,a great deal,49.1,481,1000
+conmedic,1991,2,only some,43.2,442,1000
+conmedic,1991,3,hardly any,7.7,77,1000
+conmedic,1993,1,a great deal,40.9,411,1039
+conmedic,1993,2,only some,50.6,539,1039
+conmedic,1993,3,hardly any,8.5,89,1039
+conmedic,1994,1,a great deal,43.2,831,1989
+conmedic,1994,2,only some,46.4,962,1989
+conmedic,1994,3,hardly any,10.4,196,1989
+conmedic,1996,1,a great deal,45.9,856,1899
+conmedic,1996,2,only some,45.4,872,1899
+conmedic,1996,3,hardly any,8.7,171,1899
+conmedic,1998,1,a great deal,46.3,844,1875
+conmedic,1998,2,only some,44.9,864,1875
+conmedic,1998,3,hardly any,8.9,167,1875
+conmedic,2000,1,a great deal,45.5,825,1860
+conmedic,2000,2,only some,45.2,856,1860
+conmedic,2000,3,hardly any,9.3,179,1860
+conmedic,2002,1,a great deal,38.6,337,907
+conmedic,2002,2,only some,49.9,468,907
+conmedic,2002,3,hardly any,11.5,102,907
+conmedic,2004,1,a great deal,37.4,319,873
+conmedic,2004,2,only some,49.5,435,873
+conmedic,2004,3,hardly any,13.0,119,873
+conmedic,2006,1,a great deal,40.8,778,1973
+conmedic,2006,2,only some,48.7,979,1973
+conmedic,2006,3,hardly any,10.5,216,1973
+conmedic,2008,1,a great deal,39.4,508,1359
+conmedic,2008,2,only some,50.0,691,1359
+conmedic,2008,3,hardly any,10.6,160,1359
+conmedic,2010,1,a great deal,42.5,558,1363
+conmedic,2010,2,only some,46.6,647,1363
+conmedic,2010,3,hardly any,10.9,158,1363
+conmedic,2012,1,a great deal,40.2,516,1327
+conmedic,2012,2,only some,49.8,665,1327
+conmedic,2012,3,hardly any,10.0,146,1327
+conmedic,2014,1,a great deal,39.1,637,1676
+conmedic,2014,2,only some,49.6,848,1676
+conmedic,2014,3,hardly any,11.3,191,1676
+conmedic,2016,1,a great deal,36.7,694,1942
+conmedic,2016,2,only some,50.4,969,1942
+conmedic,2016,3,hardly any,12.9,279,1942
+conmedic,2018,1,a great deal,38.8,553,1554
+conmedic,2018,2,only some,49.5,790,1554
+conmedic,2018,3,hardly any,11.8,211,1554
+conmedic,2021,1,a great deal,37.7,1070,2662
+conmedic,2021,2,only some,53.0,1346,2662
+conmedic,2021,3,hardly any,9.3,246,2662
+conmedic,2022,1,a great deal,33.5,786,2355
+conmedic,2022,2,only some,50.4,1196,2355
+conmedic,2022,3,hardly any,16.1,373,2355
+conmedic,2024,1,a great deal,26.3,569,2159
+conmedic,2024,2,only some,53.9,1162,2159
+conmedic,2024,3,hardly any,19.8,428,2159
+conpress,1973,1,a great deal,23.2,346,1477
+conpress,1973,2,only some,62.4,911,1477
+conpress,1973,3,hardly any,14.5,220,1477
+conpress,1974,1,a great deal,26.1,383,1463
+conpress,1974,2,only some,56.1,821,1463
+conpress,1974,3,hardly any,17.7,259,1463
+conpress,1975,1,a great deal,25.2,354,1442
+conpress,1975,2,only some,55.9,823,1442
+conpress,1975,3,hardly any,18.9,265,1442
+conpress,1976,1,a great deal,28.8,424,1463
+conpress,1976,2,only some,52.8,776,1463
+conpress,1976,3,hardly any,18.4,263,1463
+conpress,1977,1,a great deal,25.3,383,1493
+conpress,1977,2,only some,59.0,874,1493
+conpress,1977,3,hardly any,15.7,236,1493
+conpress,1978,1,a great deal,21.1,307,1501
+conpress,1978,2,only some,59.0,893,1501
+conpress,1978,3,hardly any,19.9,301,1501
+conpress,1980,1,a great deal,23.6,322,1424
+conpress,1980,2,only some,59.5,849,1424
+conpress,1980,3,hardly any,16.9,253,1424
+conpress,1982,1,a great deal,18.7,330,1805
+conpress,1982,2,only some,60.6,1111,1805
+conpress,1982,3,hardly any,20.7,364,1805
+conpress,1983,1,a great deal,13.8,215,1564
+conpress,1983,2,only some,60.3,974,1564
+conpress,1983,3,hardly any,25.9,375,1564
+conpress,1984,1,a great deal,18.8,166,959
+conpress,1984,2,only some,59.8,574,959
+conpress,1984,3,hardly any,21.3,219,959
+conpress,1986,1,a great deal,19.4,268,1438
+conpress,1986,2,only some,54.4,797,1438
+conpress,1986,3,hardly any,26.2,373,1438
+conpress,1987,1,a great deal,18.3,342,1769
+conpress,1987,2,only some,56.8,1016,1769
+conpress,1987,3,hardly any,24.9,411,1769
+conpress,1988,1,a great deal,19.7,182,961
+conpress,1988,2,only some,54.9,529,961
+conpress,1988,3,hardly any,25.4,250,961
+conpress,1989,1,a great deal,17.9,171,1002
+conpress,1989,2,only some,54.7,556,1002
+conpress,1989,3,hardly any,27.4,275,1002
+conpress,1990,1,a great deal,15.7,132,867
+conpress,1990,2,only some,58.3,516,867
+conpress,1990,3,hardly any,26.0,219,867
+conpress,1991,1,a great deal,17.1,166,993
+conpress,1991,2,only some,53.6,545,993
+conpress,1991,3,hardly any,29.3,282,993
+conpress,1993,1,a great deal,11.1,114,1032
+conpress,1993,2,only some,48.7,512,1032
+conpress,1993,3,hardly any,40.2,406,1032
+conpress,1994,1,a great deal,10.8,195,1970
+conpress,1994,2,only some,49.5,992,1970
+conpress,1994,3,hardly any,39.7,783,1970
+conpress,1996,1,a great deal,11.3,205,1867
+conpress,1996,2,only some,47.9,918,1867
+conpress,1996,3,hardly any,40.8,744,1867
+conpress,1998,1,a great deal,9.4,176,1862
+conpress,1998,2,only some,47.0,878,1862
+conpress,1998,3,hardly any,43.5,808,1862
+conpress,2000,1,a great deal,10.5,191,1837
+conpress,2000,2,only some,47.5,879,1837
+conpress,2000,3,hardly any,42.0,767,1837
+conpress,2002,1,a great deal,10.6,92,899
+conpress,2002,2,only some,48.2,425,899
+conpress,2002,3,hardly any,41.2,382,899
+conpress,2004,1,a great deal,9.6,80,873
+conpress,2004,2,only some,47.5,415,873
+conpress,2004,3,hardly any,42.9,378,873
+conpress,2006,1,a great deal,10.4,208,1965
+conpress,2006,2,only some,49.0,947,1965
+conpress,2006,3,hardly any,40.7,810,1965
+conpress,2008,1,a great deal,8.9,117,1348
+conpress,2008,2,only some,46.0,616,1348
+conpress,2008,3,hardly any,45.1,615,1348
+conpress,2010,1,a great deal,11.1,140,1355
+conpress,2010,2,only some,46.6,621,1355
+conpress,2010,3,hardly any,42.3,594,1355
+conpress,2012,1,a great deal,9.4,119,1310
+conpress,2012,2,only some,44.3,578,1310
+conpress,2012,3,hardly any,46.3,613,1310
+conpress,2014,1,a great deal,7.8,137,1663
+conpress,2014,2,only some,47.8,781,1663
+conpress,2014,3,hardly any,44.4,745,1663
+conpress,2016,1,a great deal,8.0,159,1937
+conpress,2016,2,only some,41.8,815,1937
+conpress,2016,3,hardly any,50.2,963,1937
+conpress,2018,1,a great deal,13.4,199,1548
+conpress,2018,2,only some,41.0,636,1548
+conpress,2018,3,hardly any,45.5,713,1548
+conpress,2021,1,a great deal,10.3,306,2654
+conpress,2021,2,only some,41.7,1093,2654
+conpress,2021,3,hardly any,48.1,1255,2654
+conpress,2022,1,a great deal,7.1,203,2342
+conpress,2022,2,only some,38.3,929,2342
+conpress,2022,3,hardly any,54.6,1210,2342
+conpress,2024,1,a great deal,7.5,178,2142
+conpress,2024,2,only some,37.5,818,2142
+conpress,2024,3,hardly any,55.0,1146,2142
+consci,1973,1,a great deal,41.1,552,1353
+consci,1973,2,only some,52.3,704,1353
+consci,1973,3,hardly any,6.6,97,1353
+consci,1974,1,a great deal,50.6,667,1324
+consci,1974,2,only some,41.6,558,1324
+consci,1974,3,hardly any,7.7,99,1324
+consci,1975,1,a great deal,42.0,560,1328
+consci,1975,2,only some,50.7,672,1328
+consci,1975,3,hardly any,7.4,96,1328
+consci,1976,1,a great deal,47.9,638,1314
+consci,1976,2,only some,43.6,564,1314
+consci,1976,3,hardly any,8.5,112,1314
+consci,1977,1,a great deal,44.2,624,1403
+consci,1977,2,only some,50.4,696,1403
+consci,1977,3,hardly any,5.4,83,1403
+consci,1978,1,a great deal,40.8,553,1401
+consci,1978,2,only some,50.9,737,1401
+consci,1978,3,hardly any,8.4,111,1401
+consci,1980,1,a great deal,44.4,607,1322
+consci,1980,2,only some,47.8,622,1322
+consci,1980,3,hardly any,7.8,93,1322
+consci,1982,1,a great deal,43.3,645,1664
+consci,1982,2,only some,50.2,886,1664
+consci,1982,3,hardly any,6.5,133,1664
+consci,1983,1,a great deal,44.9,662,1492
+consci,1983,2,only some,48.9,745,1492
+consci,1983,3,hardly any,6.1,85,1492
+consci,1984,1,a great deal,49.9,436,920
+consci,1984,2,only some,44.1,430,920
+consci,1984,3,hardly any,6.0,54,920
+consci,1986,1,a great deal,42.9,569,1379
+consci,1986,2,only some,50.0,697,1379
+consci,1986,3,hardly any,7.1,113,1379
+consci,1987,1,a great deal,47.8,754,1677
+consci,1987,2,only some,45.4,793,1677
+consci,1987,3,hardly any,6.8,130,1677
+consci,1988,1,a great deal,43.2,385,914
+consci,1988,2,only some,51.2,473,914
+consci,1988,3,hardly any,5.7,56,914
+consci,1989,1,a great deal,45.2,414,937
+consci,1989,2,only some,47.9,460,937
+consci,1989,3,hardly any,6.9,63,937
+consci,1990,1,a great deal,42.2,335,819
+consci,1990,2,only some,50.7,425,819
+consci,1990,3,hardly any,7.2,59,819
+consci,1991,1,a great deal,43.8,411,941
+consci,1991,2,only some,48.9,467,941
+consci,1991,3,hardly any,7.3,63,941
+consci,1993,1,a great deal,40.4,395,962
+consci,1993,2,only some,51.9,496,962
+consci,1993,3,hardly any,7.6,71,962
+consci,1994,1,a great deal,41.1,769,1896
+consci,1994,2,only some,51.4,986,1896
+consci,1994,3,hardly any,7.5,141,1896
+consci,1996,1,a great deal,43.3,752,1763
+consci,1996,2,only some,48.3,867,1763
+consci,1996,3,hardly any,8.4,144,1763
+consci,1998,1,a great deal,43.9,756,1760
+consci,1998,2,only some,47.1,855,1760
+consci,1998,3,hardly any,8.9,149,1760
+consci,2000,1,a great deal,45.3,779,1739
+consci,2000,2,only some,46.6,819,1739
+consci,2000,3,hardly any,8.1,141,1739
+consci,2002,1,a great deal,40.5,336,857
+consci,2002,2,only some,50.2,440,857
+consci,2002,3,hardly any,9.3,81,857
+consci,2004,1,a great deal,42.6,359,845
+consci,2004,2,only some,50.6,434,845
+consci,2004,3,hardly any,6.8,52,845
+consci,2006,1,a great deal,44.1,807,1890
+consci,2006,2,only some,49.6,943,1890
+consci,2006,3,hardly any,6.3,140,1890
+consci,2008,1,a great deal,40.2,524,1301
+consci,2008,2,only some,53.8,701,1301
+consci,2008,3,hardly any,6.0,76,1301
+consci,2010,1,a great deal,42.9,544,1306
+consci,2010,2,only some,50.8,683,1306
+consci,2010,3,hardly any,6.3,79,1306
+consci,2012,1,a great deal,42.3,529,1264
+consci,2012,2,only some,50.5,643,1264
+consci,2012,3,hardly any,7.1,92,1264
+consci,2014,1,a great deal,43.0,680,1623
+consci,2014,2,only some,49.4,811,1623
+consci,2014,3,hardly any,7.6,132,1623
+consci,2016,1,a great deal,43.6,791,1884
+consci,2016,2,only some,50.6,976,1884
+consci,2016,3,hardly any,5.8,117,1884
+consci,2018,1,a great deal,47.6,681,1506
+consci,2018,2,only some,46.4,725,1506
+consci,2018,3,hardly any,6.0,100,1506
+consci,2021,1,a great deal,47.9,1337,2654
+consci,2021,2,only some,45.0,1141,2654
+consci,2021,3,hardly any,7.2,176,2654
+consci,2022,1,a great deal,39.0,930,2314
+consci,2022,2,only some,48.2,1088,2314
+consci,2022,3,hardly any,12.7,296,2314
+consci,2024,1,a great deal,36.3,756,2121
+consci,2024,2,only some,51.7,1089,2121
+consci,2024,3,hardly any,12.0,276,2121
+fair,1972,1,would take advantage of you,34.1,542,1592
+fair,1972,2,would try to be fair,60.3,954,1592
+fair,1972,3,depends,5.5,96,1592
+fair,1973,1,would take advantage of you,37.2,562,1495
+fair,1973,2,would try to be fair,57.9,861,1495
+fair,1973,3,depends,5.0,72,1495
+fair,1975,1,would take advantage of you,31.0,454,1476
+fair,1975,2,would try to be fair,62.2,917,1476
+fair,1975,3,depends,6.8,105,1476
+fair,1976,1,would take advantage of you,37.5,542,1491
+fair,1976,2,would try to be fair,58.0,887,1491
+fair,1976,3,depends,4.5,62,1491
+fair,1978,1,would take advantage of you,31.8,454,1515
+fair,1978,2,would try to be fair,62.5,983,1515
+fair,1978,3,depends,5.7,78,1515
+fair,1980,1,would take advantage of you,34.9,505,1450
+fair,1980,2,would try to be fair,60.3,882,1450
+fair,1980,3,depends,4.7,63,1450
+fair,1983,1,would take advantage of you,36.4,553,1585
+fair,1983,2,would try to be fair,59.0,950,1585
+fair,1983,3,depends,4.6,82,1585
+fair,1984,1,would take advantage of you,34.8,507,1467
+fair,1984,2,would try to be fair,62.6,913,1467
+fair,1984,3,depends,2.6,47,1467
+fair,1986,1,would take advantage of you,33.3,490,1456
+fair,1986,2,would try to be fair,62.9,911,1456
+fair,1986,3,depends,3.7,55,1456
+fair,1987,1,would take advantage of you,38.9,751,1792
+fair,1987,2,would try to be fair,57.9,966,1792
+fair,1987,3,depends,3.2,75,1792
+fair,1988,1,would take advantage of you,33.6,335,984
+fair,1988,2,would try to be fair,60.1,598,984
+fair,1988,3,depends,6.3,51,984
+fair,1989,1,would take advantage of you,36.5,376,1029
+fair,1989,2,would try to be fair,58.2,599,1029
+fair,1989,3,depends,5.3,54,1029
+fair,1990,1,would take advantage of you,37.3,325,893
+fair,1990,2,would try to be fair,56.5,515,893
+fair,1990,3,depends,6.2,53,893
+fair,1991,1,would take advantage of you,38.3,366,1004
+fair,1991,2,would try to be fair,56.5,579,1004
+fair,1991,3,depends,5.3,59,1004
+fair,1993,1,would take advantage of you,38.6,384,1047
+fair,1993,2,would try to be fair,54.3,589,1047
+fair,1993,3,depends,7.1,74,1047
+fair,1994,1,would take advantage of you,40.8,787,1986
+fair,1994,2,would try to be fair,52.3,1065,1986
+fair,1994,3,depends,6.9,134,1986
+fair,1996,1,would take advantage of you,43.9,804,1890
+fair,1996,2,would try to be fair,49.5,954,1890
+fair,1996,3,depends,6.6,132,1890
+fair,1998,1,would take advantage of you,39.0,725,1889
+fair,1998,2,would try to be fair,52.3,997,1889
+fair,1998,3,depends,8.7,167,1889
+fair,2000,1,would take advantage of you,37.8,718,1863
+fair,2000,2,would try to be fair,52.5,973,1863
+fair,2000,3,depends,9.7,172,1863
+fair,2002,1,would take advantage of you,40.6,361,909
+fair,2002,2,would try to be fair,48.9,451,909
+fair,2002,3,depends,10.5,97,909
+fair,2004,1,would take advantage of you,42.0,347,871
+fair,2004,2,would try to be fair,49.2,444,871
+fair,2004,3,depends,8.8,80,871
+fair,2006,1,would take advantage of you,38.7,781,1979
+fair,2006,2,would try to be fair,49.0,962,1979
+fair,2006,3,depends,12.4,236,1979
+fair,2008,1,would take advantage of you,41.3,553,1359
+fair,2008,2,would try to be fair,50.0,701,1359
+fair,2008,3,depends,8.7,105,1359
+fair,2010,1,would take advantage of you,38.0,524,1365
+fair,2010,2,would try to be fair,53.2,720,1365
+fair,2010,3,depends,8.7,121,1365
+fair,2012,1,would take advantage of you,43.6,553,1326
+fair,2012,2,would try to be fair,49.8,684,1326
+fair,2012,3,depends,6.6,89,1326
+fair,2014,1,would take advantage of you,41.1,675,1681
+fair,2014,2,would try to be fair,50.7,869,1681
+fair,2014,3,depends,8.2,137,1681
+fair,2016,1,would take advantage of you,40.7,797,1939
+fair,2016,2,would try to be fair,53.4,1028,1939
+fair,2016,3,depends,5.9,114,1939
+fair,2018,1,would take advantage of you,39.7,671,1550
+fair,2018,2,would try to be fair,52.4,767,1550
+fair,2018,3,depends,7.9,112,1550
+fefam,1977,1,strongly agree,18.2,275,1503
+fefam,1977,2,agree,46.5,714,1503
+fefam,1977,3,disagree,29.3,422,1503
+fefam,1977,4,strongly disagree,6.1,92,1503
+fefam,1985,1,strongly agree,9.5,150,1502
+fefam,1985,2,agree,36.4,577,1502
+fefam,1985,3,disagree,40.4,574,1502
+fefam,1985,4,strongly disagree,13.8,201,1502
+fefam,1986,1,strongly agree,8.9,132,1444
+fefam,1986,2,agree,37.8,557,1444
+fefam,1986,3,disagree,40.5,576,1444
+fefam,1986,4,strongly disagree,12.7,179,1444
+fefam,1988,1,strongly agree,9.3,88,964
+fefam,1988,2,agree,32.1,318,964
+fefam,1988,3,disagree,42.9,399,964
+fefam,1988,4,strongly disagree,15.7,159,964
+fefam,1989,1,strongly agree,10.3,95,977
+fefam,1989,2,agree,30.2,305,977
+fefam,1989,3,disagree,42.4,413,977
+fefam,1989,4,strongly disagree,17.2,164,977
+fefam,1990,1,strongly agree,7.1,64,901
+fefam,1990,2,agree,33.1,301,901
+fefam,1990,3,disagree,46.0,405,901
+fefam,1990,4,strongly disagree,13.9,131,901
+fefam,1991,1,strongly agree,8.3,76,996
+fefam,1991,2,agree,34.6,344,996
+fefam,1991,3,disagree,41.4,405,996
+fefam,1991,4,strongly disagree,15.8,171,996
+fefam,1993,1,strongly agree,5.5,64,1054
+fefam,1993,2,agree,30.2,318,1054
+fefam,1993,3,disagree,46.8,491,1054
+fefam,1993,4,strongly disagree,17.5,181,1054
+fefam,1994,1,strongly agree,6.9,131,1916
+fefam,1994,2,agree,28.2,540,1916
+fefam,1994,3,disagree,47.1,896,1916
+fefam,1994,4,strongly disagree,17.7,349,1916
+fefam,1996,1,strongly agree,8.1,179,2353
+fefam,1996,2,agree,32.2,725,2353
+fefam,1996,3,disagree,43.1,1034,2353
+fefam,1996,4,strongly disagree,16.7,415,2353
+fefam,1998,1,strongly agree,7.5,130,1818
+fefam,1998,2,agree,28.2,509,1818
+fefam,1998,3,disagree,46.2,836,1818
+fefam,1998,4,strongly disagree,18.1,343,1818
+fefam,2000,1,strongly agree,11.6,204,1804
+fefam,2000,2,agree,30.2,531,1804
+fefam,2000,3,disagree,39.9,731,1804
+fefam,2000,4,strongly disagree,18.3,338,1804
+fefam,2002,1,strongly agree,10.4,91,898
+fefam,2002,2,agree,30.7,257,898
+fefam,2002,3,disagree,42.4,382,898
+fefam,2002,4,strongly disagree,16.5,168,898
+fefam,2004,1,strongly agree,9.1,79,894
+fefam,2004,2,agree,29.1,257,894
+fefam,2004,3,disagree,45.8,394,894
+fefam,2004,4,strongly disagree,15.9,164,894
+fefam,2006,1,strongly agree,9.2,166,1968
+fefam,2006,2,agree,26.3,538,1968
+fefam,2006,3,disagree,47.6,918,1968
+fefam,2006,4,strongly disagree,17.0,346,1968
+fefam,2008,1,strongly agree,8.3,122,1308
+fefam,2008,2,agree,28.0,359,1308
+fefam,2008,3,disagree,46.4,587,1308
+fefam,2008,4,strongly disagree,17.3,240,1308
+fefam,2010,1,strongly agree,7.3,107,1418
+fefam,2010,2,agree,28.7,404,1418
+fefam,2010,3,disagree,43.6,610,1418
+fefam,2010,4,strongly disagree,20.5,297,1418
+fefam,2012,1,strongly agree,6.4,87,1285
+fefam,2012,2,agree,25.6,313,1285
+fefam,2012,3,disagree,48.5,636,1285
+fefam,2012,4,strongly disagree,19.4,249,1285
+fefam,2014,1,strongly agree,6.6,105,1655
+fefam,2014,2,agree,25.6,410,1655
+fefam,2014,3,disagree,47.5,785,1655
+fefam,2014,4,strongly disagree,20.3,355,1655
+fefam,2016,1,strongly agree,5.9,110,1872
+fefam,2016,2,agree,21.2,405,1872
+fefam,2016,3,disagree,46.4,853,1872
+fefam,2016,4,strongly disagree,26.4,504,1872
+fefam,2018,1,strongly agree,5.5,88,1545
+fefam,2018,2,agree,19.7,310,1545
+fefam,2018,3,disagree,45.5,714,1545
+fefam,2018,4,strongly disagree,29.4,433,1545
+fefam,2021,1,strongly agree,5.2,131,2708
+fefam,2021,2,agree,17.1,410,2708
+fefam,2021,3,disagree,42.2,1137,2708
+fefam,2021,4,strongly disagree,35.5,1030,2708
+fefam,2022,1,strongly agree,6.2,136,2348
+fefam,2022,2,agree,18.9,437,2348
+fefam,2022,3,disagree,43.7,1000,2348
+fefam,2022,4,strongly disagree,31.2,775,2348
+fefam,2024,1,strongly agree,8.9,167,2162
+fefam,2024,2,agree,22.9,492,2162
+fefam,2024,3,disagree,41.2,899,2162
+fefam,2024,4,strongly disagree,27.0,604,2162
+finrela,1972,1,far below average,3.2,58,1599
+finrela,1972,2,below average,20.3,351,1599
+finrela,1972,3,average,58.6,918,1599
+finrela,1972,4,above average,16.9,254,1599
+finrela,1972,5,far above average,1.0,18,1599
+finrela,1973,1,far below average,3.4,54,1492
+finrela,1973,2,below average,18.3,283,1492
+finrela,1973,3,average,59.3,875,1492
+finrela,1973,4,above average,17.5,258,1492
+finrela,1973,5,far above average,1.5,22,1492
+finrela,1974,1,far below average,4.2,57,1473
+finrela,1974,2,below average,20.7,307,1473
+finrela,1974,3,average,55.9,824,1473
+finrela,1974,4,above average,18.1,267,1473
+finrela,1974,5,far above average,1.1,18,1473
+finrela,1975,1,far below average,4.1,66,1478
+finrela,1975,2,below average,22.5,349,1478
+finrela,1975,3,average,52.9,777,1478
+finrela,1975,4,above average,19.1,267,1478
+finrela,1975,5,far above average,1.4,19,1478
+finrela,1976,1,far below average,3.8,61,1484
+finrela,1976,2,below average,24.7,372,1484
+finrela,1976,3,average,55.2,819,1484
+finrela,1976,4,above average,15.3,219,1484
+finrela,1976,5,far above average,0.9,13,1484
+finrela,1977,1,far below average,4.8,80,1516
+finrela,1977,2,below average,21.5,359,1516
+finrela,1977,3,average,52.6,780,1516
+finrela,1977,4,above average,18.9,269,1516
+finrela,1977,5,far above average,2.1,28,1516
+finrela,1978,1,far below average,4.3,70,1523
+finrela,1978,2,below average,21.5,341,1523
+finrela,1978,3,average,52.5,811,1523
+finrela,1978,4,above average,19.2,275,1523
+finrela,1978,5,far above average,2.5,26,1523
+finrela,1980,1,far below average,4.5,70,1454
+finrela,1980,2,below average,23.4,342,1454
+finrela,1980,3,average,52.7,763,1454
+finrela,1980,4,above average,17.1,246,1454
+finrela,1980,5,far above average,2.2,33,1454
+finrela,1982,1,far below average,4.8,113,1834
+finrela,1982,2,below average,24.4,520,1834
+finrela,1982,3,average,52.5,928,1834
+finrela,1982,4,above average,17.0,252,1834
+finrela,1982,5,far above average,1.3,21,1834
+finrela,1983,1,far below average,6.3,99,1575
+finrela,1983,2,below average,21.8,368,1575
+finrela,1983,3,average,51.1,777,1575
+finrela,1983,4,above average,18.4,294,1575
+finrela,1983,5,far above average,2.3,37,1575
+finrela,1984,1,far below average,4.7,76,1461
+finrela,1984,2,below average,21.7,346,1461
+finrela,1984,3,average,51.7,756,1461
+finrela,1984,4,above average,20.6,261,1461
+finrela,1984,5,far above average,1.3,22,1461
+finrela,1985,1,far below average,5.1,89,1522
+finrela,1985,2,below average,22.9,351,1522
+finrela,1985,3,average,52.7,783,1522
+finrela,1985,4,above average,17.1,270,1522
+finrela,1985,5,far above average,2.1,29,1522
+finrela,1986,1,far below average,5.3,83,1459
+finrela,1986,2,below average,22.0,349,1459
+finrela,1986,3,average,51.5,727,1459
+finrela,1986,4,above average,19.3,270,1459
+finrela,1986,5,far above average,1.9,30,1459
+finrela,1987,1,far below average,3.9,94,1798
+finrela,1987,2,below average,23.6,469,1798
+finrela,1987,3,average,50.2,884,1798
+finrela,1987,4,above average,21.1,327,1798
+finrela,1987,5,far above average,1.2,24,1798
+finrela,1988,1,far below average,4.0,67,1469
+finrela,1988,2,below average,22.1,343,1469
+finrela,1988,3,average,51.9,761,1469
+finrela,1988,4,above average,19.7,267,1469
+finrela,1988,5,far above average,2.4,31,1469
+finrela,1989,1,far below average,4.6,65,1525
+finrela,1989,2,below average,21.7,352,1525
+finrela,1989,3,average,50.8,771,1525
+finrela,1989,4,above average,21.3,313,1525
+finrela,1989,5,far above average,1.6,24,1525
+finrela,1990,1,far below average,4.7,67,1364
+finrela,1990,2,below average,21.5,320,1364
+finrela,1990,3,average,52.1,684,1364
+finrela,1990,4,above average,19.7,266,1364
+finrela,1990,5,far above average,2.1,27,1364
+finrela,1991,1,far below average,4.8,77,1497
+finrela,1991,2,below average,21.7,346,1497
+finrela,1991,3,average,52.4,763,1497
+finrela,1991,4,above average,19.4,284,1497
+finrela,1991,5,far above average,1.7,27,1497
+finrela,1993,1,far below average,6.1,102,1587
+finrela,1993,2,below average,23.7,373,1587
+finrela,1993,3,average,49.4,776,1587
+finrela,1993,4,above average,19.2,305,1587
+finrela,1993,5,far above average,1.6,31,1587
+finrela,1994,1,far below average,3.7,138,2948
+finrela,1994,2,below average,23.8,714,2948
+finrela,1994,3,average,50.5,1436,2948
+finrela,1994,4,above average,19.8,592,2948
+finrela,1994,5,far above average,2.1,68,2948
+finrela,1996,1,far below average,5.7,177,2868
+finrela,1996,2,below average,23.8,700,2868
+finrela,1996,3,average,49.4,1384,2868
+finrela,1996,4,above average,18.5,534,2868
+finrela,1996,5,far above average,2.5,73,2868
+finrela,1998,1,far below average,5.8,168,2788
+finrela,1998,2,below average,22.7,639,2788
+finrela,1998,3,average,47.7,1322,2788
+finrela,1998,4,above average,21.4,595,2788
+finrela,1998,5,far above average,2.5,64,2788
+finrela,2000,1,far below average,5.3,165,2783
+finrela,2000,2,below average,20.8,615,2783
+finrela,2000,3,average,49.1,1354,2783
+finrela,2000,4,above average,21.7,562,2783
+finrela,2000,5,far above average,3.1,87,2783
+finrela,2002,1,far below average,5.3,86,1363
+finrela,2002,2,below average,23.7,340,1363
+finrela,2002,3,average,49.5,646,1363
+finrela,2002,4,above average,18.9,255,1363
+finrela,2002,5,far above average,2.6,36,1363
+finrela,2004,1,far below average,4.1,70,1323
+finrela,2004,2,below average,23.6,322,1323
+finrela,2004,3,average,49.6,622,1323
+finrela,2004,4,above average,20.5,272,1323
+finrela,2004,5,far above average,2.3,37,1323
+finrela,2006,1,far below average,5.3,186,2961
+finrela,2006,2,below average,23.7,738,2961
+finrela,2006,3,average,49.8,1422,2961
+finrela,2006,4,above average,19.7,562,2961
+finrela,2006,5,far above average,1.5,53,2961
+finrela,2008,1,far below average,6.6,145,2000
+finrela,2008,2,below average,25.4,545,2000
+finrela,2008,3,average,46.9,885,2000
+finrela,2008,4,above average,19.2,385,2000
+finrela,2008,5,far above average,2.0,40,2000
+finrela,2010,1,far below average,6.4,150,2019
+finrela,2010,2,below average,30.0,606,2019
+finrela,2010,3,average,43.4,851,2019
+finrela,2010,4,above average,17.8,360,2019
+finrela,2010,5,far above average,2.4,52,2019
+finrela,2012,1,far below average,6.8,158,1952
+finrela,2012,2,below average,26.2,539,1952
+finrela,2012,3,average,45.6,858,1952
+finrela,2012,4,above average,18.7,342,1952
+finrela,2012,5,far above average,2.7,55,1952
+finrela,2014,1,far below average,6.5,179,2511
+finrela,2014,2,below average,25.3,666,2511
+finrela,2014,3,average,45.7,1118,2511
+finrela,2014,4,above average,19.8,483,2511
+finrela,2014,5,far above average,2.6,65,2511
+finrela,2016,1,far below average,5.2,183,2839
+finrela,2016,2,below average,25.6,764,2839
+finrela,2016,3,average,44.9,1232,2839
+finrela,2016,4,above average,21.2,585,2839
+finrela,2016,5,far above average,3.0,75,2839
+finrela,2018,1,far below average,6.3,153,2321
+finrela,2018,2,below average,24.3,597,2321
+finrela,2018,3,average,45.7,1042,2321
+finrela,2018,4,above average,21.7,476,2321
+finrela,2018,5,far above average,2.0,53,2321
+finrela,2021,1,far below average,7.1,287,4020
+finrela,2021,2,below average,26.3,978,4020
+finrela,2021,3,average,41.4,1603,4020
+finrela,2021,4,above average,21.6,1000,4020
+finrela,2021,5,far above average,3.5,152,4020
+finrela,2022,1,far below average,6.3,274,3500
+finrela,2022,2,below average,24.4,923,3500
+finrela,2022,3,average,44.7,1451,3500
+finrela,2022,4,above average,20.6,723,3500
+finrela,2022,5,far above average,3.9,129,3500
+finrela,2024,1,far below average,7.0,290,3274
+finrela,2024,2,below average,24.5,862,3274
+finrela,2024,3,average,41.6,1289,3274
+finrela,2024,4,above average,23.2,724,3274
+finrela,2024,5,far above average,3.7,109,3274
+grass,1973,1,should be legal,20.3,275,1471
+grass,1973,2,should not be legal,79.7,1196,1471
+grass,1975,1,should be legal,23.4,301,1414
+grass,1975,2,should not be legal,76.6,1113,1414
+grass,1976,1,should be legal,29.6,416,1447
+grass,1976,2,should not be legal,70.4,1031,1447
+grass,1978,1,should be legal,31.3,447,1464
+grass,1978,2,should not be legal,68.7,1017,1464
+grass,1980,1,should be legal,27.1,364,1420
+grass,1980,2,should not be legal,72.9,1056,1420
+grass,1983,1,should be legal,20.6,324,1546
+grass,1983,2,should not be legal,79.4,1222,1546
+grass,1984,1,should be legal,23.0,332,1406
+grass,1984,2,should not be legal,77.0,1074,1406
+grass,1986,1,should be legal,18.3,263,1437
+grass,1986,2,should not be legal,81.7,1174,1437
+grass,1987,1,should be legal,17.4,300,1761
+grass,1987,2,should not be legal,82.6,1461,1761
+grass,1988,1,should be legal,17.7,171,955
+grass,1988,2,should not be legal,82.3,784,955
+grass,1989,1,should be legal,17.4,169,998
+grass,1989,2,should not be legal,82.6,829,998
+grass,1990,1,should be legal,17.7,146,867
+grass,1990,2,should not be legal,82.3,721,867
+grass,1991,1,should be legal,18.3,182,972
+grass,1991,2,should not be legal,81.7,790,972
+grass,1993,1,should be legal,23.9,234,1004
+grass,1993,2,should not be legal,76.1,770,1004
+grass,1994,1,should be legal,23.5,457,1907
+grass,1994,2,should not be legal,76.5,1450,1907
+grass,1996,1,should be legal,26.3,492,1824
+grass,1996,2,should not be legal,73.7,1332,1824
+grass,1998,1,should be legal,28.8,525,1788
+grass,1998,2,should not be legal,71.2,1263,1788
+grass,2000,1,should be legal,32.0,597,1780
+grass,2000,2,should not be legal,68.0,1183,1780
+grass,2002,1,should be legal,34.6,306,851
+grass,2002,2,should not be legal,65.4,545,851
+grass,2004,1,should be legal,34.3,292,802
+grass,2004,2,should not be legal,65.7,510,802
+grass,2006,1,should be legal,35.8,672,1828
+grass,2006,2,should not be legal,64.2,1156,1828
+grass,2008,1,should be legal,38.5,496,1247
+grass,2008,2,should not be legal,61.5,751,1247
+grass,2010,1,should be legal,48.5,603,1259
+grass,2010,2,should not be legal,51.5,656,1259
+grass,2012,1,should be legal,46.5,586,1234
+grass,2012,2,should not be legal,53.5,648,1234
+grass,2014,1,should be legal,55.3,870,1574
+grass,2014,2,should not be legal,44.7,704,1574
+grass,2016,1,should be legal,60.1,1126,1843
+grass,2016,2,should not be legal,39.9,717,1843
+grass,2018,1,should be legal,63.4,938,1447
+grass,2018,2,should not be legal,36.6,509,1447
+gunlaw,1972,1,favor,74.2,1131,1562
+gunlaw,1972,2,oppose,25.8,431,1562
+gunlaw,1973,1,favor,74.9,1099,1470
+gunlaw,1973,2,oppose,25.1,371,1470
+gunlaw,1974,1,favor,76.2,1112,1459
+gunlaw,1974,2,oppose,23.8,347,1459
+gunlaw,1975,1,favor,74.8,1096,1450
+gunlaw,1975,2,oppose,25.2,354,1450
+gunlaw,1976,1,favor,72.8,1068,1472
+gunlaw,1976,2,oppose,27.2,404,1472
+gunlaw,1977,1,favor,72.4,1094,1499
+gunlaw,1977,2,oppose,27.6,405,1499
+gunlaw,1980,1,favor,70.4,1018,1439
+gunlaw,1980,2,oppose,29.6,421,1439
+gunlaw,1982,1,favor,72.7,1347,1814
+gunlaw,1982,2,oppose,27.3,467,1814
+gunlaw,1984,1,favor,70.8,1034,1430
+gunlaw,1984,2,oppose,29.2,396,1430
+gunlaw,1985,1,favor,74.7,1105,1511
+gunlaw,1985,2,oppose,25.3,406,1511
+gunlaw,1987,1,favor,70.9,1304,1780
+gunlaw,1987,2,oppose,29.1,476,1780
+gunlaw,1988,1,favor,75.9,717,947
+gunlaw,1988,2,oppose,24.1,230,947
+gunlaw,1989,1,favor,79.6,803,1015
+gunlaw,1989,2,oppose,20.4,212,1015
+gunlaw,1990,1,favor,80.9,719,898
+gunlaw,1990,2,oppose,19.1,179,898
+gunlaw,1991,1,favor,80.8,801,976
+gunlaw,1991,2,oppose,19.2,175,976
+gunlaw,1993,1,favor,81.3,870,1055
+gunlaw,1993,2,oppose,18.7,185,1055
+gunlaw,1994,1,favor,79.0,1551,1957
+gunlaw,1994,2,oppose,21.0,406,1957
+gunlaw,1996,1,favor,81.4,1544,1882
+gunlaw,1996,2,oppose,18.6,338,1882
+gunlaw,1998,1,favor,83.2,1535,1837
+gunlaw,1998,2,oppose,16.8,302,1837
+gunlaw,2000,1,favor,80.7,1479,1811
+gunlaw,2000,2,oppose,19.3,332,1811
+gunlaw,2002,1,favor,81.4,737,916
+gunlaw,2002,2,oppose,18.6,179,916
+gunlaw,2004,1,favor,80.5,709,891
+gunlaw,2004,2,oppose,19.5,182,891
+gunlaw,2006,1,favor,79.9,1568,1963
+gunlaw,2006,2,oppose,20.1,395,1963
+gunlaw,2008,1,favor,78.7,1050,1333
+gunlaw,2008,2,oppose,21.3,283,1333
+gunlaw,2010,1,favor,74.9,947,1271
+gunlaw,2010,2,oppose,25.1,324,1271
+gunlaw,2012,1,favor,73.3,944,1283
+gunlaw,2012,2,oppose,26.7,339,1283
+gunlaw,2014,1,favor,71.9,1224,1693
+gunlaw,2014,2,oppose,28.1,469,1693
+gunlaw,2016,1,favor,70.7,1330,1858
+gunlaw,2016,2,oppose,29.3,528,1858
+gunlaw,2018,1,favor,72.2,1102,1541
+gunlaw,2018,2,oppose,27.8,439,1541
+gunlaw,2021,1,favor,65.5,2686,3992
+gunlaw,2021,2,oppose,34.5,1306,3992
+gunlaw,2022,1,favor,69.7,1643,2302
+gunlaw,2022,2,oppose,30.3,659,2302
+gunlaw,2024,1,favor,68.5,1523,2191
+gunlaw,2024,2,oppose,31.5,668,2191
+happy,1972,1,very happy,30.3,486,1606
+happy,1972,2,pretty happy,53.2,855,1606
+happy,1972,3,not too happy,16.5,265,1606
+happy,1973,1,very happy,36.1,538,1500
+happy,1973,2,pretty happy,51.6,766,1500
+happy,1973,3,not too happy,12.3,196,1500
+happy,1974,1,very happy,36.4,561,1480
+happy,1974,2,pretty happy,50.4,725,1480
+happy,1974,3,not too happy,13.2,194,1480
+happy,1975,1,very happy,32.5,488,1485
+happy,1975,2,pretty happy,54.1,803,1485
+happy,1975,3,not too happy,13.4,194,1485
+happy,1976,1,very happy,34.4,511,1499
+happy,1976,2,pretty happy,53.2,800,1499
+happy,1976,3,not too happy,12.4,188,1499
+happy,1977,1,very happy,35.5,532,1527
+happy,1977,2,pretty happy,53.7,813,1527
+happy,1977,3,not too happy,10.8,182,1527
+happy,1978,1,very happy,33.6,521,1517
+happy,1978,2,pretty happy,58.0,851,1517
+happy,1978,3,not too happy,8.4,145,1517
+happy,1980,1,very happy,34.1,496,1462
+happy,1980,2,pretty happy,53.1,771,1462
+happy,1980,3,not too happy,12.8,195,1462
+happy,1982,1,very happy,33.9,567,1855
+happy,1982,2,pretty happy,54.4,1019,1855
+happy,1982,3,not too happy,11.8,269,1855
+happy,1983,1,very happy,31.4,490,1573
+happy,1983,2,pretty happy,55.7,882,1573
+happy,1983,3,not too happy,12.9,201,1573
+happy,1984,1,very happy,35.2,502,1445
+happy,1984,2,pretty happy,52.6,756,1445
+happy,1984,3,not too happy,12.2,187,1445
+happy,1985,1,very happy,29.1,438,1530
+happy,1985,2,pretty happy,60.0,918,1530
+happy,1985,3,not too happy,10.9,174,1530
+happy,1986,1,very happy,32.8,468,1449
+happy,1986,2,pretty happy,56.6,816,1449
+happy,1986,3,not too happy,10.6,165,1449
+happy,1987,1,very happy,33.6,518,1780
+happy,1987,2,pretty happy,55.1,1023,1780
+happy,1987,3,not too happy,11.3,239,1780
+happy,1988,1,very happy,36.1,498,1466
+happy,1988,2,pretty happy,55.7,832,1466
+happy,1988,3,not too happy,8.3,136,1466
+happy,1989,1,very happy,34.2,498,1526
+happy,1989,2,pretty happy,56.1,880,1526
+happy,1989,3,not too happy,9.7,148,1526
+happy,1990,1,very happy,35.1,455,1361
+happy,1990,2,pretty happy,56.5,784,1361
+happy,1990,3,not too happy,8.4,122,1361
+happy,1991,1,very happy,31.7,467,1504
+happy,1991,2,pretty happy,58.8,872,1504
+happy,1991,3,not too happy,9.5,165,1504
+happy,1993,1,very happy,31.4,506,1601
+happy,1993,2,pretty happy,58.6,917,1601
+happy,1993,3,not too happy,10.0,178,1601
+happy,1994,1,very happy,30.0,857,2977
+happy,1994,2,pretty happy,58.3,1756,2977
+happy,1994,3,not too happy,11.7,364,2977
+happy,1996,1,very happy,32.2,877,2885
+happy,1996,2,pretty happy,57.3,1659,2885
+happy,1996,3,not too happy,10.5,349,2885
+happy,1998,1,very happy,33.4,891,2806
+happy,1998,2,pretty happy,55.5,1575,2806
+happy,1998,3,not too happy,11.2,340,2806
+happy,2000,1,very happy,34.7,881,2777
+happy,2000,2,pretty happy,55.8,1603,2777
+happy,2000,3,not too happy,9.5,293,2777
+happy,2002,1,very happy,32.6,415,1369
+happy,2002,2,pretty happy,55.9,784,1369
+happy,2002,3,not too happy,11.4,170,1369
+happy,2004,1,very happy,32.2,419,1337
+happy,2004,2,pretty happy,55.0,738,1337
+happy,2004,3,not too happy,12.8,180,1337
+happy,2006,1,very happy,32.2,920,2986
+happy,2006,2,pretty happy,55.9,1676,2986
+happy,2006,3,not too happy,11.9,390,2986
+happy,2008,1,very happy,30.9,599,2015
+happy,2008,2,pretty happy,54.9,1100,2015
+happy,2008,3,not too happy,14.2,316,2015
+happy,2010,1,very happy,28.0,538,2039
+happy,2010,2,pretty happy,57.6,1184,2039
+happy,2010,3,not too happy,14.4,317,2039
+happy,2012,1,very happy,31.7,593,1964
+happy,2012,2,pretty happy,55.5,1094,1964
+happy,2012,3,not too happy,12.7,277,1964
+happy,2014,1,very happy,31.9,786,2530
+happy,2014,2,pretty happy,55.8,1403,2530
+happy,2014,3,not too happy,12.3,341,2530
+happy,2016,1,very happy,30.4,806,2859
+happy,2016,2,pretty happy,54.9,1601,2859
+happy,2016,3,not too happy,14.7,452,2859
+happy,2018,1,very happy,31.5,701,2344
+happy,2018,2,pretty happy,55.8,1307,2344
+happy,2018,3,not too happy,12.7,336,2344
+happy,2021,1,very happy,19.4,783,4014
+happy,2021,2,pretty happy,56.8,2308,4014
+happy,2021,3,not too happy,23.8,923,4014
+happy,2022,1,very happy,24.8,779,3520
+happy,2022,2,pretty happy,54.9,1942,3520
+happy,2022,3,not too happy,20.3,799,3520
+happy,2024,1,very happy,23.4,684,3281
+happy,2024,2,pretty happy,56.2,1892,3281
+happy,2024,3,not too happy,20.4,705,3281
+helpful,1972,1,try to be helpful,46.8,749,1589
+helpful,1972,2,looking out for themselves,47.2,740,1589
+helpful,1972,3,depends,6.1,100,1589
+helpful,1973,1,try to be helpful,47.3,702,1497
+helpful,1973,2,looking out for themselves,49.1,739,1497
+helpful,1973,3,depends,3.6,56,1497
+helpful,1975,1,try to be helpful,56.9,836,1480
+helpful,1975,2,looking out for themselves,36.5,545,1480
+helpful,1975,3,depends,6.6,99,1480
+helpful,1976,1,try to be helpful,42.2,646,1493
+helpful,1976,2,looking out for themselves,51.6,756,1493
+helpful,1976,3,depends,6.2,91,1493
+helpful,1978,1,try to be helpful,57.8,907,1523
+helpful,1978,2,looking out for themselves,37.2,536,1523
+helpful,1978,3,depends,5.0,80,1523
+helpful,1980,1,try to be helpful,47.9,714,1456
+helpful,1980,2,looking out for themselves,46.7,678,1456
+helpful,1980,3,depends,5.4,64,1456
+helpful,1983,1,try to be helpful,57.7,917,1588
+helpful,1983,2,looking out for themselves,38.5,603,1588
+helpful,1983,3,depends,3.8,68,1588
+helpful,1984,1,try to be helpful,52.5,763,1467
+helpful,1984,2,looking out for themselves,43.6,650,1467
+helpful,1984,3,depends,3.9,54,1467
+helpful,1986,1,try to be helpful,56.1,817,1458
+helpful,1986,2,looking out for themselves,38.3,565,1458
+helpful,1986,3,depends,5.5,76,1458
+helpful,1987,1,try to be helpful,46.7,787,1803
+helpful,1987,2,looking out for themselves,48.8,935,1803
+helpful,1987,3,depends,4.5,81,1803
+helpful,1988,1,try to be helpful,49.1,494,988
+helpful,1988,2,looking out for themselves,46.5,448,988
+helpful,1988,3,depends,4.5,46,988
+helpful,1989,1,try to be helpful,50.0,518,1029
+helpful,1989,2,looking out for themselves,44.9,459,1029
+helpful,1989,3,depends,5.1,52,1029
+helpful,1990,1,try to be helpful,50.6,464,891
+helpful,1990,2,looking out for themselves,43.9,372,891
+helpful,1990,3,depends,5.5,55,891
+helpful,1991,1,try to be helpful,48.8,496,1004
+helpful,1991,2,looking out for themselves,45.2,436,1004
+helpful,1991,3,depends,6.0,72,1004
+helpful,1993,1,try to be helpful,50.6,551,1042
+helpful,1993,2,looking out for themselves,44.0,431,1042
+helpful,1993,3,depends,5.4,60,1042
+helpful,1994,1,try to be helpful,45.6,932,1995
+helpful,1994,2,looking out for themselves,47.9,935,1995
+helpful,1994,3,depends,6.5,128,1995
+helpful,1996,1,try to be helpful,43.0,833,1911
+helpful,1996,2,looking out for themselves,50.3,940,1911
+helpful,1996,3,depends,6.6,138,1911
+helpful,1998,1,try to be helpful,46.8,911,1902
+helpful,1998,2,looking out for themselves,43.5,815,1902
+helpful,1998,3,depends,9.7,176,1902
+helpful,2000,1,try to be helpful,46.0,866,1883
+helpful,2000,2,looking out for themselves,45.5,851,1883
+helpful,2000,3,depends,8.5,166,1883
+helpful,2002,1,try to be helpful,47.4,431,910
+helpful,2002,2,looking out for themselves,43.3,391,910
+helpful,2002,3,depends,9.3,88,910
+helpful,2004,1,try to be helpful,49.1,438,873
+helpful,2004,2,looking out for themselves,41.0,359,873
+helpful,2004,3,depends,9.9,76,873
+helpful,2006,1,try to be helpful,42.9,867,1985
+helpful,2006,2,looking out for themselves,46.8,924,1985
+helpful,2006,3,depends,10.2,194,1985
+helpful,2008,1,try to be helpful,45.3,621,1363
+helpful,2008,2,looking out for themselves,45.3,624,1363
+helpful,2008,3,depends,9.5,118,1363
+helpful,2010,1,try to be helpful,46.4,647,1370
+helpful,2010,2,looking out for themselves,43.5,588,1370
+helpful,2010,3,depends,10.0,135,1370
+helpful,2012,1,try to be helpful,46.2,618,1328
+helpful,2012,2,looking out for themselves,45.5,612,1328
+helpful,2012,3,depends,8.3,98,1328
+helpful,2014,1,try to be helpful,46.6,795,1682
+helpful,2014,2,looking out for themselves,45.2,742,1682
+helpful,2014,3,depends,8.2,145,1682
+helpful,2016,1,try to be helpful,46.8,917,1946
+helpful,2016,2,looking out for themselves,46.3,892,1946
+helpful,2016,3,depends,6.9,137,1946
+helpful,2018,1,try to be helpful,47.9,717,1553
+helpful,2018,2,looking out for themselves,42.5,694,1553
+helpful,2018,3,depends,9.6,142,1553
+homosex,1973,1,always wrong,71.9,1053,1448
+homosex,1973,2,almost always wrong,6.5,95,1448
+homosex,1973,3,wrong only sometimes,7.7,110,1448
+homosex,1973,4,not wrong at all,11.8,159,1448
+homosex,1973,5,other,2.0,31,1448
+homosex,1974,1,always wrong,69.3,995,1412
+homosex,1974,2,almost always wrong,5.5,71,1412
+homosex,1974,3,wrong only sometimes,8.9,112,1412
+homosex,1974,4,not wrong at all,12.9,183,1412
+homosex,1974,5,other,3.3,51,1412
+homosex,1976,1,always wrong,69.8,999,1426
+homosex,1976,2,almost always wrong,6.3,88,1426
+homosex,1976,3,wrong only sometimes,7.9,112,1426
+homosex,1976,4,not wrong at all,16.0,227,1426
+homosex,1976,5,other,0.0,0,1426
+homosex,1977,1,always wrong,72.0,1044,1453
+homosex,1977,2,almost always wrong,6.1,84,1453
+homosex,1977,3,wrong only sometimes,7.6,109,1453
+homosex,1977,4,not wrong at all,14.3,216,1453
+homosex,1977,5,other,0.0,0,1453
+homosex,1980,1,always wrong,73.5,1024,1397
+homosex,1980,2,almost always wrong,5.9,84,1397
+homosex,1980,3,wrong only sometimes,6.1,85,1397
+homosex,1980,4,not wrong at all,14.5,204,1397
+homosex,1980,5,other,0.0,0,1397
+homosex,1982,1,always wrong,73.0,1324,1771
+homosex,1982,2,almost always wrong,5.4,93,1771
+homosex,1982,3,wrong only sometimes,6.8,116,1771
+homosex,1982,4,not wrong at all,14.8,238,1771
+homosex,1982,5,other,0.0,0,1771
+homosex,1984,1,always wrong,75.4,1035,1412
+homosex,1984,2,almost always wrong,4.9,70,1412
+homosex,1984,3,wrong only sometimes,6.4,105,1412
+homosex,1984,4,not wrong at all,13.3,202,1412
+homosex,1984,5,other,0.0,0,1412
+homosex,1985,1,always wrong,73.2,1118,1484
+homosex,1985,2,almost always wrong,4.5,59,1484
+homosex,1985,3,wrong only sometimes,7.3,104,1484
+homosex,1985,4,not wrong at all,15.0,203,1484
+homosex,1985,5,other,0.0,0,1484
+homosex,1987,1,always wrong,77.2,1368,1750
+homosex,1987,2,almost always wrong,4.1,72,1750
+homosex,1987,3,wrong only sometimes,6.6,102,1750
+homosex,1987,4,not wrong at all,12.2,208,1750
+homosex,1987,5,other,0.0,0,1750
+homosex,1988,1,always wrong,76.8,720,937
+homosex,1988,2,almost always wrong,4.2,44,937
+homosex,1988,3,wrong only sometimes,5.9,53,937
+homosex,1988,4,not wrong at all,13.1,120,937
+homosex,1988,5,other,0.0,0,937
+homosex,1989,1,always wrong,74.5,727,980
+homosex,1989,2,almost always wrong,3.8,40,980
+homosex,1989,3,wrong only sometimes,6.1,59,980
+homosex,1989,4,not wrong at all,15.6,154,980
+homosex,1989,5,other,0.0,0,980
+homosex,1990,1,always wrong,76.3,665,872
+homosex,1990,2,almost always wrong,4.9,42,872
+homosex,1990,3,wrong only sometimes,5.7,53,872
+homosex,1990,4,not wrong at all,13.1,112,872
+homosex,1990,5,other,0.0,0,872
+homosex,1991,1,always wrong,78.4,699,926
+homosex,1991,2,almost always wrong,3.5,38,926
+homosex,1991,3,wrong only sometimes,4.0,41,926
+homosex,1991,4,not wrong at all,14.2,148,926
+homosex,1991,5,other,0.0,0,926
+homosex,1993,1,always wrong,66.6,671,1012
+homosex,1993,2,almost always wrong,4.1,44,1012
+homosex,1993,3,wrong only sometimes,7.3,74,1012
+homosex,1993,4,not wrong at all,22.0,223,1012
+homosex,1993,5,other,0.0,0,1012
+homosex,1994,1,always wrong,67.5,1253,1884
+homosex,1994,2,almost always wrong,3.8,76,1884
+homosex,1994,3,wrong only sometimes,5.8,116,1884
+homosex,1994,4,not wrong at all,22.9,439,1884
+homosex,1994,5,other,0.0,0,1884
+homosex,1996,1,always wrong,61.9,1078,1784
+homosex,1996,2,almost always wrong,5.3,93,1784
+homosex,1996,3,wrong only sometimes,6.1,110,1784
+homosex,1996,4,not wrong at all,26.8,503,1784
+homosex,1996,5,other,0.0,0,1784
+homosex,1998,1,always wrong,59.8,1017,1753
+homosex,1998,2,almost always wrong,5.5,100,1753
+homosex,1998,3,wrong only sometimes,7.4,121,1753
+homosex,1998,4,not wrong at all,27.3,515,1753
+homosex,1998,5,other,0.0,0,1753
+homosex,2000,1,always wrong,59.7,997,1697
+homosex,2000,2,almost always wrong,4.6,76,1697
+homosex,2000,3,wrong only sometimes,8.0,135,1697
+homosex,2000,4,not wrong at all,27.7,489,1697
+homosex,2000,5,other,0.0,0,1697
+homosex,2002,1,always wrong,57.1,486,884
+homosex,2002,2,almost always wrong,5.3,43,884
+homosex,2002,3,wrong only sometimes,7.1,63,884
+homosex,2002,4,not wrong at all,30.5,292,884
+homosex,2002,5,other,0.0,0,884
+homosex,2004,1,always wrong,59.6,500,868
+homosex,2004,2,almost always wrong,4.7,41,868
+homosex,2004,3,wrong only sometimes,6.7,60,868
+homosex,2004,4,not wrong at all,29.1,267,868
+homosex,2004,5,other,0.0,0,868
+homosex,2006,1,always wrong,55.7,1052,1908
+homosex,2006,2,almost always wrong,4.9,96,1908
+homosex,2006,3,wrong only sometimes,6.6,136,1908
+homosex,2006,4,not wrong at all,32.8,624,1908
+homosex,2006,5,other,0.0,0,1908
+homosex,2008,1,always wrong,52.9,654,1269
+homosex,2008,2,almost always wrong,3.1,43,1269
+homosex,2008,3,wrong only sometimes,6.3,88,1269
+homosex,2008,4,not wrong at all,37.7,484,1269
+homosex,2008,5,other,0.0,0,1269
+homosex,2010,1,always wrong,45.1,555,1223
+homosex,2010,2,almost always wrong,3.9,52,1223
+homosex,2010,3,wrong only sometimes,8.4,97,1223
+homosex,2010,4,not wrong at all,42.6,519,1223
+homosex,2010,5,other,0.0,0,1223
+homosex,2012,1,always wrong,45.6,567,1239
+homosex,2012,2,almost always wrong,3.0,37,1239
+homosex,2012,3,wrong only sometimes,7.9,82,1239
+homosex,2012,4,not wrong at all,43.4,553,1239
+homosex,2012,5,other,0.0,0,1239
+homosex,2014,1,always wrong,39.8,669,1651
+homosex,2014,2,almost always wrong,3.3,55,1651
+homosex,2014,3,wrong only sometimes,7.3,115,1651
+homosex,2014,4,not wrong at all,49.6,812,1651
+homosex,2014,5,other,0.0,0,1651
+homosex,2016,1,always wrong,38.4,700,1806
+homosex,2016,2,almost always wrong,3.2,65,1806
+homosex,2016,3,wrong only sometimes,5.4,101,1806
+homosex,2016,4,not wrong at all,53.0,940,1806
+homosex,2016,5,other,0.0,0,1806
+homosex,2018,1,always wrong,33.5,499,1495
+homosex,2018,2,almost always wrong,3.8,55,1495
+homosex,2018,3,wrong only sometimes,6.1,95,1495
+homosex,2018,4,not wrong at all,56.6,846,1495
+homosex,2018,5,other,0.0,0,1495
+homosex,2021,1,always wrong,27.4,693,2611
+homosex,2021,2,almost always wrong,4.5,112,2611
+homosex,2021,3,wrong only sometimes,6.9,185,2611
+homosex,2021,4,not wrong at all,61.2,1621,2611
+homosex,2021,5,other,0.0,0,2611
+homosex,2022,1,always wrong,28.6,641,2249
+homosex,2022,2,almost always wrong,3.0,85,2249
+homosex,2022,3,wrong only sometimes,5.7,146,2249
+homosex,2022,4,not wrong at all,62.6,1377,2249
+homosex,2022,5,other,0.0,0,2249
+homosex,2024,1,always wrong,33.6,741,2125
+homosex,2024,2,almost always wrong,3.8,84,2125
+homosex,2024,3,wrong only sometimes,6.8,137,2125
+homosex,2024,4,not wrong at all,55.7,1163,2125
+homosex,2024,5,other,0.0,0,2125
+natenvir,1973,1,too little,65.0,915,1413
+natenvir,1973,2,about right,27.4,387,1413
+natenvir,1973,3,too much,7.7,111,1413
+natenvir,1974,1,too little,64.4,871,1378
+natenvir,1974,2,about right,27.6,393,1378
+natenvir,1974,3,too much,7.9,114,1378
+natenvir,1975,1,too little,58.5,795,1398
+natenvir,1975,2,about right,31.6,459,1398
+natenvir,1975,3,too much,9.9,144,1398
+natenvir,1976,1,too little,59.0,818,1425
+natenvir,1976,2,about right,31.5,468,1425
+natenvir,1976,3,too much,9.5,139,1425
+natenvir,1977,1,too little,52.9,724,1414
+natenvir,1977,2,about right,35.5,522,1414
+natenvir,1977,3,too much,11.6,168,1414
+natenvir,1978,1,too little,56.1,801,1448
+natenvir,1978,2,about right,33.6,501,1448
+natenvir,1978,3,too much,10.2,146,1448
+natenvir,1980,1,too little,53.3,702,1382
+natenvir,1980,2,about right,30.8,454,1382
+natenvir,1980,3,too much,15.8,226,1382
+natenvir,1982,1,too little,55.0,964,1732
+natenvir,1982,2,about right,33.0,559,1732
+natenvir,1982,3,too much,12.0,209,1732
+natenvir,1983,1,too little,58.8,865,1494
+natenvir,1983,2,about right,31.8,498,1494
+natenvir,1983,3,too much,9.4,131,1494
+natenvir,1984,1,too little,63.1,286,466
+natenvir,1984,2,about right,32.8,159,466
+natenvir,1984,3,too much,4.1,21,466
+natenvir,1985,1,too little,61.5,421,717
+natenvir,1985,2,about right,30.4,236,717
+natenvir,1985,3,too much,8.2,60,717
+natenvir,1986,1,too little,65.2,431,682
+natenvir,1986,2,about right,29.5,213,682
+natenvir,1986,3,too much,5.3,38,682
+natenvir,1987,1,too little,69.3,395,569
+natenvir,1987,2,about right,25.1,148,569
+natenvir,1987,3,too much,5.6,26,569
+natenvir,1988,1,too little,67.2,464,685
+natenvir,1988,2,about right,28.4,188,685
+natenvir,1988,3,too much,4.3,33,685
+natenvir,1989,1,too little,75.7,548,731
+natenvir,1989,2,about right,20.1,155,731
+natenvir,1989,3,too much,4.2,28,731
+natenvir,1990,1,too little,76.5,476,634
+natenvir,1990,2,about right,19.7,127,634
+natenvir,1990,3,too much,3.8,31,634
+natenvir,1991,1,too little,70.5,511,728
+natenvir,1991,2,about right,23.9,180,728
+natenvir,1991,3,too much,5.6,37,728
+natenvir,1993,1,too little,59.1,445,758
+natenvir,1993,2,about right,31.4,239,758
+natenvir,1993,3,too much,9.5,74,758
+natenvir,1994,1,too little,61.2,885,1455
+natenvir,1994,2,about right,29.8,443,1455
+natenvir,1994,3,too much,9.0,127,1455
+natenvir,1996,1,too little,60.4,836,1379
+natenvir,1996,2,about right,28.4,391,1379
+natenvir,1996,3,too much,11.2,152,1379
+natenvir,1998,1,too little,63.2,826,1318
+natenvir,1998,2,about right,29.0,386,1318
+natenvir,1998,3,too much,7.8,106,1318
+natenvir,2000,1,too little,62.0,858,1355
+natenvir,2000,2,about right,29.2,385,1355
+natenvir,2000,3,too much,8.8,112,1355
+natenvir,2002,1,too little,58.0,793,1322
+natenvir,2002,2,about right,34.3,439,1322
+natenvir,2002,3,too much,7.7,90,1322
+natenvir,2004,1,too little,63.8,862,1362
+natenvir,2004,2,about right,29.7,405,1362
+natenvir,2004,3,too much,6.5,95,1362
+natenvir,2006,1,too little,68.6,992,1446
+natenvir,2006,2,about right,25.0,365,1446
+natenvir,2006,3,too much,6.4,89,1446
+natenvir,2008,1,too little,66.9,659,976
+natenvir,2008,2,about right,24.9,236,976
+natenvir,2008,3,too much,8.2,81,976
+natenvir,2010,1,too little,57.5,557,976
+natenvir,2010,2,about right,29.8,297,976
+natenvir,2010,3,too much,12.7,122,976
+natenvir,2012,1,too little,57.5,559,971
+natenvir,2012,2,about right,30.4,306,971
+natenvir,2012,3,too much,12.1,106,971
+natenvir,2014,1,too little,58.2,731,1244
+natenvir,2014,2,about right,31.6,394,1244
+natenvir,2014,3,too much,10.2,119,1244
+natenvir,2016,1,too little,62.1,878,1401
+natenvir,2016,2,about right,29.1,409,1401
+natenvir,2016,3,too much,8.8,114,1401
+natenvir,2018,1,too little,65.6,790,1157
+natenvir,2018,2,about right,27.2,284,1157
+natenvir,2018,3,too much,7.2,83,1157
+natenvir,2021,1,too little,69.2,1376,1979
+natenvir,2021,2,about right,22.0,413,1979
+natenvir,2021,3,too much,8.8,190,1979
+natenvir,2022,1,too little,66.6,1210,1752
+natenvir,2022,2,about right,21.8,349,1752
+natenvir,2022,3,too much,11.6,193,1752
+natenvir,2024,1,too little,65.7,1085,1643
+natenvir,2024,2,about right,23.3,370,1643
+natenvir,2024,3,too much,11.0,188,1643
+polviews,1974,1,extremely liberal,1.6,22,1410
+polviews,1974,2,liberal,13.8,201,1410
+polviews,1974,3,slightly liberal,15.0,207,1410
+polviews,1974,4,"moderate, middle of the road",40.2,564,1410
+polviews,1974,5,slightly conservative,15.5,221,1410
+polviews,1974,6,conservative,11.1,160,1410
+polviews,1974,7,extremely conservative,2.7,35,1410
+polviews,1975,1,extremely liberal,3.4,46,1397
+polviews,1975,2,liberal,13.4,179,1397
+polviews,1975,3,slightly liberal,13.4,196,1397
+polviews,1975,4,"moderate, middle of the road",39.6,559,1397
+polviews,1975,5,slightly conservative,16.5,232,1397
+polviews,1975,6,conservative,11.1,150,1397
+polviews,1975,7,extremely conservative,2.5,35,1397
+polviews,1976,1,extremely liberal,2.1,31,1401
+polviews,1976,2,liberal,13.9,187,1401
+polviews,1976,3,slightly liberal,13.2,186,1401
+polviews,1976,4,"moderate, middle of the road",39.4,559,1401
+polviews,1976,5,slightly conservative,15.8,221,1401
+polviews,1976,6,conservative,13.7,190,1401
+polviews,1976,7,extremely conservative,1.9,27,1401
+polviews,1977,1,extremely liberal,2.8,37,1453
+polviews,1977,2,liberal,12.3,169,1453
+polviews,1977,3,slightly liberal,14.8,214,1453
+polviews,1977,4,"moderate, middle of the road",39.1,564,1453
+polviews,1977,5,slightly conservative,16.8,251,1453
+polviews,1977,6,conservative,11.4,179,1453
+polviews,1977,7,extremely conservative,2.8,39,1453
+polviews,1978,1,extremely liberal,1.5,22,1435
+polviews,1978,2,liberal,10.7,142,1435
+polviews,1978,3,slightly liberal,16.4,241,1435
+polviews,1978,4,"moderate, middle of the road",38.6,549,1435
+polviews,1978,5,slightly conservative,19.0,263,1435
+polviews,1978,6,conservative,11.6,188,1435
+polviews,1978,7,extremely conservative,2.2,30,1435
+polviews,1980,1,extremely liberal,2.6,36,1429
+polviews,1980,2,liberal,8.5,121,1429
+polviews,1980,3,slightly liberal,14.8,208,1429
+polviews,1980,4,"moderate, middle of the road",40.8,582,1429
+polviews,1980,5,slightly conservative,19.1,258,1429
+polviews,1980,6,conservative,11.4,180,1429
+polviews,1980,7,extremely conservative,2.9,44,1429
+polviews,1982,1,extremely liberal,2.6,48,1739
+polviews,1982,2,liberal,10.0,199,1739
+polviews,1982,3,slightly liberal,14.0,267,1739
+polviews,1982,4,"moderate, middle of the road",40.6,694,1739
+polviews,1982,5,slightly conservative,14.4,235,1739
+polviews,1982,6,conservative,14.3,229,1739
+polviews,1982,7,extremely conservative,4.1,67,1739
+polviews,1983,1,extremely liberal,2.1,16,770
+polviews,1983,2,liberal,8.2,67,770
+polviews,1983,3,slightly liberal,13.8,98,770
+polviews,1983,4,"moderate, middle of the road",41.7,319,770
+polviews,1983,5,slightly conservative,18.0,142,770
+polviews,1983,6,conservative,14.3,108,770
+polviews,1983,7,extremely conservative,1.9,20,770
+polviews,1984,1,extremely liberal,2.1,29,1410
+polviews,1984,2,liberal,8.7,133,1410
+polviews,1984,3,slightly liberal,12.8,177,1410
+polviews,1984,4,"moderate, middle of the road",39.3,568,1410
+polviews,1984,5,slightly conservative,20.4,276,1410
+polviews,1984,6,conservative,14.0,186,1410
+polviews,1984,7,extremely conservative,2.7,41,1410
+polviews,1985,1,extremely liberal,2.4,35,1462
+polviews,1985,2,liberal,11.7,163,1462
+polviews,1985,3,slightly liberal,11.6,171,1462
+polviews,1985,4,"moderate, middle of the road",40.1,566,1462
+polviews,1985,5,slightly conservative,18.3,271,1462
+polviews,1985,6,conservative,13.1,214,1462
+polviews,1985,7,extremely conservative,2.8,42,1462
+polviews,1986,1,extremely liberal,1.7,25,1401
+polviews,1986,2,liberal,9.6,132,1401
+polviews,1986,3,slightly liberal,11.8,176,1401
+polviews,1986,4,"moderate, middle of the road",40.9,579,1401
+polviews,1986,5,slightly conservative,17.7,242,1401
+polviews,1986,6,conservative,15.4,209,1401
+polviews,1986,7,extremely conservative,2.8,38,1401
+polviews,1987,1,extremely liberal,2.8,47,1679
+polviews,1987,2,liberal,12.5,234,1679
+polviews,1987,3,slightly liberal,12.8,226,1679
+polviews,1987,4,"moderate, middle of the road",39.7,641,1679
+polviews,1987,5,slightly conservative,16.6,278,1679
+polviews,1987,6,conservative,12.9,208,1679
+polviews,1987,7,extremely conservative,2.6,45,1679
+polviews,1988,1,extremely liberal,2.3,34,1416
+polviews,1988,2,liberal,12.3,176,1416
+polviews,1988,3,slightly liberal,13.0,189,1416
+polviews,1988,4,"moderate, middle of the road",35.5,514,1416
+polviews,1988,5,slightly conservative,17.6,246,1416
+polviews,1988,6,conservative,16.9,225,1416
+polviews,1988,7,extremely conservative,2.4,32,1416
+polviews,1989,1,extremely liberal,3.1,40,1442
+polviews,1989,2,liberal,13.3,178,1442
+polviews,1989,3,slightly liberal,13.1,191,1442
+polviews,1989,4,"moderate, middle of the road",38.1,566,1442
+polviews,1989,5,slightly conservative,16.0,246,1442
+polviews,1989,6,conservative,13.9,194,1442
+polviews,1989,7,extremely conservative,2.5,27,1442
+polviews,1990,1,extremely liberal,3.1,36,1315
+polviews,1990,2,liberal,10.7,141,1315
+polviews,1990,3,slightly liberal,13.8,179,1315
+polviews,1990,4,"moderate, middle of the road",36.3,476,1315
+polviews,1990,5,slightly conservative,18.3,240,1315
+polviews,1990,6,conservative,14.1,192,1315
+polviews,1990,7,extremely conservative,3.7,51,1315
+polviews,1991,1,extremely liberal,2.6,37,1459
+polviews,1991,2,liberal,10.9,154,1459
+polviews,1991,3,slightly liberal,14.1,214,1459
+polviews,1991,4,"moderate, middle of the road",40.6,584,1459
+polviews,1991,5,slightly conservative,14.8,218,1459
+polviews,1991,6,conservative,14.2,212,1459
+polviews,1991,7,extremely conservative,2.9,40,1459
+polviews,1993,1,extremely liberal,1.9,30,1548
+polviews,1993,2,liberal,12.4,180,1548
+polviews,1993,3,slightly liberal,12.9,203,1548
+polviews,1993,4,"moderate, middle of the road",37.2,575,1548
+polviews,1993,5,slightly conservative,17.2,264,1548
+polviews,1993,6,conservative,15.9,254,1548
+polviews,1993,7,extremely conservative,2.5,42,1548
+polviews,1994,1,extremely liberal,2.7,71,2879
+polviews,1994,2,liberal,11.1,328,2879
+polviews,1994,3,slightly liberal,13.1,378,2879
+polviews,1994,4,"moderate, middle of the road",36.4,1049,2879
+polviews,1994,5,slightly conservative,16.5,472,2879
+polviews,1994,6,conservative,16.4,478,2879
+polviews,1994,7,extremely conservative,3.7,103,2879
+polviews,1996,1,extremely liberal,2.1,59,2743
+polviews,1996,2,liberal,10.2,303,2743
+polviews,1996,3,slightly liberal,11.9,334,2743
+polviews,1996,4,"moderate, middle of the road",38.3,1045,2743
+polviews,1996,5,slightly conservative,16.8,451,2743
+polviews,1996,6,conservative,17.2,458,2743
+polviews,1996,7,extremely conservative,3.5,93,2743
+polviews,1998,1,extremely liberal,2.6,64,2691
+polviews,1998,2,liberal,12.0,357,2691
+polviews,1998,3,slightly liberal,12.4,351,2691
+polviews,1998,4,"moderate, middle of the road",37.5,986,2691
+polviews,1998,5,slightly conservative,15.9,432,2691
+polviews,1998,6,conservative,16.0,415,2691
+polviews,1998,7,extremely conservative,3.5,86,2691
+polviews,2000,1,extremely liberal,3.8,107,2644
+polviews,2000,2,liberal,11.4,308,2644
+polviews,2000,3,slightly liberal,10.4,285,2644
+polviews,2000,4,"moderate, middle of the road",39.8,1054,2644
+polviews,2000,5,slightly conservative,14.4,390,2644
+polviews,2000,6,conservative,16.5,411,2644
+polviews,2000,7,extremely conservative,3.7,89,2644
+polviews,2002,1,extremely liberal,3.2,47,1331
+polviews,2002,2,liberal,11.3,143,1331
+polviews,2002,3,slightly liberal,11.3,159,1331
+polviews,2002,4,"moderate, middle of the road",38.7,522,1331
+polviews,2002,5,slightly conservative,15.4,209,1331
+polviews,2002,6,conservative,17.1,210,1331
+polviews,2002,7,extremely conservative,2.9,41,1331
+polviews,2004,1,extremely liberal,2.6,46,1309
+polviews,2004,2,liberal,9.9,120,1309
+polviews,2004,3,slightly liberal,11.8,153,1309
+polviews,2004,4,"moderate, middle of the road",38.8,497,1309
+polviews,2004,5,slightly conservative,16.1,214,1309
+polviews,2004,6,conservative,16.7,223,1309
+polviews,2004,7,extremely conservative,4.2,56,1309
+polviews,2006,1,extremely liberal,3.1,139,4333
+polviews,2006,2,liberal,11.5,524,4333
+polviews,2006,3,slightly liberal,11.9,517,4333
+polviews,2006,4,"moderate, middle of the road",38.9,1683,4333
+polviews,2006,5,slightly conservative,14.8,618,4333
+polviews,2006,6,conservative,16.2,685,4333
+polviews,2006,7,extremely conservative,3.7,167,4333
+polviews,2008,1,extremely liberal,2.9,69,1933
+polviews,2008,2,liberal,12.6,240,1933
+polviews,2008,3,slightly liberal,10.6,221,1933
+polviews,2008,4,"moderate, middle of the road",38.4,740,1933
+polviews,2008,5,slightly conservative,15.2,268,1933
+polviews,2008,6,conservative,16.6,327,1933
+polviews,2008,7,extremely conservative,3.7,68,1933
+polviews,2010,1,extremely liberal,3.6,76,1973
+polviews,2010,2,liberal,13.4,259,1973
+polviews,2010,3,slightly liberal,12.0,232,1973
+polviews,2010,4,"moderate, middle of the road",37.8,746,1973
+polviews,2010,5,slightly conservative,12.7,265,1973
+polviews,2010,6,conservative,16.3,315,1973
+polviews,2010,7,extremely conservative,4.2,80,1973
+polviews,2012,1,extremely liberal,3.9,81,1874
+polviews,2012,2,liberal,11.8,244,1874
+polviews,2012,3,slightly liberal,10.9,208,1874
+polviews,2012,4,"moderate, middle of the road",37.9,713,1874
+polviews,2012,5,slightly conservative,16.0,268,1874
+polviews,2012,6,conservative,15.8,292,1874
+polviews,2012,7,extremely conservative,3.7,68,1874
+polviews,2014,1,extremely liberal,3.4,94,2449
+polviews,2014,2,liberal,11.7,304,2449
+polviews,2014,3,slightly liberal,10.7,263,2449
+polviews,2014,4,"moderate, middle of the road",40.3,989,2449
+polviews,2014,5,slightly conservative,14.6,334,2449
+polviews,2014,6,conservative,14.9,358,2449
+polviews,2014,7,extremely conservative,4.4,107,2449
+polviews,2016,1,extremely liberal,4.9,136,2756
+polviews,2016,2,liberal,12.8,350,2756
+polviews,2016,3,slightly liberal,11.0,310,2756
+polviews,2016,4,"moderate, middle of the road",36.5,1032,2756
+polviews,2016,5,slightly conservative,14.5,382,2756
+polviews,2016,6,conservative,15.9,426,2756
+polviews,2016,7,extremely conservative,4.3,120,2756
+polviews,2018,1,extremely liberal,5.3,122,2247
+polviews,2018,2,liberal,11.9,278,2247
+polviews,2018,3,slightly liberal,11.3,256,2247
+polviews,2018,4,"moderate, middle of the road",38.6,855,2247
+polviews,2018,5,slightly conservative,12.4,283,2247
+polviews,2018,6,conservative,16.3,354,2247
+polviews,2018,7,extremely conservative,4.1,99,2247
+polviews,2021,1,extremely liberal,5.1,207,3964
+polviews,2021,2,liberal,14.1,623,3964
+polviews,2021,3,slightly liberal,11.5,490,3964
+polviews,2021,4,"moderate, middle of the road",37.4,1377,3964
+polviews,2021,5,slightly conservative,12.4,476,3964
+polviews,2021,6,conservative,15.1,617,3964
+polviews,2021,7,extremely conservative,4.4,174,3964
+polviews,2022,1,extremely liberal,4.9,192,3426
+polviews,2022,2,liberal,13.1,486,3426
+polviews,2022,3,slightly liberal,11.3,400,3426
+polviews,2022,4,"moderate, middle of the road",35.6,1245,3426
+polviews,2022,5,slightly conservative,13.2,430,3426
+polviews,2022,6,conservative,16.3,514,3426
+polviews,2022,7,extremely conservative,5.6,159,3426
+polviews,2024,1,extremely liberal,3.6,140,3160
+polviews,2024,2,liberal,13.0,421,3160
+polviews,2024,3,slightly liberal,10.9,368,3160
+polviews,2024,4,"moderate, middle of the road",37.5,1148,3160
+polviews,2024,5,slightly conservative,11.6,381,3160
+polviews,2024,6,conservative,17.1,516,3160
+polviews,2024,7,extremely conservative,6.4,186,3160
+premarsx,1972,1,always wrong,37.2,563,1537
+premarsx,1972,2,almost always wrong,11.5,182,1537
+premarsx,1972,3,wrong only sometimes,25.3,373,1537
+premarsx,1972,4,not wrong at all,26.0,419,1537
+premarsx,1972,5,other,0.0,0,1537
+premarsx,1974,1,always wrong,33.1,472,1429
+premarsx,1974,2,almost always wrong,13.0,181,1429
+premarsx,1974,3,wrong only sometimes,23.6,337,1429
+premarsx,1974,4,not wrong at all,30.3,439,1429
+premarsx,1974,5,other,0.0,0,1429
+premarsx,1975,1,always wrong,29.1,441,1427
+premarsx,1975,2,almost always wrong,12.1,176,1427
+premarsx,1975,3,wrong only sometimes,25.5,342,1427
+premarsx,1975,4,not wrong at all,33.3,468,1427
+premarsx,1975,5,other,0.0,0,1427
+premarsx,1977,1,always wrong,30.0,459,1481
+premarsx,1977,2,almost always wrong,8.8,141,1481
+premarsx,1977,3,wrong only sometimes,23.2,340,1481
+premarsx,1977,4,not wrong at all,37.9,541,1481
+premarsx,1977,5,other,0.0,0,1481
+premarsx,1978,1,always wrong,28.0,437,1494
+premarsx,1978,2,almost always wrong,11.1,175,1494
+premarsx,1978,3,wrong only sometimes,19.6,304,1494
+premarsx,1978,4,not wrong at all,41.4,578,1494
+premarsx,1978,5,other,0.0,0,1494
+premarsx,1982,1,always wrong,27.3,520,1794
+premarsx,1982,2,almost always wrong,9.9,152,1794
+premarsx,1982,3,wrong only sometimes,21.5,359,1794
+premarsx,1982,4,not wrong at all,41.3,763,1794
+premarsx,1982,5,other,0.0,0,1794
+premarsx,1983,1,always wrong,28.0,427,1561
+premarsx,1983,2,almost always wrong,10.4,155,1561
+premarsx,1983,3,wrong only sometimes,24.7,378,1561
+premarsx,1983,4,not wrong at all,36.9,601,1561
+premarsx,1983,5,other,0.0,0,1561
+premarsx,1985,1,always wrong,25.2,422,1482
+premarsx,1985,2,almost always wrong,9.2,123,1482
+premarsx,1985,3,wrong only sometimes,20.0,294,1482
+premarsx,1985,4,not wrong at all,45.5,643,1482
+premarsx,1985,5,other,0.0,0,1482
+premarsx,1986,1,always wrong,26.7,396,1425
+premarsx,1986,2,almost always wrong,8.9,127,1425
+premarsx,1986,3,wrong only sometimes,23.8,328,1425
+premarsx,1986,4,not wrong at all,40.6,574,1425
+premarsx,1986,5,other,0.0,0,1425
+premarsx,1988,1,always wrong,26.1,251,955
+premarsx,1988,2,almost always wrong,9.9,102,955
+premarsx,1988,3,wrong only sometimes,22.2,214,955
+premarsx,1988,4,not wrong at all,41.8,388,955
+premarsx,1988,5,other,0.0,0,955
+premarsx,1989,1,always wrong,27.4,272,971
+premarsx,1989,2,almost always wrong,8.8,84,971
+premarsx,1989,3,wrong only sometimes,22.7,221,971
+premarsx,1989,4,not wrong at all,41.1,394,971
+premarsx,1989,5,other,0.0,0,971
+premarsx,1990,1,always wrong,23.4,229,893
+premarsx,1990,2,almost always wrong,11.4,103,893
+premarsx,1990,3,wrong only sometimes,24.2,205,893
+premarsx,1990,4,not wrong at all,40.9,356,893
+premarsx,1990,5,other,0.0,0,893
+premarsx,1991,1,always wrong,27.4,274,993
+premarsx,1991,2,almost always wrong,10.2,98,993
+premarsx,1991,3,wrong only sometimes,19.4,186,993
+premarsx,1991,4,not wrong at all,43.0,435,993
+premarsx,1991,5,other,0.0,0,993
+premarsx,1993,1,always wrong,27.0,283,1050
+premarsx,1993,2,almost always wrong,10.4,106,1050
+premarsx,1993,3,wrong only sometimes,20.6,218,1050
+premarsx,1993,4,not wrong at all,42.1,443,1050
+premarsx,1993,5,other,0.0,0,1050
+premarsx,1994,1,always wrong,25.3,496,1907
+premarsx,1994,2,almost always wrong,10.0,192,1907
+premarsx,1994,3,wrong only sometimes,20.9,389,1907
+premarsx,1994,4,not wrong at all,43.7,830,1907
+premarsx,1994,5,other,0.0,0,1907
+premarsx,1996,1,always wrong,24.1,452,1896
+premarsx,1996,2,almost always wrong,10.3,183,1896
+premarsx,1996,3,wrong only sometimes,22.7,429,1896
+premarsx,1996,4,not wrong at all,43.0,832,1896
+premarsx,1996,5,other,0.0,0,1896
+premarsx,1998,1,always wrong,27.4,476,1804
+premarsx,1998,2,almost always wrong,8.5,166,1804
+premarsx,1998,3,wrong only sometimes,21.3,378,1804
+premarsx,1998,4,not wrong at all,42.7,784,1804
+premarsx,1998,5,other,0.0,0,1804
+premarsx,2000,1,always wrong,28.3,502,1792
+premarsx,2000,2,almost always wrong,8.8,157,1792
+premarsx,2000,3,wrong only sometimes,21.5,384,1792
+premarsx,2000,4,not wrong at all,41.4,749,1792
+premarsx,2000,5,other,0.0,0,1792
+premarsx,2002,1,always wrong,29.5,242,885
+premarsx,2002,2,almost always wrong,8.2,73,885
+premarsx,2002,3,wrong only sometimes,19.8,176,885
+premarsx,2002,4,not wrong at all,42.5,394,885
+premarsx,2002,5,other,0.0,0,885
+premarsx,2004,1,always wrong,27.1,238,883
+premarsx,2004,2,almost always wrong,9.6,79,883
+premarsx,2004,3,wrong only sometimes,19.4,157,883
+premarsx,2004,4,not wrong at all,43.8,409,883
+premarsx,2004,5,other,0.0,0,883
+premarsx,2006,1,always wrong,25.0,509,1937
+premarsx,2006,2,almost always wrong,8.7,167,1937
+premarsx,2006,3,wrong only sometimes,19.7,379,1937
+premarsx,2006,4,not wrong at all,46.5,882,1937
+premarsx,2006,5,other,0.0,0,1937
+premarsx,2008,1,always wrong,22.3,305,1293
+premarsx,2008,2,almost always wrong,7.4,90,1293
+premarsx,2008,3,wrong only sometimes,15.6,206,1293
+premarsx,2008,4,not wrong at all,54.7,692,1293
+premarsx,2008,5,other,0.0,0,1293
+premarsx,2010,1,always wrong,20.5,305,1404
+premarsx,2010,2,almost always wrong,7.9,116,1404
+premarsx,2010,3,wrong only sometimes,19.1,241,1404
+premarsx,2010,4,not wrong at all,52.5,742,1404
+premarsx,2010,5,other,0.0,0,1404
+premarsx,2012,1,always wrong,22.4,273,1255
+premarsx,2012,2,almost always wrong,5.2,72,1255
+premarsx,2012,3,wrong only sometimes,15.9,206,1255
+premarsx,2012,4,not wrong at all,56.6,704,1255
+premarsx,2012,5,other,0.0,0,1255
+premarsx,2014,1,always wrong,19.3,324,1648
+premarsx,2014,2,almost always wrong,6.1,111,1648
+premarsx,2014,3,wrong only sometimes,16.8,257,1648
+premarsx,2014,4,not wrong at all,57.8,956,1648
+premarsx,2014,5,other,0.0,0,1648
+premarsx,2016,1,always wrong,20.0,389,1853
+premarsx,2016,2,almost always wrong,5.6,100,1853
+premarsx,2016,3,wrong only sometimes,15.0,263,1853
+premarsx,2016,4,not wrong at all,59.5,1101,1853
+premarsx,2016,5,other,0.0,0,1853
+premarsx,2018,1,always wrong,17.2,278,1529
+premarsx,2018,2,almost always wrong,6.6,95,1529
+premarsx,2018,3,wrong only sometimes,13.6,213,1529
+premarsx,2018,4,not wrong at all,62.6,943,1529
+premarsx,2018,5,other,0.0,0,1529
+premarsx,2021,1,always wrong,13.5,390,2680
+premarsx,2021,2,almost always wrong,7.0,162,2680
+premarsx,2021,3,wrong only sometimes,14.1,367,2680
+premarsx,2021,4,not wrong at all,65.4,1761,2680
+premarsx,2021,5,other,0.0,0,2680
+premarsx,2022,1,always wrong,13.8,308,2324
+premarsx,2022,2,almost always wrong,4.8,104,2324
+premarsx,2022,3,wrong only sometimes,12.7,305,2324
+premarsx,2022,4,not wrong at all,68.8,1607,2324
+premarsx,2022,5,other,0.0,0,2324
+premarsx,2024,1,always wrong,17.3,357,2115
+premarsx,2024,2,almost always wrong,5.3,122,2115
+premarsx,2024,3,wrong only sometimes,12.5,258,2115
+premarsx,2024,4,not wrong at all,64.9,1378,2115
+premarsx,2024,5,other,0.0,0,2115
+relig,1972,1,protestant,62.1,1031,1608
+relig,1972,2,catholic,27.4,413,1608
+relig,1972,3,jewish,3.1,54,1608
+relig,1972,4,none,5.5,83,1608
+relig,1972,5,other,1.9,27,1608
+relig,1972,6,buddhism,0.0,0,1608
+relig,1972,7,hinduism,0.0,0,1608
+relig,1972,8,other eastern religions,0.0,0,1608
+relig,1972,9,muslim/islam,0.0,0,1608
+relig,1972,10,orthodox-christian,0.0,0,1608
+relig,1972,11,christian,0.0,0,1608
+relig,1972,12,native american,0.0,0,1608
+relig,1972,13,inter-nondenominational,0.0,0,1608
+relig,1973,1,protestant,60.1,940,1500
+relig,1973,2,catholic,27.4,388,1500
+relig,1973,3,jewish,2.7,42,1500
+relig,1973,4,none,7.4,96,1500
+relig,1973,5,other,2.5,34,1500
+relig,1973,6,buddhism,0.0,0,1500
+relig,1973,7,hinduism,0.0,0,1500
+relig,1973,8,other eastern religions,0.0,0,1500
+relig,1973,9,muslim/islam,0.0,0,1500
+relig,1973,10,orthodox-christian,0.0,0,1500
+relig,1973,11,christian,0.0,0,1500
+relig,1973,12,native american,0.0,0,1500
+relig,1973,13,inter-nondenominational,0.0,0,1500
+relig,1974,1,protestant,62.4,954,1483
+relig,1974,2,catholic,26.9,376,1483
+relig,1974,3,jewish,2.8,44,1483
+relig,1974,4,none,7.3,101,1483
+relig,1974,5,other,0.5,8,1483
+relig,1974,6,buddhism,0.0,0,1483
+relig,1974,7,hinduism,0.0,0,1483
+relig,1974,8,other eastern religions,0.0,0,1483
+relig,1974,9,muslim/islam,0.0,0,1483
+relig,1974,10,orthodox-christian,0.0,0,1483
+relig,1974,11,christian,0.0,0,1483
+relig,1974,12,native american,0.0,0,1483
+relig,1974,13,inter-nondenominational,0.0,0,1483
+relig,1975,1,protestant,62.6,975,1488
+relig,1975,2,catholic,26.5,363,1488
+relig,1975,3,jewish,1.5,23,1488
+relig,1975,4,none,8.2,113,1488
+relig,1975,5,other,1.1,14,1488
+relig,1975,6,buddhism,0.0,0,1488
+relig,1975,7,hinduism,0.0,0,1488
+relig,1975,8,other eastern religions,0.0,0,1488
+relig,1975,9,muslim/islam,0.0,0,1488
+relig,1975,10,orthodox-christian,0.0,0,1488
+relig,1975,11,christian,0.0,0,1488
+relig,1975,12,native american,0.0,0,1488
+relig,1975,13,inter-nondenominational,0.0,0,1488
+relig,1976,1,protestant,62.3,951,1497
+relig,1976,2,catholic,27.2,390,1497
+relig,1976,3,jewish,1.7,27,1497
+relig,1976,4,none,7.7,114,1497
+relig,1976,5,other,1.0,15,1497
+relig,1976,6,buddhism,0.0,0,1497
+relig,1976,7,hinduism,0.0,0,1497
+relig,1976,8,other eastern religions,0.0,0,1497
+relig,1976,9,muslim/islam,0.0,0,1497
+relig,1976,10,orthodox-christian,0.0,0,1497
+relig,1976,11,christian,0.0,0,1497
+relig,1976,12,native american,0.0,0,1497
+relig,1976,13,inter-nondenominational,0.0,0,1497
+relig,1977,1,protestant,63.6,1004,1523
+relig,1977,2,catholic,26.1,373,1523
+relig,1977,3,jewish,2.3,35,1523
+relig,1977,4,none,6.6,93,1523
+relig,1977,5,other,1.5,18,1523
+relig,1977,6,buddhism,0.0,0,1523
+relig,1977,7,hinduism,0.0,0,1523
+relig,1977,8,other eastern religions,0.0,0,1523
+relig,1977,9,muslim/islam,0.0,0,1523
+relig,1977,10,orthodox-christian,0.0,0,1523
+relig,1977,11,christian,0.0,0,1523
+relig,1977,12,native american,0.0,0,1523
+relig,1977,13,inter-nondenominational,0.0,0,1523
+relig,1978,1,protestant,62.1,979,1528
+relig,1978,2,catholic,25.7,384,1528
+relig,1978,3,jewish,1.7,29,1528
+relig,1978,4,none,9.3,119,1528
+relig,1978,5,other,1.1,17,1528
+relig,1978,6,buddhism,0.0,0,1528
+relig,1978,7,hinduism,0.0,0,1528
+relig,1978,8,other eastern religions,0.0,0,1528
+relig,1978,9,muslim/islam,0.0,0,1528
+relig,1978,10,orthodox-christian,0.0,0,1528
+relig,1978,11,christian,0.0,0,1528
+relig,1978,12,native american,0.0,0,1528
+relig,1978,13,inter-nondenominational,0.0,0,1528
+relig,1980,1,protestant,63.1,936,1465
+relig,1980,2,catholic,25.7,362,1465
+relig,1980,3,jewish,2.2,32,1465
+relig,1980,4,none,7.0,105,1465
+relig,1980,5,other,2.0,30,1465
+relig,1980,6,buddhism,0.0,0,1465
+relig,1980,7,hinduism,0.0,0,1465
+relig,1980,8,other eastern religions,0.0,0,1465
+relig,1980,9,muslim/islam,0.0,0,1465
+relig,1980,10,orthodox-christian,0.0,0,1465
+relig,1980,11,christian,0.0,0,1465
+relig,1980,12,native american,0.0,0,1465
+relig,1980,13,inter-nondenominational,0.0,0,1465
+relig,1982,1,protestant,63.4,1258,1848
+relig,1982,2,catholic,25.5,399,1848
+relig,1982,3,jewish,1.8,38,1848
+relig,1982,4,none,8.2,132,1848
+relig,1982,5,other,1.2,21,1848
+relig,1982,6,buddhism,0.0,0,1848
+relig,1982,7,hinduism,0.0,0,1848
+relig,1982,8,other eastern religions,0.0,0,1848
+relig,1982,9,muslim/islam,0.0,0,1848
+relig,1982,10,orthodox-christian,0.0,0,1848
+relig,1982,11,christian,0.0,0,1848
+relig,1982,12,native american,0.0,0,1848
+relig,1982,13,inter-nondenominational,0.0,0,1848
+relig,1983,1,protestant,59.9,970,1595
+relig,1983,2,catholic,27.9,439,1595
+relig,1983,3,jewish,2.4,43,1595
+relig,1983,4,none,8.0,117,1595
+relig,1983,5,other,1.7,26,1595
+relig,1983,6,buddhism,0.0,0,1595
+relig,1983,7,hinduism,0.0,0,1595
+relig,1983,8,other eastern religions,0.0,0,1595
+relig,1983,9,muslim/islam,0.0,0,1595
+relig,1983,10,orthodox-christian,0.0,0,1595
+relig,1983,11,christian,0.0,0,1595
+relig,1983,12,native american,0.0,0,1595
+relig,1983,13,inter-nondenominational,0.0,0,1595
+relig,1984,1,protestant,61.3,932,1461
+relig,1984,2,catholic,27.4,375,1461
+relig,1984,3,jewish,2.3,27,1461
+relig,1984,4,none,7.5,107,1461
+relig,1984,5,other,1.6,20,1461
+relig,1984,6,buddhism,0.0,0,1461
+relig,1984,7,hinduism,0.0,0,1461
+relig,1984,8,other eastern religions,0.0,0,1461
+relig,1984,9,muslim/islam,0.0,0,1461
+relig,1984,10,orthodox-christian,0.0,0,1461
+relig,1984,11,christian,0.0,0,1461
+relig,1984,12,native american,0.0,0,1461
+relig,1984,13,inter-nondenominational,0.0,0,1461
+relig,1985,1,protestant,59.6,955,1529
+relig,1985,2,catholic,28.8,408,1529
+relig,1985,3,jewish,2.6,32,1529
+relig,1985,4,none,7.5,109,1529
+relig,1985,5,other,1.6,25,1529
+relig,1985,6,buddhism,0.0,0,1529
+relig,1985,7,hinduism,0.0,0,1529
+relig,1985,8,other eastern religions,0.0,0,1529
+relig,1985,9,muslim/islam,0.0,0,1529
+relig,1985,10,orthodox-christian,0.0,0,1529
+relig,1985,11,christian,0.0,0,1529
+relig,1985,12,native american,0.0,0,1529
+relig,1985,13,inter-nondenominational,0.0,0,1529
+relig,1986,1,protestant,59.5,921,1467
+relig,1986,2,catholic,28.1,379,1467
+relig,1986,3,jewish,2.6,38,1467
+relig,1986,4,none,7.3,98,1467
+relig,1986,5,other,2.5,31,1467
+relig,1986,6,buddhism,0.0,0,1467
+relig,1986,7,hinduism,0.0,0,1467
+relig,1986,8,other eastern religions,0.0,0,1467
+relig,1986,9,muslim/islam,0.0,0,1467
+relig,1986,10,orthodox-christian,0.0,0,1467
+relig,1986,11,christian,0.0,0,1467
+relig,1986,12,native american,0.0,0,1467
+relig,1986,13,inter-nondenominational,0.0,0,1467
+relig,1987,1,protestant,62.2,1254,1812
+relig,1987,2,catholic,26.7,376,1812
+relig,1987,3,jewish,1.3,21,1812
+relig,1987,4,none,7.6,121,1812
+relig,1987,5,other,2.3,40,1812
+relig,1987,6,buddhism,0.0,0,1812
+relig,1987,7,hinduism,0.0,0,1812
+relig,1987,8,other eastern religions,0.0,0,1812
+relig,1987,9,muslim/islam,0.0,0,1812
+relig,1987,10,orthodox-christian,0.0,0,1812
+relig,1987,11,christian,0.0,0,1812
+relig,1987,12,native american,0.0,0,1812
+relig,1987,13,inter-nondenominational,0.0,0,1812
+relig,1988,1,protestant,58.3,906,1480
+relig,1988,2,catholic,28.4,384,1480
+relig,1988,3,jewish,2.1,30,1480
+relig,1988,4,none,8.0,118,1480
+relig,1988,5,other,3.1,42,1480
+relig,1988,6,buddhism,0.0,0,1480
+relig,1988,7,hinduism,0.0,0,1480
+relig,1988,8,other eastern religions,0.0,0,1480
+relig,1988,9,muslim/islam,0.0,0,1480
+relig,1988,10,orthodox-christian,0.0,0,1480
+relig,1988,11,christian,0.0,0,1480
+relig,1988,12,native american,0.0,0,1480
+relig,1988,13,inter-nondenominational,0.0,0,1480
+relig,1989,1,protestant,60.6,970,1533
+relig,1989,2,catholic,27.2,386,1533
+relig,1989,3,jewish,1.6,23,1533
+relig,1989,4,none,8.1,120,1533
+relig,1989,5,other,2.4,34,1533
+relig,1989,6,buddhism,0.0,0,1533
+relig,1989,7,hinduism,0.0,0,1533
+relig,1989,8,other eastern religions,0.0,0,1533
+relig,1989,9,muslim/islam,0.0,0,1533
+relig,1989,10,orthodox-christian,0.0,0,1533
+relig,1989,11,christian,0.0,0,1533
+relig,1989,12,native american,0.0,0,1533
+relig,1989,13,inter-nondenominational,0.0,0,1533
+relig,1990,1,protestant,59.7,862,1367
+relig,1990,2,catholic,25.7,327,1367
+relig,1990,3,jewish,1.9,27,1367
+relig,1990,4,none,8.8,109,1367
+relig,1990,5,other,3.9,42,1367
+relig,1990,6,buddhism,0.0,0,1367
+relig,1990,7,hinduism,0.0,0,1367
+relig,1990,8,other eastern religions,0.0,0,1367
+relig,1990,9,muslim/islam,0.0,0,1367
+relig,1990,10,orthodox-christian,0.0,0,1367
+relig,1990,11,christian,0.0,0,1367
+relig,1990,12,native american,0.0,0,1367
+relig,1990,13,inter-nondenominational,0.0,0,1367
+relig,1991,1,protestant,61.5,966,1515
+relig,1991,2,catholic,28.1,386,1515
+relig,1991,3,jewish,2.1,32,1515
+relig,1991,4,none,6.7,102,1515
+relig,1991,5,other,1.7,29,1515
+relig,1991,6,buddhism,0.0,0,1515
+relig,1991,7,hinduism,0.0,0,1515
+relig,1991,8,other eastern religions,0.0,0,1515
+relig,1991,9,muslim/islam,0.0,0,1515
+relig,1991,10,orthodox-christian,0.0,0,1515
+relig,1991,11,christian,0.0,0,1515
+relig,1991,12,native american,0.0,0,1515
+relig,1991,13,inter-nondenominational,0.0,0,1515
+relig,1993,1,protestant,61.9,1025,1597
+relig,1993,2,catholic,23.7,351,1597
+relig,1993,3,jewish,2.2,33,1597
+relig,1993,4,none,9.2,146,1597
+relig,1993,5,other,2.9,42,1597
+relig,1993,6,buddhism,0.0,0,1597
+relig,1993,7,hinduism,0.0,0,1597
+relig,1993,8,other eastern religions,0.0,0,1597
+relig,1993,9,muslim/islam,0.0,0,1597
+relig,1993,10,orthodox-christian,0.0,0,1597
+relig,1993,11,christian,0.0,0,1597
+relig,1993,12,native american,0.0,0,1597
+relig,1993,13,inter-nondenominational,0.0,0,1597
+relig,1994,1,protestant,56.3,1774,2981
+relig,1994,2,catholic,28.5,759,2981
+relig,1994,3,jewish,1.8,59,2981
+relig,1994,4,none,9.5,274,2981
+relig,1994,5,other,3.9,115,2981
+relig,1994,6,buddhism,0.0,0,2981
+relig,1994,7,hinduism,0.0,0,2981
+relig,1994,8,other eastern religions,0.0,0,2981
+relig,1994,9,muslim/islam,0.0,0,2981
+relig,1994,10,orthodox-christian,0.0,0,2981
+relig,1994,11,christian,0.0,0,2981
+relig,1994,12,native american,0.0,0,2981
+relig,1994,13,inter-nondenominational,0.0,0,2981
+relig,1996,1,protestant,55.7,1664,2899
+relig,1996,2,catholic,25.0,685,2899
+relig,1996,3,jewish,2.2,68,2899
+relig,1996,4,none,11.7,339,2899
+relig,1996,5,other,5.3,143,2899
+relig,1996,6,buddhism,0.0,0,2899
+relig,1996,7,hinduism,0.0,0,2899
+relig,1996,8,other eastern religions,0.0,0,2899
+relig,1996,9,muslim/islam,0.0,0,2899
+relig,1996,10,orthodox-christian,0.0,0,2899
+relig,1996,11,christian,0.0,0,2899
+relig,1996,12,native american,0.0,0,2899
+relig,1996,13,inter-nondenominational,0.0,0,2899
+relig,1998,1,protestant,53.0,1524,2797
+relig,1998,2,catholic,26.4,705,2797
+relig,1998,3,jewish,1.8,50,2797
+relig,1998,4,none,14.0,396,2797
+relig,1998,5,other,1.2,28,2797
+relig,1998,6,buddhism,0.3,9,2797
+relig,1998,7,hinduism,0.2,5,2797
+relig,1998,8,other eastern religions,0.1,2,2797
+relig,1998,9,muslim/islam,0.7,13,2797
+relig,1998,10,orthodox-christian,0.4,10,2797
+relig,1998,11,christian,1.2,33,2797
+relig,1998,12,native american,0.1,3,2797
+relig,1998,13,inter-nondenominational,0.6,19,2797
+relig,2000,1,protestant,50.9,1521,2813
+relig,2000,2,catholic,27.2,679,2813
+relig,2000,3,jewish,2.2,63,2813
+relig,2000,4,none,13.9,398,2813
+relig,2000,5,other,1.2,42,2813
+relig,2000,6,buddhism,0.8,17,2813
+relig,2000,7,hinduism,0.5,8,2813
+relig,2000,8,other eastern religions,0.0,1,2813
+relig,2000,9,muslim/islam,0.6,12,2813
+relig,2000,10,orthodox-christian,0.6,12,2813
+relig,2000,11,christian,1.4,39,2813
+relig,2000,12,native american,0.1,4,2813
+relig,2000,13,inter-nondenominational,0.6,17,2813
+relig,2002,1,protestant,49.8,1460,2746
+relig,2002,2,catholic,27.2,673,2746
+relig,2002,3,jewish,1.4,48,2746
+relig,2002,4,none,13.6,379,2746
+relig,2002,5,other,0.7,22,2746
+relig,2002,6,buddhism,1.2,21,2746
+relig,2002,7,hinduism,0.3,6,2746
+relig,2002,8,other eastern religions,0.1,2,2746
+relig,2002,9,muslim/islam,0.9,13,2746
+relig,2002,10,orthodox-christian,1.0,23,2746
+relig,2002,11,christian,2.6,65,2746
+relig,2002,12,native american,0.3,4,2746
+relig,2002,13,inter-nondenominational,1.0,30,2746
+relig,2004,1,protestant,48.8,1483,2800
+relig,2004,2,catholic,27.0,656,2800
+relig,2004,3,jewish,2.0,55,2800
+relig,2004,4,none,14.3,403,2800
+relig,2004,5,other,1.2,37,2800
+relig,2004,6,buddhism,0.5,13,2800
+relig,2004,7,hinduism,0.7,13,2800
+relig,2004,8,other eastern religions,0.6,13,2800
+relig,2004,9,muslim/islam,0.9,16,2800
+relig,2004,10,orthodox-christian,0.7,13,2800
+relig,2004,11,christian,2.5,71,2800
+relig,2004,12,native american,0.1,1,2800
+relig,2004,13,inter-nondenominational,0.8,26,2800
+relig,2006,1,protestant,49.7,2328,4484
+relig,2006,2,catholic,26.5,1114,4484
+relig,2006,3,jewish,2.1,78,4484
+relig,2006,4,none,16.6,739,4484
+relig,2006,5,other,0.8,39,4484
+relig,2006,6,buddhism,0.7,31,4484
+relig,2006,7,hinduism,0.3,11,4484
+relig,2006,8,other eastern religions,0.0,2,4484
+relig,2006,9,muslim/islam,0.4,17,4484
+relig,2006,10,orthodox-christian,0.5,14,4484
+relig,2006,11,christian,2.2,102,4484
+relig,2006,12,native american,0.1,3,4484
+relig,2006,13,inter-nondenominational,0.1,6,4484
+relig,2008,1,protestant,48.5,1040,2014
+relig,2008,2,catholic,25.7,470,2014
+relig,2008,3,jewish,1.7,39,2014
+relig,2008,4,none,17.3,332,2014
+relig,2008,5,other,0.7,12,2014
+relig,2008,6,buddhism,0.7,15,2014
+relig,2008,7,hinduism,0.6,7,2014
+relig,2008,8,other eastern religions,0.2,3,2014
+relig,2008,9,muslim/islam,0.8,13,2014
+relig,2008,10,orthodox-christian,0.5,10,2014
+relig,2008,11,christian,3.2,68,2014
+relig,2008,12,native american,0.0,1,2014
+relig,2008,13,inter-nondenominational,0.1,4,2014
+relig,2010,1,protestant,44.5,973,2031
+relig,2010,2,catholic,26.8,482,2031
+relig,2010,3,jewish,1.6,37,2031
+relig,2010,4,none,18.1,363,2031
+relig,2010,5,other,1.3,20,2031
+relig,2010,6,buddhism,1.0,18,2031
+relig,2010,7,hinduism,0.3,4,2031
+relig,2010,8,other eastern religions,0.1,3,2031
+relig,2010,9,muslim/islam,0.7,11,2031
+relig,2010,10,orthodox-christian,0.5,8,2031
+relig,2010,11,christian,4.3,90,2031
+relig,2010,12,native american,0.1,2,2031
+relig,2010,13,inter-nondenominational,0.8,20,2031
+relig,2012,1,protestant,43.2,916,1967
+relig,2012,2,catholic,25.0,444,1967
+relig,2012,3,jewish,1.8,28,1967
+relig,2012,4,none,19.6,387,1967
+relig,2012,5,other,1.1,25,1967
+relig,2012,6,buddhism,0.4,6,1967
+relig,2012,7,hinduism,0.6,9,1967
+relig,2012,8,other eastern religions,0.4,5,1967
+relig,2012,9,muslim/islam,1.3,13,1967
+relig,2012,10,orthodox-christian,0.5,6,1967
+relig,2012,11,christian,5.5,120,1967
+relig,2012,12,native american,0.3,6,1967
+relig,2012,13,inter-nondenominational,0.2,2,1967
+relig,2014,1,protestant,42.6,1126,2518
+relig,2014,2,catholic,25.1,606,2518
+relig,2014,3,jewish,1.6,40,2518
+relig,2014,4,none,21.0,522,2518
+relig,2014,5,other,0.9,21,2518
+relig,2014,6,buddhism,1.2,27,2518
+relig,2014,7,hinduism,1.1,16,2518
+relig,2014,8,other eastern religions,0.3,3,2518
+relig,2014,9,muslim/islam,0.5,10,2518
+relig,2014,10,orthodox-christian,0.5,9,2518
+relig,2014,11,christian,4.9,132,2518
+relig,2014,12,native american,0.1,2,2518
+relig,2014,13,inter-nondenominational,0.1,4,2518
+relig,2016,1,protestant,45.5,1380,2846
+relig,2016,2,catholic,24.4,649,2846
+relig,2016,3,jewish,2.4,51,2846
+relig,2016,4,none,22.4,620,2846
+relig,2016,5,other,0.8,29,2846
+relig,2016,6,buddhism,0.9,22,2846
+relig,2016,7,hinduism,0.8,13,2846
+relig,2016,8,other eastern religions,0.1,4,2846
+relig,2016,9,muslim/islam,0.7,19,2846
+relig,2016,10,orthodox-christian,0.4,7,2846
+relig,2016,11,christian,1.3,41,2846
+relig,2016,12,native american,0.1,4,2846
+relig,2016,13,inter-nondenominational,0.2,7,2846
+relig,2018,1,protestant,45.8,1139,2327
+relig,2018,2,catholic,23.8,493,2327
+relig,2018,3,jewish,1.9,39,2327
+relig,2018,4,none,23.2,542,2327
+relig,2018,5,other,1.4,32,2327
+relig,2018,6,buddhism,1.0,19,2327
+relig,2018,7,hinduism,0.6,8,2327
+relig,2018,8,other eastern religions,0.0,1,2327
+relig,2018,9,muslim/islam,1.0,16,2327
+relig,2018,10,orthodox-christian,0.2,6,2327
+relig,2018,11,christian,1.0,30,2327
+relig,2018,12,native american,0.0,1,2327
+relig,2018,13,inter-nondenominational,0.1,1,2327
+relig,2021,1,protestant,37.1,1589,3951
+relig,2021,2,catholic,22.0,824,3951
+relig,2021,3,jewish,1.5,76,3951
+relig,2021,4,none,29.3,1121,3951
+relig,2021,5,other,1.3,55,3951
+relig,2021,6,buddhism,1.2,47,3951
+relig,2021,7,hinduism,1.2,30,3951
+relig,2021,8,other eastern religions,0.1,2,3951
+relig,2021,9,muslim/islam,1.2,25,3951
+relig,2021,10,orthodox-christian,1.1,37,3951
+relig,2021,11,christian,3.5,124,3951
+relig,2021,12,native american,0.0,3,3951
+relig,2021,13,inter-nondenominational,0.3,18,3951
+relig,2022,1,protestant,40.2,1418,3483
+relig,2022,2,catholic,22.6,744,3483
+relig,2022,3,jewish,1.6,61,3483
+relig,2022,4,none,27.5,977,3483
+relig,2022,5,other,2.5,89,3483
+relig,2022,6,buddhism,0.8,27,3483
+relig,2022,7,hinduism,1.0,28,3483
+relig,2022,8,other eastern religions,0.3,3,3483
+relig,2022,9,muslim/islam,0.6,23,3483
+relig,2022,10,orthodox-christian,0.5,21,3483
+relig,2022,11,christian,2.3,85,3483
+relig,2022,12,native american,0.0,2,3483
+relig,2022,13,inter-nondenominational,0.1,5,3483
+relig,2024,1,protestant,41.8,1406,3269
+relig,2024,2,catholic,21.6,649,3269
+relig,2024,3,jewish,1.7,46,3269
+relig,2024,4,none,25.7,876,3269
+relig,2024,5,other,1.9,77,3269
+relig,2024,6,buddhism,1.2,27,3269
+relig,2024,7,hinduism,1.3,31,3269
+relig,2024,8,other eastern religions,0.1,4,3269
+relig,2024,9,muslim/islam,1.5,41,3269
+relig,2024,10,orthodox-christian,0.9,31,3269
+relig,2024,11,christian,1.9,70,3269
+relig,2024,12,native american,0.1,3,3269
+relig,2024,13,inter-nondenominational,0.3,8,3269
+spkath,1972,1,"yes, allowed to speak",68.1,1049,1576
+spkath,1972,2,not allowed,31.9,527,1576
+spkath,1973,1,"yes, allowed to speak",66.9,982,1493
+spkath,1973,2,not allowed,33.1,511,1493
+spkath,1974,1,"yes, allowed to speak",63.4,915,1462
+spkath,1974,2,not allowed,36.6,547,1462
+spkath,1976,1,"yes, allowed to speak",66.4,959,1483
+spkath,1976,2,not allowed,33.6,524,1483
+spkath,1977,1,"yes, allowed to speak",64.8,952,1518
+spkath,1977,2,not allowed,35.2,566,1518
+spkath,1980,1,"yes, allowed to speak",66.4,971,1456
+spkath,1980,2,not allowed,33.6,485,1456
+spkath,1982,1,"yes, allowed to speak",66.0,1140,1824
+spkath,1982,2,not allowed,34.0,684,1824
+spkath,1984,1,"yes, allowed to speak",69.0,1002,1461
+spkath,1984,2,not allowed,31.0,459,1461
+spkath,1985,1,"yes, allowed to speak",67.2,991,1510
+spkath,1985,2,not allowed,32.8,519,1510
+spkath,1987,1,"yes, allowed to speak",70.8,1236,1800
+spkath,1987,2,not allowed,29.2,564,1800
+spkath,1988,1,"yes, allowed to speak",71.5,681,961
+spkath,1988,2,not allowed,28.5,280,961
+spkath,1989,1,"yes, allowed to speak",72.8,740,1020
+spkath,1989,2,not allowed,27.2,280,1020
+spkath,1990,1,"yes, allowed to speak",74.5,663,899
+spkath,1990,2,not allowed,25.5,236,899
+spkath,1991,1,"yes, allowed to speak",72.7,713,979
+spkath,1991,2,not allowed,27.3,266,979
+spkath,1993,1,"yes, allowed to speak",72.4,764,1054
+spkath,1993,2,not allowed,27.6,290,1054
+spkath,1994,1,"yes, allowed to speak",73.4,1451,1971
+spkath,1994,2,not allowed,26.6,520,1971
+spkath,1996,1,"yes, allowed to speak",73.4,1409,1892
+spkath,1996,2,not allowed,26.6,483,1892
+spkath,1998,1,"yes, allowed to speak",75.4,1393,1850
+spkath,1998,2,not allowed,24.6,457,1850
+spkath,2000,1,"yes, allowed to speak",75.5,1381,1831
+spkath,2000,2,not allowed,24.5,450,1831
+spkath,2002,1,"yes, allowed to speak",75.4,710,916
+spkath,2002,2,not allowed,24.6,206,916
+spkath,2004,1,"yes, allowed to speak",75.0,689,889
+spkath,2004,2,not allowed,25.0,200,889
+spkath,2006,1,"yes, allowed to speak",78.4,1553,1991
+spkath,2006,2,not allowed,21.6,438,1991
+spkath,2008,1,"yes, allowed to speak",76.1,1021,1336
+spkath,2008,2,not allowed,23.9,315,1336
+spkath,2010,1,"yes, allowed to speak",75.8,956,1268
+spkath,2010,2,not allowed,24.2,312,1268
+spkath,2012,1,"yes, allowed to speak",77.3,1011,1292
+spkath,2012,2,not allowed,22.7,281,1292
+spkath,2014,1,"yes, allowed to speak",79.5,1345,1696
+spkath,2014,2,not allowed,20.5,351,1696
+spkath,2016,1,"yes, allowed to speak",79.3,1493,1871
+spkath,2016,2,not allowed,20.7,378,1871
+spkath,2018,1,"yes, allowed to speak",80.2,1253,1562
+spkath,2018,2,not allowed,19.8,309,1562
+spkath,2021,1,"yes, allowed to speak",79.0,1068,1312
+spkath,2021,2,not allowed,21.0,244,1312
+spkath,2022,1,"yes, allowed to speak",78.3,909,1147
+spkath,2022,2,not allowed,21.7,238,1147
+spkath,2024,1,"yes, allowed to speak",79.6,899,1133
+spkath,2024,2,not allowed,20.4,234,1133
+trust,1972,1,most people can be trusted,46.6,738,1597
+trust,1972,2,can't be too careful,49.6,803,1597
+trust,1972,3,depends,3.8,56,1597
+trust,1973,1,most people can be trusted,47.2,690,1499
+trust,1973,2,can't be too careful,49.9,765,1499
+trust,1973,3,depends,2.9,44,1499
+trust,1975,1,most people can be trusted,40.0,584,1478
+trust,1975,2,can't be too careful,55.5,830,1478
+trust,1975,3,depends,4.5,64,1478
+trust,1976,1,most people can be trusted,43.0,664,1495
+trust,1976,2,can't be too careful,53.3,775,1495
+trust,1976,3,depends,3.7,56,1495
+trust,1978,1,most people can be trusted,38.4,596,1528
+trust,1978,2,can't be too careful,57.1,866,1528
+trust,1978,3,depends,4.5,66,1528
+trust,1980,1,most people can be trusted,42.7,665,1461
+trust,1980,2,can't be too careful,52.8,741,1461
+trust,1980,3,depends,4.4,55,1461
+trust,1983,1,most people can be trusted,34.9,296,800
+trust,1983,2,can't be too careful,61.0,469,800
+trust,1983,3,depends,4.2,35,800
+trust,1984,1,most people can be trusted,49.2,700,1461
+trust,1984,2,can't be too careful,48.1,724,1461
+trust,1984,3,depends,2.7,37,1461
+trust,1986,1,most people can be trusted,37.4,551,1466
+trust,1986,2,can't be too careful,59.7,876,1466
+trust,1986,3,depends,2.9,39,1466
+trust,1987,1,most people can be trusted,43.1,697,1808
+trust,1987,2,can't be too careful,53.1,1045,1808
+trust,1987,3,depends,3.8,66,1808
+trust,1988,1,most people can be trusted,39.5,385,990
+trust,1988,2,can't be too careful,55.7,562,990
+trust,1988,3,depends,4.8,43,990
+trust,1989,1,most people can be trusted,40.1,422,1030
+trust,1989,2,can't be too careful,56.4,569,1030
+trust,1989,3,depends,3.4,39,1030
+trust,1990,1,most people can be trusted,37.6,342,898
+trust,1990,2,can't be too careful,58.0,517,898
+trust,1990,3,depends,4.4,39,898
+trust,1991,1,most people can be trusted,38.1,390,1013
+trust,1991,2,can't be too careful,56.7,573,1013
+trust,1991,3,depends,5.2,50,1013
+trust,1993,1,most people can be trusted,33.6,377,1052
+trust,1993,2,can't be too careful,62.5,630,1052
+trust,1993,3,depends,3.8,45,1052
+trust,1994,1,most people can be trusted,33.5,681,1995
+trust,1994,2,can't be too careful,62.0,1229,1995
+trust,1994,3,depends,4.5,85,1995
+trust,1996,1,most people can be trusted,32.9,650,1915
+trust,1996,2,can't be too careful,62.0,1166,1915
+trust,1996,3,depends,5.1,99,1915
+trust,1998,1,most people can be trusted,36.7,883,2346
+trust,1998,2,can't be too careful,58.1,1326,2346
+trust,1998,3,depends,5.2,137,2346
+trust,2000,1,most people can be trusted,35.1,662,1879
+trust,2000,2,can't be too careful,58.5,1093,1879
+trust,2000,3,depends,6.4,124,1879
+trust,2002,1,most people can be trusted,33.8,310,910
+trust,2002,2,can't be too careful,58.2,528,910
+trust,2002,3,depends,8.0,72,910
+trust,2004,1,most people can be trusted,33.9,314,875
+trust,2004,2,can't be too careful,60.4,507,875
+trust,2004,3,depends,5.8,54,875
+trust,2006,1,most people can be trusted,32.5,814,2509
+trust,2006,2,can't be too careful,59.9,1521,2509
+trust,2006,3,depends,7.6,174,2509
+trust,2008,1,most people can be trusted,32.2,450,1365
+trust,2008,2,can't be too careful,63.5,859,1365
+trust,2008,3,depends,4.3,56,1365
+trust,2010,1,most people can be trusted,32.1,458,1372
+trust,2010,2,can't be too careful,62.1,839,1372
+trust,2010,3,depends,5.8,75,1372
+trust,2012,1,most people can be trusted,31.8,431,1331
+trust,2012,2,can't be too careful,64.3,847,1331
+trust,2012,3,depends,3.9,53,1331
+trust,2014,1,most people can be trusted,29.6,519,1683
+trust,2014,2,can't be too careful,65.1,1076,1683
+trust,2014,3,depends,5.2,88,1683
+trust,2016,1,most people can be trusted,31.9,623,1946
+trust,2016,2,can't be too careful,64.2,1244,1946
+trust,2016,3,depends,3.9,79,1946
+trust,2018,1,most people can be trusted,33.8,492,1556
+trust,2018,2,can't be too careful,61.5,995,1556
+trust,2018,3,depends,4.7,69,1556
