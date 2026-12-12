@@ -253,22 +253,6 @@
             "tip": true
           },
           {
-            "type": "dot",
-            "data": {
-              "resource": "headline"
-            },
-            "filter": [
-              {
-                "field": "question",
-                "eq": "trust"
-              }
-            ],
-            "x": "year",
-            "y": "percent",
-            "fill": "#1d4ed8",
-            "r": 2.5
-          },
-          {
             "type": "text",
             "staticData": [
               {
@@ -281,7 +265,8 @@
             "y": "y",
             "text": "t",
             "dy": -12,
-            "textAnchor": "start"
+            "textAnchor": "start",
+            "dx": 8
           },
           {
             "type": "text",
