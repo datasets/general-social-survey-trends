@@ -2,7 +2,7 @@
   "name": "general-social-survey-trends",
   "title": "US Public Opinion Trends from the General Social Survey, 1972-2024",
   "status": "structured",
-  "description": "Confidence in American institutions has collapsed: 8% of Americans had a great deal of confidence in the press and 6% in Congress in 2024, against about a quarter in 1973. Trust in other people fell from 47% in 1972 to 34% in 2018, while the share with no religion rose from 5% to 26% and the share calling same-sex relations 'not wrong at all' from 12% to 56%. Yearly weighted answers to 22 long-running questions of the General Social Survey (GSS), 1972 to 2024.",
+  "description": "Confidence in American institutions has collapsed: 8% of Americans had a great deal of confidence in the press and 6% in Congress in 2024, against about a quarter in 1973. Trust in other people fell from 47% in 1972 to 34% in 2018, while the share with no religion rose from 5.5% to 26% and the share calling same-sex relations 'not wrong at all' from 12% to 56%. Yearly weighted answers to 22 long-running questions of the General Social Survey (GSS), 1972 to 2024.",
   "version": "2024.3a",
   "keywords": [
     "General Social Survey",
